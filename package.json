@@ -1,0 +1,16 @@
+{
+  "name": "a-share-ops-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "直接读取大A技能本地产物的股票运行、研究与数据质量诊断台",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node --check server/index.js && node --check server/data-store.js && node --check public/app.js",
+    "test": "node --test"
+  }
+}
