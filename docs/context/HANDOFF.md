@@ -10,6 +10,7 @@
 
 - 项目根目录：`/Users/hz/Documents/ChatGPT/定时技能/a-share-ops-console`
 - 本机地址：`http://127.0.0.1:4321`
+- 公网地址：`https://hbicon.github.io/a-share-ops-console/`
 - 默认数据目录：`~/.codex/stock`
 - 页面只读取大A本地产物，不连接钉钉。
 - 公网静态版由 `site/` 发布到 GitHub Pages。
@@ -22,6 +23,7 @@
 - 涨跌金额、当日涨幅和中文趋势标签。
 - 9 项自动测试和真实数据桌面/移动端截图验收。
 - 静态快照构建、脱敏、Pages 工作流和子路径布局验收。
+- GitHub Pages 线上页面与静态 JSON 资源已通过 HTTP 200 和截图验收。
 
 ## 关键决策
 
@@ -31,11 +33,11 @@
 
 ## 未完成事项
 
-- 公开仓库并完成 Pages 线上验收。
+- 当前没有阻塞项。
 
 ## 下一步
 
-- 推送静态构建和 Pages 工作流，确认公网链接。
+- 公网版本已发布，可直接使用上述 Pages 地址。
 - 更新大A数据后执行 `npm run build:static` 并提交 `site/`。
 
 ## 验证命令
