@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "productName": "大A数据哨兵",
+    "generatedAt": "2026-12-04T03:46:33.658Z",
+    "stockHomeLabel": "stock",
+    "readOnly": true,
+    "source": {
+      "id": "big-a-local-artifacts",
+      "label": "大A技能本地产物",
+      "description": "页面只读取大A技能已生成的快照、日志、质量报告和研究文件。",
+      "externalWrite": false
+    }
+  },
+  "status": {
+    "latestRunStatus": "failure",
+    "currentProgressStatus": "failed",
+    "freshness": {
+      "level": "aging",
+      "ageHours": 42.66540111111111,
+      "label": "需关注"
+    }
+  },
+  "summary": {
+    "monitorRecords": 70,
+    "latestBackupCount": 70,
+    "latestUpdatedRecords": 70,
+    "investableRecords": 0,
+    "alerts": 58,
+    "actionGuidance": 70,
+    "qualityScore": 100,
+    "runCount": 30,
+    "researchedRecords": 70,
+    "fullyResearchedRecords": 25
+  },
+  "queueCounts": {
+    "未分类": 30,
+    "等待趋势确认": 11,
+    "补齐研究证据": 11,
+    "持有管理": 5,
+    "等待组合放行": 8,
+    "退出管理": 4,
+    "禁止参与": 1
+  },
+  "qualityWarnings": {
+    "missingGuidance": 0,
+    "legacyGuidanceFormat": 30
+  },
+  "diagnosis": {
+    "severity": "critical",
+    "code": "transient_empty_query",
+    "title": "这次 0 条与最近快照相矛盾",
+    "summary": "失败日志中的查询返回空结果，但最近快照仍有记录。现有证据支持“查询链路瞬时读空”，尚不能进一步确定是钉钉、查询桥接还是网络层。",
+    "confidence": "高",
+    "evidence": [
+      "最近成功备份：70 条（2026-12-02T17:06:38.214409+08:00）",
+      "失败步骤：历史备份",
+      "失败日志：❌ 股票历史备份失败：监控股票池没有记录，停止备份",
+      "上一成功运行的监控记录数：70"
+    ],
+    "actions": [
+      "先核对查询链路，不把 0 条当成空表执行覆盖或清理",
+      "对空结果增加有限次只读复检，并在连续为空时报警",
+      "重新读取大A最新落盘产物，并检查大A查询适配层；保留本次失败日志作为异常证据"
+    ]
+  },
+  "latestBackup": {
+    "fileName": "stock_data_2026-12-02_20261202_170638.json",
+    "backupTime": "2026-12-02T17:06:38.214409+08:00",
+    "recordCount": 70
+  },
+  "progress": {
+    "runId": "2026-12-03T16:01:45.360345+08:00",
+    "status": "failed",
+    "currentStep": "历史备份",
+    "startedAt": "2026-12-03T16:01:45.360345+08:00",
+    "updatedAt": "2026-12-03T16:01:51.036433+08:00",
+    "steps": [
+      {
+        "name": "初始化",
+        "status": "success",
+        "updatedAt": "2026-12-03T16:01:45.360357+08:00",
+        "detail": ""
+      },
+      {
+        "name": "质量门禁预检",
+        "status": "success",
+        "updatedAt": "2026-12-03T16:01:45.681941+08:00",
+        "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+      },
+      {
+        "name": "历史备份",
+        "status": "failed",
+        "updatedAt": "2026-12-03T16:01:51.036433+08:00",
+        "detail": "❌ 股票历史备份失败：监控股票池没有记录，停止备份"
+      }
+    ]
+  },
+  "quality": {
+    "status": "healthy",
+    "score": 100,
+    "summary": {
+      "checks": 26,
+      "passed": 26,
+      "warnings": 0,
+      "critical": 0,
+      "company_count": 40,
+      "review_mode": "personal_machine_expert",
+      "human_review_completed": 0,
+      "personal_machine_review_completed": 40,
+      "expert_review_passed": true
+    },
+    "safety": {
+      "safe_for_market_monitoring": true,
+      "safe_for_research": true,
+      "safe_for_value_conclusion": true,
+      "safe_for_institutional_value_conclusion": false,
+      "reason": "未发现关键数据完整性问题。"
+    },
+    "reason": ""
+  },
+  "sources": {
+    "snapshot": {
+      "label": "行情与监控快照",
+      "file": "stock_data_2026-12-02_20261202_170638.json",
+      "updatedAt": "2026-12-02T09:06:38.216Z",
+      "count": 70
+    },
+    "quality": {
+      "label": "质量门禁报告",
+      "file": "state/quality/latest.json",
+      "updatedAt": "2026-12-03T08:01:45.675Z",
+      "status": "healthy"
+    },
+    "runLogs": {
+      "label": "日更运行日志",
+      "count": 30,
+      "latestAt": "2026-12-03T16:01:51.036749+08:00"
+    },
+    "research": {
+      "label": "研究报告",
+      "companies": 99,
+      "analysis": 73,
+      "decision": 26,
+      "trend": 73,
+      "annualEvidence": 98
+    }
+  }
+}

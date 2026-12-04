@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071019" />
+    <meta name="data-mode" content="static" />
+    <meta
+      name="description"
+      content="直接展示大A技能本地行情、研究、估值、质量与日更运行数据的诊断台"
+    />
+    <title>大A数据哨兵</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <svg aria-hidden="true" class="icon-sprite">
+      <symbol id="icon-radar" viewBox="0 0 24 24">
+        <path d="M4.9 19.1a10 10 0 1 1 14.2 0M7.8 16.2a6 6 0 1 1 8.4 0M12 12l5-5" />
+        <circle cx="12" cy="12" r="1.5" />
+      </symbol>
+      <symbol id="icon-activity" viewBox="0 0 24 24">
+        <path d="M3 12h4l2.2-5 4.1 10 2.1-5H21" />
+      </symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="5" rx="7.5" ry="3" />
+        <path d="M4.5 5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V5M4.5 11v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6" />
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 3 5 6v5c0 4.6 2.8 8.3 7 10 4.2-1.7 7-5.4 7-10V6l-7-3Z" />
+        <path d="m9 12 2 2 4-4" />
+      </symbol>
+      <symbol id="icon-refresh" viewBox="0 0 24 24">
+        <path d="M20 7v5h-5M4 17v-5h5" />
+        <path d="M6.1 8a7 7 0 0 1 11.6-1L20 12M4 12l2.3 5a7 7 0 0 0 11.6-1" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-4-4" />
+      </symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24">
+        <path d="m9 18 6-6-6-6" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+      <symbol id="icon-alert" viewBox="0 0 24 24">
+        <path d="M12 3 2.8 20h18.4L12 3Z" />
+        <path d="M12 9v5M12 17.5v.1" />
+      </symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <a class="brand" href="#overview" aria-label="大A数据哨兵首页">
+          <span class="brand-mark"><svg><use href="#icon-radar"></use></svg></span>
+          <span>
+            <strong>大A数据哨兵</strong>
+            <small>Operations Console</small>
+          </span>
+        </a>
+
+        <nav class="nav-list">
+          <a class="nav-item active" href="#overview" data-section="overview">
+            <svg><use href="#icon-activity"></use></svg><span>运行总览</span>
+          </a>
+          <a class="nav-item" href="#records" data-section="records">
+            <svg><use href="#icon-database"></use></svg><span>监控股票</span>
+          </a>
+          <a class="nav-item" href="#quality" data-section="quality">
+            <svg><use href="#icon-shield"></use></svg><span>质量与证据</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-note">
+          <span class="security-dot"></span>
+          <div>
+            <strong>大A本地产物</strong>
+            <p>直接读取大A技能数据，不连接钉钉表单。</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">A-SHARE DATA RELIABILITY</p>
+            <h1>运行总览</h1>
+            <p class="page-subtitle">大A本地产物、研究覆盖与运行质量一屏核验</p>
+          </div>
+          <div class="topbar-actions">
+              <span class="last-refresh" id="last-refresh">正在读取本地数据</span>
+            <button class="button button-secondary" id="refresh-button" type="button">
+              <svg><use href="#icon-refresh"></use></svg>
+              刷新
+            </button>
+          </div>
+        </header>
+
+        <div class="global-message" id="global-message" role="status" aria-live="polite"></div>
+
+        <section class="incident" id="diagnosis-card" aria-labelledby="diagnosis-title">
+          <div class="incident-icon"><svg><use href="#icon-alert"></use></svg></div>
+          <div class="incident-copy">
+            <div class="incident-meta">
+              <span class="severity-pill" id="diagnosis-severity">分析中</span>
+              <span id="diagnosis-confidence">置信度 —</span>
+            </div>
+            <h2 id="diagnosis-title">正在读取最近一次日更</h2>
+            <p id="diagnosis-summary">正在比对失败日志、进度和最近一次行情快照。</p>
+          </div>
+          <button class="button button-primary" id="refresh-local-button" type="button">
+            <svg><use href="#icon-refresh"></use></svg>
+            刷新本地数据
+          </button>
+        </section>
+
+        <section class="metrics-grid" aria-label="关键指标">
+          <article class="metric-card">
+            <div class="metric-heading">
+              <span>最近备份记录</span>
+              <svg><use href="#icon-database"></use></svg>
+            </div>
+            <strong id="metric-records">—</strong>
+            <p id="metric-records-note">等待数据</p>
+          </article>
+          <article class="metric-card">
+            <div class="metric-heading">
+              <span>最近日更</span>
+              <svg><use href="#icon-activity"></use></svg>
+            </div>
+            <strong id="metric-run-status">—</strong>
+            <p id="metric-run-note">等待数据</p>
+          </article>
+          <article class="metric-card">
+            <div class="metric-heading">
+              <span>行动指引</span>
+              <svg><use href="#icon-check"></use></svg>
+            </div>
+            <strong id="metric-guidance">—</strong>
+            <p id="metric-guidance-note">等待数据</p>
+          </article>
+          <article class="metric-card">
+            <div class="metric-heading">
+              <span>质量评分</span>
+              <svg><use href="#icon-shield"></use></svg>
+            </div>
+            <strong id="metric-quality">—</strong>
+            <p id="metric-quality-note">等待数据</p>
+          </article>
+        </section>
+
+        <section class="overview-grid" id="overview">
+          <article class="panel diagnosis-detail">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">INCIDENT EVIDENCE</p>
+                <h2>诊断依据</h2>
+              </div>
+              <span class="muted" id="diagnosis-code">—</span>
+            </div>
+            <ul class="evidence-list" id="evidence-list">
+              <li class="skeleton-line"></li>
+              <li class="skeleton-line"></li>
+              <li class="skeleton-line short"></li>
+            </ul>
+            <div class="recommendation-block">
+              <h3>建议行动</h3>
+              <ol id="action-list"></ol>
+            </div>
+          </article>
+
+          <article class="panel freshness-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">DATA FRESHNESS</p>
+                <h2>数据新鲜度</h2>
+              </div>
+              <span class="status-badge" id="freshness-badge">读取中</span>
+            </div>
+            <div class="freshness-visual">
+              <div class="freshness-ring" id="freshness-ring">
+                <svg><use href="#icon-clock"></use></svg>
+              </div>
+              <div>
+                <strong id="freshness-label">—</strong>
+                <p id="freshness-note">正在计算最近快照时间</p>
+              </div>
+            </div>
+            <dl class="fact-list">
+              <div><dt>备份时间</dt><dd id="backup-time">—</dd></div>
+              <div><dt>备份文件</dt><dd id="backup-file">—</dd></div>
+              <div><dt>最近更新</dt><dd id="updated-records">—</dd></div>
+            </dl>
+          </article>
+        </section>
+
+        <section class="panel sources-panel" aria-labelledby="sources-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">BIG-A LOCAL SOURCES</p>
+              <h2 id="sources-title">大A本地数据源</h2>
+            </div>
+            <span class="status-badge success" id="data-mode-badge">仅本地读取</span>
+          </div>
+          <div class="sources-grid">
+            <article class="source-item">
+              <span class="source-icon"><svg><use href="#icon-database"></use></svg></span>
+              <div>
+                <strong>行情与监控快照</strong>
+                <p id="source-snapshot">正在读取</p>
+              </div>
+            </article>
+            <article class="source-item">
+              <span class="source-icon"><svg><use href="#icon-shield"></use></svg></span>
+              <div>
+                <strong>质量门禁报告</strong>
+                <p id="source-quality">正在读取</p>
+              </div>
+            </article>
+            <article class="source-item">
+              <span class="source-icon"><svg><use href="#icon-activity"></use></svg></span>
+              <div>
+                <strong>日更运行日志</strong>
+                <p id="source-logs">正在读取</p>
+              </div>
+            </article>
+            <article class="source-item">
+              <span class="source-icon"><svg><use href="#icon-radar"></use></svg></span>
+              <div>
+                <strong>研究报告与证据</strong>
+                <p id="source-research">正在读取</p>
+              </div>
+            </article>
+          </div>
+          <p class="source-boundary" id="source-boundary">
+            页面不登录、不直连、不写入钉钉；表格只参考监控表单的信息组织方式。
+          </p>
+        </section>
+
+        <section class="panel runs-panel" aria-labelledby="runs-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">RUN HISTORY</p>
+              <h2 id="runs-title">最近运行</h2>
+            </div>
+            <span class="muted" id="run-count">—</span>
+          </div>
+          <div class="table-wrap compact-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>状态</th>
+                  <th>运行时间</th>
+                  <th>记录数</th>
+                  <th>更新数</th>
+                  <th>失败步骤</th>
+                  <th>耗时</th>
+                </tr>
+              </thead>
+              <tbody id="runs-body">
+                <tr><td colspan="6"><div class="loading-row">正在读取运行历史…</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel records-panel" id="records" aria-labelledby="records-title">
+          <div class="panel-heading records-heading">
+            <div>
+              <p class="eyebrow">MONITOR POOL</p>
+              <h2 id="records-title">监控股票</h2>
+            </div>
+            <div class="records-tools">
+              <label class="search-field">
+                <svg><use href="#icon-search"></use></svg>
+                <span class="sr-only">搜索股票</span>
+                <input id="record-search" type="search" placeholder="代码、名称或行业" />
+              </label>
+              <label>
+                <span class="sr-only">按行动队列筛选</span>
+                <select id="queue-filter">
+                  <option value="全部">全部队列</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="queue-chips" id="queue-chips" aria-label="行动队列分布"></div>
+          <div class="table-wrap">
+            <table class="records-table">
+              <thead>
+                <tr>
+                  <th>股票</th>
+                  <th>现价 / 涨跌</th>
+                  <th>估值</th>
+                  <th>规则信号</th>
+                  <th>研究覆盖</th>
+                  <th>行动队列</th>
+                  <th>数据状态</th>
+                </tr>
+              </thead>
+              <tbody id="records-body">
+                <tr><td colspan="7"><div class="loading-row">正在读取行情快照…</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <span id="pagination-summary">—</span>
+            <div>
+              <button class="icon-button" id="prev-page" type="button" aria-label="上一页">
+                <svg class="flip"><use href="#icon-chevron"></use></svg>
+              </button>
+              <span id="page-indicator">1 / 1</span>
+              <button class="icon-button" id="next-page" type="button" aria-label="下一页">
+                <svg><use href="#icon-chevron"></use></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel quality-panel" id="quality" aria-labelledby="quality-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">QUALITY GATE</p>
+              <h2 id="quality-title">质量与证据</h2>
+            </div>
+            <span class="status-badge" id="quality-status">读取中</span>
+          </div>
+          <div class="quality-grid">
+            <div class="quality-score">
+              <strong id="quality-score">—</strong>
+              <span>/ 100</span>
+            </div>
+            <div>
+              <h3 id="quality-reason">正在读取质量门禁</h3>
+              <p id="quality-note">质量门禁决定市场同步、研究分析与完整价值结论是否可用。</p>
+            </div>
+          </div>
+          <dl class="quality-facts">
+            <div><dt>市场监控</dt><dd id="quality-market">—</dd></div>
+            <div><dt>研究分析</dt><dd id="quality-research">—</dd></div>
+            <div><dt>完整价值结论</dt><dd id="quality-value">—</dd></div>
+            <div><dt>行动指引格式</dt><dd id="quality-format">—</dd></div>
+          </dl>
+        </section>
+
+        <footer>
+          <span>大A数据哨兵 · 本地只读诊断台</span>
+          <span id="footer-time">—</span>
+        </footer>
+      </main>
+    </div>
+
+    <dialog id="record-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow" id="dialog-code">STOCK DETAIL</p>
+          <h2 id="dialog-title">股票详情</h2>
+        </div>
+        <button class="icon-button" id="dialog-close" type="button" aria-label="关闭详情">×</button>
+      </div>
+      <div id="dialog-content"></div>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
+    <meta name="theme-color" content="#071019" />

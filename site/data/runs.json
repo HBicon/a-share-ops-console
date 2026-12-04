@@ -1,0 +1,1470 @@
+{
+  "items": [
+    {
+      "id": "daily_failure_20261203_160151.json",
+      "status": "failure",
+      "timestamp": "2026-12-03T16:01:51.036749+08:00",
+      "sortKey": 20261203160151,
+      "durationSeconds": 0,
+      "failedStep": "历史备份",
+      "error": "❌ 股票历史备份失败：监控股票池没有记录，停止备份",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": false,
+          "returncode": 1,
+          "detail": "❌ 股票历史备份失败：监控股票池没有记录，停止备份"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_success_20261202_170800.json",
+      "status": "success",
+      "timestamp": "2026-12-02T17:08:00.411446+08:00",
+      "sortKey": 20261202170800,
+      "durationSeconds": 85.3,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 watch，评分 99.2，警告 1，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-02_20261202_170638.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "监控表格统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资股票同步（修复版）\n📅 今日日期：2026-12-02\n============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 共获取 1270 条记录\n   📁 现有 1270 只股票的历史记录\n\n🔍 步骤 2: 筛选通过联合决策门禁的可投资股票...\n   📄 共获取 0 条记录\n   📊 联合决策门禁：表格标签不参与升级判断\n   📈 找到 0 只可投资候选\n✅ 今日无可投资候选，观察层保持不变"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 0 只，触发预警 58 只，研究已连接 70 只，研究信号 68 条，行动指引 70 只"
+        },
+        {
+          "name": "质量基线刷新",
+          "ok": true,
+          "returncode": 0,
+          "detail": "完整性清单：<大A目录>/state/quality/artifact-manifest.json，360 个文件"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 0,
+        "alerts": 58,
+        "actionGuidance": 70,
+        "operationAdviceFilled": 70
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 0,
+        "alert_count": 58,
+        "levels": {
+          "警告": 31,
+          "提示": 9,
+          "紧急": 18
+        },
+        "research_linked_count": 70,
+        "research_unavailable_count": 0,
+        "research_alert_count": 68,
+        "action_guidance_count": 70,
+        "action_queue_counts": {
+          "退出管理": 6,
+          "持有管理": 9,
+          "等待趋势确认": 22,
+          "等待组合放行": 15,
+          "补齐研究证据": 15,
+          "禁止参与": 3
+        }
+      }
+    },
+    {
+      "id": "daily_failure_20261202_170557.json",
+      "status": "failure",
+      "timestamp": "2026-12-02T17:05:57.111296+08:00",
+      "sortKey": 20261202170557,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "第 1 页查询失败，已重试 3 次：返回 JSON 解析失败：Unterminated string starting at: line 1606 column 9 (char 47428)",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 watch，评分 99.2，警告 1，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-02_20261202_170543.json"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_failure_20261202_170445.json",
+      "status": "failure",
+      "timestamp": "2026-12-02T17:04:45.783226+08:00",
+      "sortKey": 20261202170445,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "腾讯行情同步返回失败",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 50 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-02_20261202_170423.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": false,
+          "returncode": 1,
+          "detail": "同步函数返回失败"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_success_20261202_170411.json",
+      "status": "success",
+      "timestamp": "2026-12-02T17:04:11.669003+08:00",
+      "sortKey": 20261202170411,
+      "durationSeconds": 60.9,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "监控表格统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资股票同步（修复版）\n📅 今日日期：2026-12-02\n============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 共获取 1270 条记录\n   📁 现有 1270 只股票的历史记录\n\n🔍 步骤 2: 筛选通过联合决策门禁的可投资股票...\n   📄 共获取 70 条记录\n   📊 联合决策门禁：表格标签不参与升级判断\n   🔒 未升级 70 只：决策动作 wait_for_trend 不属于可新增投资动作 22 只；决策动作 wait_for_portfolio 不属于可新增投资动作 15 只；价值判断就绪度为 conditional_value_range_only 12 只；决策动作 hold 不属于可新增投资动作 9 只；决策动作 staged_exit 不属于可新增投资动作 6 只\n   📈 找到 0 只可投资候选\n✅ 今日无可投资候选，观察层保持不变"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 0 只，触发预警 58 只，研究已连接 70 只，研究信号 68 条，行动指引 70 只"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 0,
+        "alerts": 58,
+        "actionGuidance": 70,
+        "operationAdviceFilled": 70
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 0,
+        "alert_count": 58,
+        "levels": {
+          "警告": 31,
+          "提示": 9,
+          "紧急": 18
+        },
+        "research_linked_count": 70,
+        "research_unavailable_count": 0,
+        "research_alert_count": 68,
+        "action_guidance_count": 70,
+        "action_queue_counts": {
+          "退出管理": 6,
+          "持有管理": 9,
+          "等待趋势确认": 22,
+          "等待组合放行": 15,
+          "补齐研究证据": 15,
+          "禁止参与": 3
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261202_164857.json",
+      "status": "success",
+      "timestamp": "2026-12-02T16:48:57.122033+08:00",
+      "sortKey": 20261202164857,
+      "durationSeconds": 76.9,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 watch，评分 99.2，警告 1，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-02_20261202_164743.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "监控表格统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资股票同步（修复版）\n📅 今日日期：2026-12-02\n============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 共获取 1270 条记录\n   📁 现有 1270 只股票的历史记录\n\n🔍 步骤 2: 筛选通过联合决策门禁的可投资股票...\n   📄 共获取 70 条记录\n   📊 联合决策门禁：表格标签不参与升级判断\n   🔒 未升级 70 只：决策动作 wait_for_trend 不属于可新增投资动作 22 只；决策动作 wait_for_portfolio 不属于可新增投资动作 15 只；价值判断就绪度为 conditional_value_range_only 12 只；决策动作 hold 不属于可新增投资动作 9 只；决策动作 staged_exit 不属于可新增投资动作 6 只\n   📈 找到 0 只可投资候选\n✅ 今日无可投资候选，观察层保持不变"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 0 只，触发预警 58 只，研究已连接 70 只，研究信号 68 条"
+        },
+        {
+          "name": "质量基线刷新",
+          "ok": true,
+          "returncode": 0,
+          "detail": "完整性清单：<大A目录>/state/quality/artifact-manifest.json，360 个文件"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 0,
+        "alerts": 58,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 0,
+        "alert_count": 58,
+        "levels": {
+          "警告": 31,
+          "提示": 9,
+          "紧急": 18
+        },
+        "research_linked_count": 70,
+        "research_unavailable_count": 0,
+        "research_alert_count": 68
+      }
+    },
+    {
+      "id": "daily_failure_20261202_160104.json",
+      "status": "failure",
+      "timestamp": "2026-12-02T16:01:04.121519+08:00",
+      "sortKey": 20261202160104,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "腾讯行情同步返回失败",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-02_20261202_160049.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": false,
+          "returncode": 1,
+          "detail": "同步函数返回失败"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_success_20261201_160439.json",
+      "status": "success",
+      "timestamp": "2026-12-01T16:04:39.068190+08:00",
+      "sortKey": 20261201160439,
+      "durationSeconds": 65.7,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-01_20261201_160336.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "监控表格统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资股票同步（修复版）\n📅 今日日期：2026-12-01\n============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 共获取 850 条记录\n   📁 现有 850 只股票的历史记录\n\n🔍 步骤 2: 筛选通过联合决策门禁的可投资股票...\n   📄 共获取 70 条记录\n   📊 联合决策门禁：表格标签不参与升级判断\n   🔒 未升级 69 只：价值判断就绪度为 insufficient_evidence 59 只；决策动作 staged_exit 不属于可新增投资动作 3 只；决策动作 avoid 不属于可新增投资动作 2 只；决策动作 wait_for_trend 不属于可新增投资动作 2 只；价值判断就绪度为 blocked 1 只\n   📈 找到 1 只可投资候选\n   📡 腾讯涨跌数据：1/1 只完整\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 000333 美的集团 - 新增今日推荐 (PE:14.87, PB:3.23, ROE:16.06)\n   ❌ 批次 1: 创建失败或回执不完整"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 1 只，触发预警 54 只，研究已连接 70 只，研究信号 51 条"
+        },
+        {
+          "name": "质量基线刷新",
+          "ok": true,
+          "returncode": 0,
+          "detail": "完整性清单：<大A目录>/state/quality/artifact-manifest.json，360 个文件"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 1,
+        "alerts": 54,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 1,
+        "alert_count": 54,
+        "levels": {
+          "警告": 30,
+          "紧急": 14,
+          "提示": 10
+        },
+        "research_linked_count": 70,
+        "research_unavailable_count": 0,
+        "research_alert_count": 51
+      }
+    },
+    {
+      "id": "daily_success_20261130_182843.json",
+      "status": "success",
+      "timestamp": "2026-11-30T18:28:43.310528+08:00",
+      "sortKey": 20261130182843,
+      "durationSeconds": 71.5,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 watch，评分 98.3，警告 2，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-11-30_20261130_182735.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "监控表格统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资股票同步（修复版）\n📅 今日日期：2026-11-30\n============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 共获取 1269 条记录\n   📁 现有 1269 只股票的历史记录\n\n🔍 步骤 2: 筛选通过联合决策门禁的可投资股票...\n   📄 共获取 70 条记录\n   📊 联合决策门禁：表格标签不参与升级判断\n   🔒 未升级 70 只：缺少大A联合决策缓存 68 只；价值判断就绪度为 blocked 1 只；价值判断就绪度为 insufficient_evidence 1 只\n   📈 找到 0 只可投资候选\n✅ 今日无可投资候选，观察层保持不变"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 0 只，触发预警 38 只，研究已连接 2 只，研究信号 1 条"
+        },
+        {
+          "name": "质量基线刷新",
+          "ok": true,
+          "returncode": 0,
+          "detail": "完整性清单：<大A目录>/state/quality/artifact-manifest.json，360 个文件"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 0,
+        "alerts": 38,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 0,
+        "alert_count": 38,
+        "levels": {
+          "警告": 21,
+          "提示": 17
+        },
+        "research_linked_count": 2,
+        "research_unavailable_count": 68,
+        "research_alert_count": 1
+      }
+    },
+    {
+      "id": "daily_failure_20261130_160200.json",
+      "status": "failure",
+      "timestamp": "2026-11-30T16:02:00.450518+08:00",
+      "sortKey": 20261130160200,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "No module named 'a_share_universe'",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 watch，评分 99.2，警告 1，关键异常 0"
+        },
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-11-30_20261130_160200.json\n🗑️ 已清理 2 个超过 30 天的备份"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_success_20261128_150324.json",
+      "status": "success",
+      "timestamp": "2026-11-28T15:03:24.775617+08:00",
+      "sortKey": 20261128150324,
+      "durationSeconds": 41.4,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 watch，评分 99.2，警告 1，关键异常 0"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "监控表格统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 43/43，今日更新 0 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:9.25, PB:3.17, ROE:33.62)\n   ➕ 605117 德业股份 - 新增今日推荐 (PE:19.45, PB:9, ROE:46.27)\n   ➕ 002690 美亚光电 - 新增今日推荐 (PE:20.53, PB:5.48, ROE:26.71)\n   ➕ 603195 公牛集团 - 新增今日推荐 (PE:18.7, PB:4.61, ROE:24.67)\n   ➕ 002032 苏 泊 尔 - 新增今日推荐 (PE:19.38, PB:7.11, ROE:36.7)\n   ➕ 300628 亿联网络 - 新增今日推荐 (PE:18.59, PB:5.82, ROE:31.29)\n   ➕ 605099 共创草坪 - 新增今日推荐 (PE:15.31, PB:3.12, ROE:20.37)\n   ➕ 000333 美的集团 - 新增今日推荐 (PE:14.95, PB:3.19, ROE:21.23)\n   ➕ 300750 宁德时代 - 新增今日推荐 (PE:11.39, PB:2.58, ROE:22.67)\n   ➕ 605499 东鹏饮料 - 新增今日推荐 (PE:16.62, PB:4.3, ROE:25.86)\n   ➕ 300979 华利集团 - 新增今日推荐 (PE:17.69, PB:2.79, ROE:15.79)\n   ➕ 603605 珀莱雅 - 新增今日推荐 (PE:10.96, PB:3.01, ROE:27.25)\n   ➕ 300033 同花顺 - 新增今日推荐 (PE:39.33, PB:18.47, ROE:46.95)\n   ➕ 300705 九典制药 - 新增今日推荐 (PE:15.61, PB:1.81, ROE:11.45)\n   ➕ 002555 三七互娱 - 新增今日推荐 (PE:15.4, PB:2.39, ROE:14.94)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:20.9, PB:4.01, ROE:19.17)\n📋 【预览模式】将创建 23 条记录，补齐 0 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 35 只，研究已连接 2 只，研究信号 1 条"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 35,
+        "levels": {
+          "警告": 20,
+          "提示": 10,
+          "紧急": 5
+        },
+        "research_linked_count": 2,
+        "research_unavailable_count": 41,
+        "research_alert_count": 1
+      }
+    },
+    {
+      "id": "daily_success_20261128_143921.json",
+      "status": "success",
+      "timestamp": "2026-11-28T14:39:21.684754+08:00",
+      "sortKey": 20261128143921,
+      "durationSeconds": 39.5,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:9.25, PB:3.17, ROE:33.62)\n   ➕ 605117 德业股份 - 新增今日推荐 (PE:19.45, PB:9, ROE:46.27)\n   ➕ 002690 美亚光电 - 新增今日推荐 (PE:20.53, PB:5.48, ROE:26.71)\n   ➕ 603195 公牛集团 - 新增今日推荐 (PE:18.7, PB:4.61, ROE:24.67)\n   ➕ 002032 苏 泊 尔 - 新增今日推荐 (PE:19.38, PB:7.11, ROE:36.7)\n   ➕ 300628 亿联网络 - 新增今日推荐 (PE:18.59, PB:5.82, ROE:31.29)\n   ➕ 605099 共创草坪 - 新增今日推荐 (PE:15.31, PB:3.12, ROE:20.37)\n   ➕ 000333 美的集团 - 新增今日推荐 (PE:14.95, PB:3.19, ROE:21.23)\n   ➕ 300750 宁德时代 - 新增今日推荐 (PE:11.39, PB:2.58, ROE:22.67)\n   ➕ 605499 东鹏饮料 - 新增今日推荐 (PE:16.62, PB:4.3, ROE:25.86)\n   ➕ 300979 华利集团 - 新增今日推荐 (PE:17.69, PB:2.79, ROE:15.79)\n   ➕ 603605 珀莱雅 - 新增今日推荐 (PE:10.96, PB:3.01, ROE:27.25)\n   ➕ 300033 同花顺 - 新增今日推荐 (PE:39.33, PB:18.47, ROE:46.95)\n   ➕ 300705 九典制药 - 新增今日推荐 (PE:15.61, PB:1.81, ROE:11.45)\n   ➕ 002555 三七互娱 - 新增今日推荐 (PE:15.4, PB:2.39, ROE:14.94)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:20.9, PB:4.01, ROE:19.17)\n📋 【预览模式】将创建 23 条记录，补齐 0 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 35 只，研究已连接 2 只，研究信号 1 条"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 35,
+        "levels": {
+          "警告": 20,
+          "提示": 10,
+          "紧急": 5
+        },
+        "research_linked_count": 2,
+        "research_unavailable_count": 41,
+        "research_alert_count": 1
+      }
+    },
+    {
+      "id": "daily_success_20261128_143828.json",
+      "status": "success",
+      "timestamp": "2026-11-28T14:38:28.480241+08:00",
+      "sortKey": 20261128143828,
+      "durationSeconds": 43.2,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:9.25, PB:3.17, ROE:33.62)\n   ➕ 605117 德业股份 - 新增今日推荐 (PE:19.45, PB:9, ROE:46.27)\n   ➕ 002690 美亚光电 - 新增今日推荐 (PE:20.53, PB:5.48, ROE:26.71)\n   ➕ 603195 公牛集团 - 新增今日推荐 (PE:18.7, PB:4.61, ROE:24.67)\n   ➕ 002032 苏 泊 尔 - 新增今日推荐 (PE:19.38, PB:7.11, ROE:36.7)\n   ➕ 300628 亿联网络 - 新增今日推荐 (PE:18.59, PB:5.82, ROE:31.29)\n   ➕ 605099 共创草坪 - 新增今日推荐 (PE:15.31, PB:3.12, ROE:20.37)\n   ➕ 000333 美的集团 - 新增今日推荐 (PE:14.95, PB:3.19, ROE:21.23)\n   ➕ 300750 宁德时代 - 新增今日推荐 (PE:11.39, PB:2.58, ROE:22.67)\n   ➕ 605499 东鹏饮料 - 新增今日推荐 (PE:16.62, PB:4.3, ROE:25.86)\n   ➕ 300979 华利集团 - 新增今日推荐 (PE:17.69, PB:2.79, ROE:15.79)\n   ➕ 603605 珀莱雅 - 新增今日推荐 (PE:10.96, PB:3.01, ROE:27.25)\n   ➕ 300033 同花顺 - 新增今日推荐 (PE:39.33, PB:18.47, ROE:46.95)\n   ➕ 300705 九典制药 - 新增今日推荐 (PE:15.61, PB:1.81, ROE:11.45)\n   ➕ 002555 三七互娱 - 新增今日推荐 (PE:15.4, PB:2.39, ROE:14.94)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:20.9, PB:4.01, ROE:19.17)\n📋 【预览模式】将创建 23 条记录，补齐 0 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 35 只，研究已连接 0 只，研究信号 0 条"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 35,
+        "levels": {
+          "警告": 19,
+          "提示": 11,
+          "紧急": 5
+        },
+        "research_linked_count": 0,
+        "research_unavailable_count": 43,
+        "research_alert_count": 0
+      }
+    },
+    {
+      "id": "daily_success_20261128_102355.json",
+      "status": "success",
+      "timestamp": "2026-11-28T10:23:55.052142+08:00",
+      "sortKey": 20261128102355,
+      "durationSeconds": 45.1,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:9.25, PB:3.17, ROE:33.62)\n   ➕ 605117 德业股份 - 新增今日推荐 (PE:19.45, PB:9, ROE:46.27)\n   ➕ 002690 美亚光电 - 新增今日推荐 (PE:20.53, PB:5.48, ROE:26.71)\n   ➕ 603195 公牛集团 - 新增今日推荐 (PE:18.7, PB:4.61, ROE:24.67)\n   ➕ 002032 苏 泊 尔 - 新增今日推荐 (PE:19.38, PB:7.11, ROE:36.7)\n   ➕ 300628 亿联网络 - 新增今日推荐 (PE:18.59, PB:5.82, ROE:31.29)\n   ➕ 605099 共创草坪 - 新增今日推荐 (PE:15.31, PB:3.12, ROE:20.37)\n   ➕ 000333 美的集团 - 新增今日推荐 (PE:14.95, PB:3.19, ROE:21.23)\n   ➕ 300750 宁德时代 - 新增今日推荐 (PE:11.39, PB:2.58, ROE:22.67)\n   ➕ 605499 东鹏饮料 - 新增今日推荐 (PE:16.62, PB:4.3, ROE:25.86)\n   ➕ 300979 华利集团 - 新增今日推荐 (PE:17.69, PB:2.79, ROE:15.79)\n   ➕ 603605 珀莱雅 - 新增今日推荐 (PE:10.96, PB:3.01, ROE:27.25)\n   ➕ 300033 同花顺 - 新增今日推荐 (PE:39.33, PB:18.47, ROE:46.95)\n   ➕ 300705 九典制药 - 新增今日推荐 (PE:15.61, PB:1.81, ROE:11.45)\n   ➕ 002555 三七互娱 - 新增今日推荐 (PE:15.4, PB:2.39, ROE:14.94)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:20.9, PB:4.01, ROE:19.17)\n📋 【预览模式】将创建 23 条记录，补齐 0 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 35 只"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 35,
+        "levels": {
+          "警告": 19,
+          "提示": 11,
+          "紧急": 5
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261127_175344.json",
+      "status": "success",
+      "timestamp": "2026-11-27T17:53:44.101441+08:00",
+      "sortKey": 20261127175344,
+      "durationSeconds": 46,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   📌 603025 大豪科技 - 已有今日推荐记录，跳过\n   📌 601899 紫金矿业 - 已有今日推荐记录，跳过\n   📌 605117 德业股份 - 已有今日推荐记录，跳过\n   📌 002690 美亚光电 - 已有今日推荐记录，跳过\n   📌 301015 百洋制药 - 已有今日推荐记录，跳过\n   📌 300628 亿联网络 - 已有今日推荐记录，跳过\n   📌 605099 共创草坪 - 已有今日推荐记录，跳过\n   📌 688625 呈和科技 - 已有今日推荐记录，跳过\n   📌 300750 宁德时代 - 已有今日推荐记录，跳过\n   📌 603605 珀莱雅 - 已有今日推荐记录，跳过\n   📌 300033 同花顺 - 已有今日推荐记录，跳过\n   📌 300705 九典制药 - 已有今日推荐记录，跳过\n   📌 002594 比亚迪 - 已有今日推荐记录，跳过\n   📌 002555 三七互娱 - 已有今日推荐记录，跳过\n   📌 600563 法拉电子 - 已有今日推荐记录，跳过\n   📌 000858 五 粮 液 - 已有今日推荐记录，跳过\n✅ 无新记录需要创建（跳过 21 条已有记录）\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 21 只，触发预警 54 只"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 21,
+        "alerts": 54,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 21,
+        "alert_count": 54,
+        "levels": {
+          "警告": 30,
+          "提示": 16,
+          "紧急": 8
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261127_160108.json",
+      "status": "success",
+      "timestamp": "2026-11-27T16:01:08.314864+08:00",
+      "sortKey": 20261127160108,
+      "durationSeconds": 39.8,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 43 条记录到 <大A目录>/data/stock_history/stock_data_2026-11-27_20261127_160033.json\n🗑️ 已清理 2 个超过 30 天的备份"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:9.25, PB:3.17, ROE:12.76)\n   ➕ 605117 德业股份 - 新增今日推荐 (PE:19.45, PB:9, ROE:31.26)\n   ➕ 002690 美亚光电 - 新增今日推荐 (PE:20.53, PB:5.48, ROE:21.53)\n   ➕ 301015 百洋制药 - 新增今日推荐 (PE:55.96, PB:5.73, ROE:28.04)\n   ➕ 300628 亿联网络 - 新增今日推荐 (PE:18.59, PB:5.82, ROE:20.87)\n   ➕ 605099 共创草坪 - 新增今日推荐 (PE:15.31, PB:3.12, ROE:15.51)\n   ➕ 688625 呈和科技 - 新增今日推荐 (PE:44.75, PB:5.46, ROE:31.46)\n   ➕ 300750 宁德时代 - 新增今日推荐 (PE:11.39, PB:2.58, ROE:13.84)\n   ➕ 603605 珀莱雅 - 新增今日推荐 (PE:10.96, PB:3.01, ROE:12.65)\n   ➕ 300033 同花顺 - 新增今日推荐 (PE:39.33, PB:18.47, ROE:49.53)\n   ➕ 300705 九典制药 - 新增今日推荐 (PE:15.61, PB:1.81, ROE:10.12)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.94, PB:2.79, ROE:21.28)\n   ➕ 002555 三七互娱 - 新增今日推荐 (PE:15.4, PB:2.39, ROE:10.75)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:20.9, PB:4.01, ROE:21.65)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:23.1, PB:2.38, ROE:31.45)\n   ✅ 批次 1: 创建 21 条记录\n✅ 成功创建 21 条新记录\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 21 只，触发预警 53 只"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 21,
+        "alerts": 53,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 21,
+        "alert_count": 53,
+        "levels": {
+          "警告": 17,
+          "提示": 36
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261127_151617.json",
+      "status": "success",
+      "timestamp": "2026-11-27T15:16:17.101474+08:00",
+      "sortKey": 20261127151617,
+      "durationSeconds": 45.1,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   📄 第 22 页: 获取 50 条记录\n   📄 第 23 页: 获取 50 条记录\n   📄 第 24 页: 获取 50 条记录\n   📄 第 25 页: 获取 48 条记录\n   📁 现有 72 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 43 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n📋 【预览模式】将创建 4 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 20 只"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 20,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 20,
+        "levels": {
+          "警告": 14,
+          "提示": 6
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261127_142739.json",
+      "status": "success",
+      "timestamp": "2026-11-27T14:27:39.172956+08:00",
+      "sortKey": 20261127142739,
+      "durationSeconds": 39.4,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   📄 第 22 页: 获取 50 条记录\n   📄 第 23 页: 获取 50 条记录\n   📄 第 24 页: 获取 50 条记录\n   📄 第 25 页: 获取 48 条记录\n   📁 现有 72 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 43 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n📋 【预览模式】将创建 4 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 20 只"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 20,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 20,
+        "levels": {
+          "警告": 14,
+          "提示": 6
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261127_142553.json",
+      "status": "success",
+      "timestamp": "2026-11-27T14:25:53.425389+08:00",
+      "sortKey": 20261127142553,
+      "durationSeconds": 44.5,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   📄 第 22 页: 获取 50 条记录\n   📄 第 23 页: 获取 50 条记录\n   📄 第 24 页: 获取 50 条记录\n   📄 第 25 页: 获取 48 条记录\n   📁 现有 72 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 43 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n📋 【预览模式】将创建 4 条记录，未写入表格\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 43 只，可投资股票 0 只，触发预警 20 只"
+        }
+      ],
+      "stats": {
+        "records": 43,
+        "valid": 43,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 20,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 43,
+        "investable_count": 0,
+        "alert_count": 20,
+        "levels": {
+          "警告": 14,
+          "提示": 6
+        }
+      }
+    },
+    {
+      "id": "daily_failure_20261127_142231.json",
+      "status": "failure",
+      "timestamp": "2026-11-27T14:22:31.260329+08:00",
+      "sortKey": 20261127142231,
+      "durationSeconds": 0,
+      "failedStep": "预警计算",
+      "error": "get_stock_data_fast() got an unexpected keyword argument 'today_only'",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "\n📊 步骤 1: 获取现有记录...\n   ⚠️ JSON 解析失败: Expecting property name enclosed in double quotes: line 2360 column 9 (char 58603)\n   📁 现有 0 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 43 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n   ✅ 批次 1: 创建 4 条记录\n✅ 成功创建 4 条新记录\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_failure_20261127_142212.json",
+      "status": "failure",
+      "timestamp": "2026-11-27T14:22:12.486960+08:00",
+      "sortKey": 20261127142212,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "腾讯行情同步返回失败",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": false,
+          "returncode": 1,
+          "detail": "同步函数返回失败"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_failure_20261127_142125.json",
+      "status": "failure",
+      "timestamp": "2026-11-27T14:21:25.230649+08:00",
+      "sortKey": 20261127142125,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "腾讯行情同步返回失败",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": false,
+          "returncode": 1,
+          "detail": "同步函数返回失败"
+        }
+      ],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    },
+    {
+      "id": "daily_success_20261126_184342.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:43:42.606284+08:00",
+      "sortKey": 20261126184342,
+      "durationSeconds": 12.8,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "\n📊 步骤 1: 获取现有记录...\n   📄 第 1 页: 获取 15 条记录\n   📁 现有 15 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 50 条记录\n   📄 第 2 页: 获取 23 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   📌 601899 紫金矿业 - 已有今日推荐记录，跳过\n   📌 002594 比亚迪 - 已有今日推荐记录，跳过\n   📌 600563 法拉电子 - 已有今日推荐记录，跳过\n   📌 000858 五 粮 液 - 已有今日推荐记录，跳过\n✅ 无新记录需要创建（跳过 4 条已有记录）\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 15 只，触发预警 35 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 15,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 15,
+        "alert_count": 35,
+        "levels": {
+          "警告": 18,
+          "提示": 17
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261126_183908.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:39:08.339076+08:00",
+      "sortKey": 20261126183908,
+      "durationSeconds": 26.3,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 73 条记录到 <大A目录>/data/stock_history/stock_data_2026-11-26_20261126_183844.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "\n📊 步骤 1: 获取现有记录...\n   📄 第 1 页: 获取 15 条记录\n   📁 现有 15 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 50 条记录\n   📄 第 2 页: 获取 23 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   📌 601899 紫金矿业 - 已有今日推荐记录，跳过\n   📌 002594 比亚迪 - 已有今日推荐记录，跳过\n   📌 600563 法拉电子 - 已有今日推荐记录，跳过\n   📌 000858 五 粮 液 - 已有今日推荐记录，跳过\n✅ 无新记录需要创建（跳过 4 条已有记录）\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 15 只，触发预警 35 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 15,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 15,
+        "alert_count": 35,
+        "levels": {
+          "警告": 18,
+          "提示": 17
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261126_183030.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:30:30.800916+08:00",
+      "sortKey": 20261126183030,
+      "durationSeconds": 26.6,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 73 条记录到 <大A目录>/data/stock_history/stock_data_2026-11-26_20261126_183006.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "\n📊 步骤 1: 获取现有记录...\n   📄 第 1 页: 获取 15 条记录\n   📁 现有 15 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 50 条记录\n   📄 第 2 页: 获取 23 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   📌 601899 紫金矿业 - 已有今日推荐记录，跳过\n   📌 002594 比亚迪 - 已有今日推荐记录，跳过\n   📌 600563 法拉电子 - 已有今日推荐记录，跳过\n   📌 000858 五 粮 液 - 已有今日推荐记录，跳过\n✅ 无新记录需要创建（跳过 4 条已有记录）\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 15 只，触发预警 35 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 15,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 15,
+        "alert_count": 35,
+        "levels": {
+          "警告": 18,
+          "提示": 17
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261126_182959.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:29:59.330841+08:00",
+      "sortKey": 20261126182959,
+      "durationSeconds": 12.6,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "\n📊 步骤 1: 获取现有记录...\n   📄 第 1 页: 获取 15 条记录\n   📁 现有 15 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 50 条记录\n   📄 第 2 页: 获取 23 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   📌 601899 紫金矿业 - 已有今日推荐记录，跳过\n   📌 002594 比亚迪 - 已有今日推荐记录，跳过\n   📌 600563 法拉电子 - 已有今日推荐记录，跳过\n   📌 000858 五 粮 液 - 已有今日推荐记录，跳过\n✅ 无新记录需要创建（跳过 4 条已有记录）\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 15 只，触发预警 35 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 15,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 15,
+        "alert_count": 35,
+        "levels": {
+          "警告": 18,
+          "提示": 17
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261126_182806.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:28:06.807114+08:00",
+      "sortKey": 20261126182806,
+      "durationSeconds": 89,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "历史备份",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已备份 73 条记录到 <大A目录>/data/stock_history/stock_data_2026-11-26_20261126_182640.json"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "   📄 第 16 页: 获取 50 条记录\n   ⚠️ mcporter 调用失败: query_records 返回错误：请求超时\n   📁 现有 60 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 50 条记录\n   📄 第 2 页: 获取 23 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   📌 601899 紫金矿业 - 已有今日推荐记录，跳过\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   📌 600563 法拉电子 - 已有今日推荐记录，跳过\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n   ✅ 批次 1: 创建 2 条记录\n✅ 成功创建 2 条新记录\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 15 只，触发预警 35 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 15,
+        "alerts": 35,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 15,
+        "alert_count": 35,
+        "levels": {
+          "警告": 18,
+          "提示": 17
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261126_182405.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:24:05.984875+08:00",
+      "sortKey": 20261126182405,
+      "durationSeconds": 45,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 第 1 页: 获取 0 条记录\n   📁 现有 0 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 73 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n📋 【预览模式】将新增 4 条记录\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 13 只，触发预警 33 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 13,
+        "alerts": 33,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 13,
+        "alert_count": 33,
+        "levels": {
+          "警告": 18,
+          "提示": 15
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261126_182139.json",
+      "status": "success",
+      "timestamp": "2026-11-26T18:21:39.310476+08:00",
+      "sortKey": 20261126182139,
+      "durationSeconds": 45.4,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 第 1 页: 获取 0 条记录\n   📁 现有 0 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 73 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n📋 【预览模式】将新增 4 条记录\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 73 只，可投资股票 1246 只，触发预警 1236 只"
+        }
+      ],
+      "stats": {
+        "records": 73,
+        "valid": 43,
+        "updatedToday": 43,
+        "investable": 1246,
+        "alerts": 1236,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {
+        "monitor_count": 73,
+        "investable_count": 1246,
+        "alert_count": 1236,
+        "levels": {
+          "警告": 245,
+          "提示": 991
+        }
+      }
+    },
+    {
+      "id": "daily_failure_20261126_182039.json",
+      "status": "failure",
+      "timestamp": "2026-11-26T18:20:39.682870+08:00",
+      "sortKey": 20261126182039,
+      "durationSeconds": 0,
+      "failedStep": "腾讯行情同步",
+      "error": "name 'FIELD_IDS' is not defined",
+      "components": [],
+      "stats": {
+        "records": 0,
+        "valid": 0,
+        "updatedToday": 0,
+        "investable": 0,
+        "alerts": 0,
+        "actionGuidance": 0,
+        "operationAdviceFilled": 0
+      },
+      "monitor": {}
+    }
+  ]
+}

@@ -7,7 +7,10 @@ const state = {
   pageSize: 20,
   pagination: null,
   loadingRecords: false,
+  staticCache: new Map(),
 };
+
+const staticMode = document.querySelector('meta[name="data-mode"]')?.content === "static";
 
 const elements = {
   globalMessage: document.querySelector("#global-message"),
@@ -41,6 +44,8 @@ const elements = {
   sourceQuality: document.querySelector("#source-quality"),
   sourceLogs: document.querySelector("#source-logs"),
   sourceResearch: document.querySelector("#source-research"),
+  dataModeBadge: document.querySelector("#data-mode-badge"),
+  sourceBoundary: document.querySelector("#source-boundary"),
   runsBody: document.querySelector("#runs-body"),
   runCount: document.querySelector("#run-count"),
   queueFilter: document.querySelector("#queue-filter"),
@@ -118,6 +123,9 @@ function setGlobalMessage(message = "", type = "") {
 }
 
 async function api(path, options = {}) {
+  if (staticMode && path.startsWith("/api/")) {
+    return staticApi(path);
+  }
   const response = await fetch(path, {
     ...options,
     headers: { Accept: "application/json", ...(options.headers || {}) },
@@ -127,6 +135,67 @@ async function api(path, options = {}) {
     throw new Error(data.detail || data.error || `请求失败：${response.status}`);
   }
   return data;
+}
+
+async function fetchStatic(name) {
+  if (!state.staticCache.has(name)) {
+    state.staticCache.set(
+      name,
+      fetch(`./data/${name}.json`, {
+        headers: { Accept: "application/json" },
+        cache: "no-cache",
+      }).then(async (response) => {
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          throw new Error(data.error || `静态数据读取失败：${response.status}`);
+        }
+        return data;
+      }),
+    );
+  }
+  return state.staticCache.get(name);
+}
+
+async function staticApi(requestPath) {
+  const requestUrl = new URL(requestPath, window.location.href);
+  if (requestUrl.pathname === "/api/dashboard") return fetchStatic("dashboard");
+  if (requestUrl.pathname === "/api/runs") return fetchStatic("runs");
+  if (requestUrl.pathname === "/api/quality") return fetchStatic("quality");
+  if (requestUrl.pathname === "/api/sources") return fetchStatic("sources");
+  if (requestUrl.pathname === "/api/records") {
+    const payload = await fetchStatic("records");
+    const search = String(requestUrl.searchParams.get("search") || "").trim().toLowerCase();
+    const queue = String(requestUrl.searchParams.get("queue") || "全部");
+    const page = Math.max(1, Number(requestUrl.searchParams.get("page") || 1));
+    const pageSize = Math.min(
+      100,
+      Math.max(10, Number(requestUrl.searchParams.get("pageSize") || 20)),
+    );
+    const filtered = (payload.items || []).filter((record) => {
+      const queueMatch = queue === "全部" || record.queue === queue;
+      const haystack =
+        `${record.code} ${record.name} ${record.industry} ${record.suggestion}`.toLowerCase();
+      return queueMatch && (!search || haystack.includes(search));
+    });
+    const start = (page - 1) * pageSize;
+    return {
+      items: filtered.slice(start, start + pageSize),
+      pagination: {
+        page,
+        pageSize,
+        total: filtered.length,
+        pages: Math.max(1, Math.ceil(filtered.length / pageSize)),
+      },
+    };
+  }
+  throw new Error("静态页面请求了不存在的接口");
+}
+
+function configureDataSourceMode() {
+  if (!staticMode) return;
+  elements.dataModeBadge.textContent = "公开静态快照";
+  elements.sourceBoundary.textContent =
+    "当前展示发布时生成的大A本地只读快照；页面不登录、不直连、不写入钉钉，也不会自动读取发布后的本机更新。";
 }
 
 function renderDiagnosis(diagnosis) {
@@ -427,4 +496,5 @@ for (const link of document.querySelectorAll(".nav-item")) {
   });
 }
 
+configureDataSourceMode();
 loadDashboard();

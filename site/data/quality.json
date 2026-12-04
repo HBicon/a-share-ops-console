@@ -1,0 +1,56 @@
+{
+  "quality": {
+    "status": "healthy",
+    "score": 100,
+    "summary": {
+      "checks": 26,
+      "passed": 26,
+      "warnings": 0,
+      "critical": 0,
+      "company_count": 40,
+      "review_mode": "personal_machine_expert",
+      "human_review_completed": 0,
+      "personal_machine_review_completed": 40,
+      "expert_review_passed": true
+    },
+    "safety": {
+      "safe_for_market_monitoring": true,
+      "safe_for_research": true,
+      "safe_for_value_conclusion": true,
+      "safe_for_institutional_value_conclusion": false,
+      "reason": "未发现关键数据完整性问题。"
+    },
+    "reason": ""
+  },
+  "warnings": {
+    "missingGuidance": 0,
+    "legacyGuidanceFormat": 30
+  },
+  "progress": {
+    "runId": "2026-12-03T16:01:45.360345+08:00",
+    "status": "failed",
+    "currentStep": "历史备份",
+    "startedAt": "2026-12-03T16:01:45.360345+08:00",
+    "updatedAt": "2026-12-03T16:01:51.036433+08:00",
+    "steps": [
+      {
+        "name": "初始化",
+        "status": "success",
+        "updatedAt": "2026-12-03T16:01:45.360357+08:00",
+        "detail": ""
+      },
+      {
+        "name": "质量门禁预检",
+        "status": "success",
+        "updatedAt": "2026-12-03T16:01:45.681941+08:00",
+        "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+      },
+      {
+        "name": "历史备份",
+        "status": "failed",
+        "updatedAt": "2026-12-03T16:01:51.036433+08:00",
+        "detail": "❌ 股票历史备份失败：监控股票池没有记录，停止备份"
+      }
+    ]
+  }
+}

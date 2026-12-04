@@ -1,0 +1,3955 @@
+{
+  "items": [
+    {
+      "recordId": "0ICtZt5TUj",
+      "code": "603855",
+      "name": "华荣股份",
+      "industry": "机械",
+      "price": 18.52,
+      "changeAmount": 0.08,
+      "changePercent": 0.43,
+      "pe": 16.3,
+      "pb": 2.99,
+      "roe": 16.9,
+      "score": 100,
+      "suggestion": "卖出",
+      "position": 0,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:51:25+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 84.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:51:25+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:51:30+08:00",
+          "evidencePath": "<大A目录>/research/603855/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:51:40.328Z"
+      }
+    },
+    {
+      "recordId": "0uIvZ7KXm6",
+      "code": "603529",
+      "name": "爱玛科技",
+      "industry": "交运",
+      "price": 21.44,
+      "changeAmount": -0.46,
+      "changePercent": -2.1,
+      "pe": 15.04,
+      "pb": 1.89,
+      "roe": 9.1,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 26.09,
+      "stopPrice": 20,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:51:41+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 88.8,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:51:41+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:51:46+08:00",
+          "evidencePath": "<大A目录>/research/603529/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.590Z"
+      }
+    },
+    {
+      "recordId": "1YNvmGesZR",
+      "code": "603298",
+      "name": "杭叉集团",
+      "industry": "机械",
+      "price": 23.04,
+      "changeAmount": -0.37,
+      "changePercent": -1.58,
+      "pe": 13.54,
+      "pb": 2.42,
+      "roe": 13.77,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 30,
+      "targetPrice": 20.03,
+      "stopPrice": 20.67,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "❌ 卖出/减仓 - 连续下跌趋势，建议减仓或止损，观望为主",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:51:57+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 48.8,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:51:57+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:52:03+08:00",
+          "evidencePath": "<大A目录>/research/603298/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:52:15.585Z"
+      }
+    },
+    {
+      "recordId": "27wwl2ZfU9",
+      "code": "600873",
+      "name": "梅花生物",
+      "industry": "化工",
+      "price": 6.23,
+      "changeAmount": -0.24,
+      "changePercent": -3.71,
+      "pe": 18.05,
+      "pb": 1.11,
+      "roe": 5.32,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:52:16+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 6.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:52:16+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:52:21+08:00",
+          "evidencePath": "<大A目录>/research/600873/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:52:29.948Z"
+      }
+    },
+    {
+      "recordId": "2wpt1HsGMf",
+      "code": "600938",
+      "name": "中国海油",
+      "industry": "其他",
+      "price": 30.85,
+      "changeAmount": -0.05,
+      "changePercent": -0.16,
+      "pe": 10.53,
+      "pb": 1.73,
+      "roe": 12.01,
+      "score": 52.9,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核；多方法交叉估值（partial）：完成第二种模型、历史分位、同业比较和差异解释。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.8666666666666667,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:52:30+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 28.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:52:30+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:52:34+08:00",
+          "evidencePath": "<大A目录>/research/600938/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:52:43.398Z"
+      }
+    },
+    {
+      "recordId": "3BMt3oCrrn",
+      "code": "300415",
+      "name": "伊之密",
+      "industry": "机械",
+      "price": 17.44,
+      "changeAmount": -0.1,
+      "changePercent": -0.57,
+      "pe": 13.41,
+      "pb": 2.36,
+      "roe": 11.53,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 20.29,
+      "stopPrice": 15.56,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:52:44+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 13.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:52:44+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:52:49+08:00",
+          "evidencePath": "<大A目录>/research/300415/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:52:59.838Z"
+      }
+    },
+    {
+      "recordId": "3hSM92TDgX",
+      "code": "600132",
+      "name": "重庆啤酒",
+      "industry": "啤酒",
+      "price": 40.75,
+      "changeAmount": 0.2,
+      "changePercent": 0.49,
+      "pe": 17.78,
+      "pb": 10.37,
+      "roe": 16.02,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 67.25,
+      "stopPrice": 36.5,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【持有管理】仅管理已有仓位，不新增。下一步：已有仓位可按已复核的风险参照继续观察；没有仓位时保持空仓，新增仓位必须重新满足建仓门禁。 参照：基准价值参照 67.25；乐观价值参照 119.02；风险参照 36.50。 关注：趋势未跌破关键风险参照；基本面和估值假设没有出现反向实质变化。 禁止：不把“持有”标签理解为允许买入；不在现有仓位上无条件加仓。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "持有管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:53:00+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 59.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:53:00+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:53:05+08:00",
+          "evidencePath": "<大A目录>/research/600132/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:53:12.030Z"
+      }
+    },
+    {
+      "recordId": "3sfkXaDKsi",
+      "code": "600803",
+      "name": "新奥股份",
+      "industry": "其他",
+      "price": 21.69,
+      "changeAmount": 0.32,
+      "changePercent": 1.5,
+      "pe": 16.26,
+      "pb": 2.96,
+      "roe": 14.34,
+      "score": 53.1,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.9333333333333333,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:53:12+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 89.8,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:53:12+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:53:20+08:00",
+          "evidencePath": "<大A目录>/research/600803/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:53:29.273Z"
+      }
+    },
+    {
+      "recordId": "4UCab2XJ9x",
+      "code": "002595",
+      "name": "豪迈科技",
+      "industry": "机械",
+      "price": 42.12,
+      "changeAmount": -0.5,
+      "changePercent": -1.17,
+      "pe": 22.03,
+      "pb": 3.8,
+      "roe": 20.41,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 49.7,
+      "stopPrice": 38.11,
+      "kline": "锤子线",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "✅ 关注买入 - 下跌后出现长下影，可能反弹，配合成交量确认",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:53:30+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 57.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:53:30+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:53:35+08:00",
+          "evidencePath": "<大A目录>/research/002595/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.594Z"
+      }
+    },
+    {
+      "recordId": "5w34CA5jzo",
+      "code": "000895",
+      "name": "双汇发展",
+      "industry": "食品",
+      "price": 26.71,
+      "changeAmount": 0.48,
+      "changePercent": 1.83,
+      "pe": 19.33,
+      "pb": 4.16,
+      "roe": 18.13,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 30.11,
+      "stopPrice": 23.08,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:53:46+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 91.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:53:46+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:53:52+08:00",
+          "evidencePath": "<大A目录>/research/000895/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.598Z"
+      }
+    },
+    {
+      "recordId": "6azos4lpq7",
+      "code": "603565",
+      "name": "中谷物流",
+      "industry": "交运",
+      "price": 12.66,
+      "changeAmount": -0.1,
+      "changePercent": -0.78,
+      "pe": 10.56,
+      "pb": 2.25,
+      "roe": 13.29,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:54:03+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 86.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:54:03+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:54:08+08:00",
+          "evidencePath": "<大A目录>/research/603565/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.604Z"
+      }
+    },
+    {
+      "recordId": "6iH7tWIrXv",
+      "code": "001221",
+      "name": "悍高集团",
+      "industry": "轻工",
+      "price": 34.48,
+      "changeAmount": -0.22,
+      "changePercent": -0.63,
+      "pe": 19.13,
+      "pb": 4.36,
+      "roe": 19.61,
+      "score": 51.5,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据；个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.8,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:54:17+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 31.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:54:16+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:54:18+08:00",
+          "evidencePath": "<大A目录>/research/001221/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:54:26.341Z"
+      }
+    },
+    {
+      "recordId": "7Adt1RyTpg",
+      "code": "000651",
+      "name": "格力电器",
+      "industry": "家电",
+      "price": 39.89,
+      "changeAmount": -0.23,
+      "changePercent": -0.57,
+      "pe": 9,
+      "pb": 1.48,
+      "roe": 7.7,
+      "score": 100,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": 19.10643471420997,
+      "stopPrice": 36.01,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【退出管理】已有仓位按条件分批退出。下一步：已有仓位按已复核方案分批降低；无仓位不建立新仓。每批执行前复核估值、流动性和基本面失效条件。 参照：风险参照 36.01。 关注：现价仍高于条件化价值基准或已出现明确失效条件；成交量和流动性能够承接分批执行。 禁止：不因单一价格信号机械一次性清仓；不在缺少流动性时集中执行。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "退出管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:34:11+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "staged_exit",
+          "actionLabel": "条件化分批减仓",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:34:27+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 90.8,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:34:27+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:34:15+08:00",
+          "evidencePath": "<大A目录>/research/000651/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:34:27.796Z"
+      }
+    },
+    {
+      "recordId": "81prGEAenl",
+      "code": "601127",
+      "name": "赛力斯",
+      "industry": "新能源车",
+      "price": 40.09,
+      "changeAmount": -1.15,
+      "changePercent": -2.79,
+      "pe": 200.94,
+      "pb": 1.84,
+      "roe": 11.72,
+      "score": 36.9,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": 49.37,
+      "stopPrice": 37.85,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】停止交易动作，先解除研究阻断。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：个人机器专家复核（blocked）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "blocked",
+          "verdict": "存在数据冲突或审计阻断，不能形成股票价值结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.9333333333333333,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:35:31+08:00"
+        },
+        "decision": {
+          "status": "research_only",
+          "action": "research_only",
+          "actionLabel": "研究阶段：不生成交易动作",
+          "readinessStatus": "blocked",
+          "decisionAllowed": false,
+          "generatedAt": "2026-12-01T12:35:47+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 6.8,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:35:47+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:35:35+08:00",
+          "evidencePath": "<大A目录>/research/601127/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:35:47.100Z"
+      }
+    },
+    {
+      "recordId": "9Mh2tUjNaJ",
+      "code": "600809",
+      "name": "山西汾酒",
+      "industry": "白酒",
+      "price": 139.6,
+      "changeAmount": 4.62,
+      "changePercent": 3.42,
+      "pe": 18.55,
+      "pb": 4.26,
+      "roe": 13.91,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 157.48,
+      "stopPrice": 120.73,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:08:54+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 89.5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:08:54+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:08:58+08:00",
+          "evidencePath": "<大A目录>/research/600809/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.608Z"
+      }
+    },
+    {
+      "recordId": "APpveIwkU1",
+      "code": "600519",
+      "name": "贵州茅台",
+      "industry": "白酒",
+      "price": 1481.78,
+      "changeAmount": 0.72,
+      "changePercent": 0.05,
+      "pe": 22.55,
+      "pb": 6.83,
+      "roe": 22.5,
+      "score": 100,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": 769.1104044378208,
+      "stopPrice": 1228.1,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【退出管理】已有仓位按条件分批退出。下一步：已有仓位按已复核方案分批降低；无仓位不建立新仓。每批执行前复核估值、流动性和基本面失效条件。 参照：风险参照 1228.10。 关注：现价仍高于条件化价值基准或已出现明确失效条件；成交量和流动性能够承接分批执行。 禁止：不因单一价格信号机械一次性清仓；不在缺少流动性时集中执行。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "退出管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:35:08+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "staged_exit",
+          "actionLabel": "条件化分批减仓",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:35:20+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 88.9,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:35:20+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:35:11+08:00",
+          "evidencePath": "<大A目录>/research/600519/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:35:20.287Z"
+      }
+    },
+    {
+      "recordId": "AkJFOfuPZD",
+      "code": "603170",
+      "name": "宝立食品",
+      "industry": "食品",
+      "price": 13.75,
+      "changeAmount": 0.46,
+      "changePercent": 3.46,
+      "pe": 19.61,
+      "pb": 3.63,
+      "roe": 20.94,
+      "score": 69.6,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.8,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:54:42+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 88.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:54:42+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:54:46+08:00",
+          "evidencePath": "<大A目录>/research/603170/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:54:53.143Z"
+      }
+    },
+    {
+      "recordId": "BSCyCyHp30",
+      "code": "600989",
+      "name": "宝丰能源",
+      "industry": "化工",
+      "price": 20.74,
+      "changeAmount": -0.02,
+      "changePercent": -0.1,
+      "pe": 9.1,
+      "pb": 2.68,
+      "roe": 13.4,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 24.12,
+      "stopPrice": 18.49,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "❌ 卖出/减仓 - 连续下跌趋势，建议减仓或止损，观望为主",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:54:53+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 25.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:54:53+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:54:58+08:00",
+          "evidencePath": "<大A目录>/research/600989/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:55:08.699Z"
+      }
+    },
+    {
+      "recordId": "BY9Anj0zQh",
+      "code": "000408",
+      "name": "藏格矿业",
+      "industry": "有色",
+      "price": 62.68,
+      "changeAmount": 0.48,
+      "changePercent": 0.77,
+      "pe": 13.64,
+      "pb": 5.44,
+      "roe": 25.53,
+      "score": 66.6,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 75.5,
+      "stopPrice": 57.89,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "❌ 卖出/减仓 - 连续下跌趋势，建议减仓或止损，观望为主",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.9333333333333333,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:55:09+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 15.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:55:09+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:55:14+08:00",
+          "evidencePath": "<大A目录>/research/000408/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:55:26.860Z"
+      }
+    },
+    {
+      "recordId": "CBkF14Hq2r",
+      "code": "603173",
+      "name": "福斯达",
+      "industry": "机械",
+      "price": 32.84,
+      "changeAmount": 0.84,
+      "changePercent": 2.63,
+      "pe": 13.84,
+      "pb": 2.45,
+      "roe": 12.47,
+      "score": 60,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 36.6,
+      "stopPrice": 28.06,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据；个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.8,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:55:27+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 79.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:55:27+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:55:31+08:00",
+          "evidencePath": "<大A目录>/research/603173/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:55:40.780Z"
+      }
+    },
+    {
+      "recordId": "Cv38nt24u7",
+      "code": "603444",
+      "name": "吉比特",
+      "industry": "游戏",
+      "price": 320.25,
+      "changeAmount": -2.88,
+      "changePercent": -0.89,
+      "pe": 10.66,
+      "pb": 4.28,
+      "roe": 12.86,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 387.18,
+      "stopPrice": 296.84,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:55:41+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 31.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:55:41+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:55:46+08:00",
+          "evidencePath": "<大A目录>/research/603444/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:55:55.734Z"
+      }
+    },
+    {
+      "recordId": "EY7xwc9wWr",
+      "code": "603025",
+      "name": "大豪科技",
+      "industry": "电子",
+      "price": 12.01,
+      "changeAmount": 0.27,
+      "changePercent": 2.3,
+      "pe": 15.22,
+      "pb": 4.46,
+      "roe": 18.89,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 13.9,
+      "stopPrice": 10.65,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:55:56+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 11.6,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:55:56+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:56:00+08:00",
+          "evidencePath": "<大A目录>/research/603025/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:56:09.178Z"
+      }
+    },
+    {
+      "recordId": "F2LUyLfGOw",
+      "code": "300487",
+      "name": "蓝晓科技",
+      "industry": "化工",
+      "price": 60.2,
+      "changeAmount": 0.54,
+      "changePercent": 0.91,
+      "pe": 34.36,
+      "pb": 6.46,
+      "roe": 34.17,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 71.58,
+      "stopPrice": 54.88,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "❌ 卖出/减仓 - 连续下跌趋势，建议减仓或止损，观望为主",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:56:09+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 32.2,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:56:09+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:56:15+08:00",
+          "evidencePath": "<大A目录>/research/300487/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:56:23.694Z"
+      }
+    },
+    {
+      "recordId": "F5edoFkC86",
+      "code": "601899",
+      "name": "紫金矿业",
+      "industry": "有色",
+      "price": 24.26,
+      "changeAmount": -0.49,
+      "changePercent": -1.98,
+      "pe": 9.03,
+      "pb": 3.09,
+      "roe": 12.46,
+      "score": 47,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 29.82,
+      "stopPrice": 22.86,
+      "kline": "锤子线",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "✅ 关注买入 - 下跌后出现长下影，可能反弹，配合成交量确认",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.9375,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:36:02+08:00"
+        },
+        "decision": {
+          "status": "research_only",
+          "action": "research_only",
+          "actionLabel": "研究阶段：不生成交易动作",
+          "readinessStatus": "conditional_value_range_only",
+          "decisionAllowed": false,
+          "generatedAt": "2026-12-01T12:36:19+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 14.4,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:36:19+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:36:06+08:00",
+          "evidencePath": "<大A目录>/research/601899/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:36:19.372Z"
+      }
+    },
+    {
+      "recordId": "FVDLZayNNd",
+      "code": "605117",
+      "name": "德业股份",
+      "industry": "电器",
+      "price": 75.53,
+      "changeAmount": -0.36,
+      "changePercent": -0.47,
+      "pe": 18.87,
+      "pb": 8.73,
+      "roe": 30.33,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 20,
+      "targetPrice": 67.56,
+      "stopPrice": 65.82,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【持有管理】仅管理已有仓位，不新增。下一步：已有仓位可按已复核的风险参照继续观察；没有仓位时保持空仓，新增仓位必须重新满足建仓门禁。 参照：基准价值参照 67.56；乐观价值参照 110.04；风险参照 65.82。 关注：趋势未跌破关键风险参照；基本面和估值假设没有出现反向实质变化。 禁止：不把“持有”标签理解为允许买入；不在现有仓位上无条件加仓。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "持有管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:09:09+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 28.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:09:09+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:09:14+08:00",
+          "evidencePath": "<大A目录>/research/605117/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:09:20.497Z"
+      }
+    },
+    {
+      "recordId": "GmPRuSzI9T",
+      "code": "601318",
+      "name": "中国平安",
+      "industry": "保险",
+      "price": 55.56,
+      "changeAmount": -0.64,
+      "changePercent": -1.14,
+      "pe": 10.21,
+      "pb": 0.96,
+      "roe": 7.46,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 58.15,
+      "stopPrice": 50.11,
+      "kline": "锤子线",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【持有管理】仅管理已有仓位，不新增。下一步：已有仓位可按已复核的风险参照继续观察；没有仓位时保持空仓，新增仓位必须重新满足建仓门禁。 参照：基准价值参照 58.15；乐观价值参照 64.79；风险参照 50.11。 关注：趋势未跌破关键风险参照；基本面和估值假设没有出现反向实质变化。 禁止：不把“持有”标签理解为允许买入；不在现有仓位上无条件加仓。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "持有管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:35:47+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "hold",
+          "actionLabel": "持有观察",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:36:01+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 71,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:36:01+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:35:52+08:00",
+          "evidencePath": "<大A目录>/research/601318/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:36:01.825Z"
+      }
+    },
+    {
+      "recordId": "HJXrm807tL",
+      "code": "001395",
+      "name": "亚联机械",
+      "industry": "机械",
+      "price": 22.34,
+      "changeAmount": 0.01,
+      "changePercent": 0.04,
+      "pe": 10.84,
+      "pb": 1.95,
+      "roe": 13.55,
+      "score": 58,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据；个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.8,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:09:21+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 14.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:09:21+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:09:22+08:00",
+          "evidencePath": "<大A目录>/research/001395/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:09:34.090Z"
+      }
+    },
+    {
+      "recordId": "IGM4aqnLPy",
+      "code": "002690",
+      "name": "美亚光电",
+      "industry": "机械",
+      "price": 17.81,
+      "changeAmount": 0.04,
+      "changePercent": 0.23,
+      "pe": 20.83,
+      "pb": 5.57,
+      "roe": 21.85,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 21.06,
+      "stopPrice": 16.15,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:56:47+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 90.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:56:47+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:56:52+08:00",
+          "evidencePath": "<大A目录>/research/002690/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.612Z"
+      }
+    },
+    {
+      "recordId": "IKvMZcw6Z7",
+      "code": "603568",
+      "name": "伟明环保",
+      "industry": "其他",
+      "price": 12.78,
+      "changeAmount": -0.28,
+      "changePercent": -2.14,
+      "pe": 17.67,
+      "pb": 1.75,
+      "roe": 11.83,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:09:34+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 24.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:09:34+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:09:40+08:00",
+          "evidencePath": "<大A目录>/research/603568/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:09:49.172Z"
+      }
+    },
+    {
+      "recordId": "IUDx5fTrE8",
+      "code": "600285",
+      "name": "羚锐制药",
+      "industry": "医药",
+      "price": 23.53,
+      "changeAmount": -0.19,
+      "changePercent": -0.8,
+      "pe": 16.13,
+      "pb": 3.86,
+      "roe": 17.57,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:09:50+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 90.1,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:09:50+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:09:55+08:00",
+          "evidencePath": "<大A目录>/research/600285/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.618Z"
+      }
+    },
+    {
+      "recordId": "IXm4iMItNU",
+      "code": "301015",
+      "name": "百洋制药",
+      "industry": "医药",
+      "price": 26.87,
+      "changeAmount": 0.86,
+      "changePercent": 3.31,
+      "pe": 59.38,
+      "pb": 6.08,
+      "roe": 29.75,
+      "score": 100,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": 30.38,
+      "stopPrice": 20.46,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:57:34+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 83.6,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:57:34+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:57:40+08:00",
+          "evidencePath": "<大A目录>/research/301015/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:57:48.381Z"
+      }
+    },
+    {
+      "recordId": "K88Op7MkbU",
+      "code": "603871",
+      "name": "嘉友国际",
+      "industry": "交运",
+      "price": 11.94,
+      "changeAmount": -0.22,
+      "changePercent": -1.81,
+      "pe": 11.8,
+      "pb": 2.64,
+      "roe": 14.31,
+      "score": 100,
+      "suggestion": "持有",
+      "position": null,
+      "targetPrice": 19.35,
+      "stopPrice": 10.52,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【持有管理】仅管理已有仓位，不新增。下一步：已有仓位可按已复核的风险参照继续观察；没有仓位时保持空仓，新增仓位必须重新满足建仓门禁。 参照：基准价值参照 19.35；乐观价值参照 34.13；风险参照 10.52。 关注：趋势未跌破关键风险参照；基本面和估值假设没有出现反向实质变化。 禁止：不把“持有”标签理解为允许买入；不在现有仓位上无条件加仓。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "持有管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:57:49+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 71.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:57:49+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:57:54+08:00",
+          "evidencePath": "<大A目录>/research/603871/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:58:02.478Z"
+      }
+    },
+    {
+      "recordId": "NBVTaoM4hG",
+      "code": "603195",
+      "name": "公牛集团",
+      "industry": "电器",
+      "price": 40.84,
+      "changeAmount": -0.36,
+      "changePercent": -0.87,
+      "pe": 18.77,
+      "pb": 4.63,
+      "roe": 18.09,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 48.82,
+      "stopPrice": 37.43,
+      "kline": "锤子线",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "✅ 关注买入 - 下跌后出现长下影，可能反弹，配合成交量确认",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:58:03+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 92.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:58:03+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:58:08+08:00",
+          "evidencePath": "<大A目录>/research/603195/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.623Z"
+      }
+    },
+    {
+      "recordId": "NmAtUwre1u",
+      "code": "601168",
+      "name": "西部矿业",
+      "industry": "有色",
+      "price": 25.88,
+      "changeAmount": -0.09,
+      "changePercent": -0.35,
+      "pe": 8.24,
+      "pb": 2.46,
+      "roe": 16.93,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 31.25,
+      "stopPrice": 23.96,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "❌ 卖出/减仓 - 连续下跌趋势，建议减仓或止损，观望为主",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:58:17+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 15.6,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:58:17+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:58:23+08:00",
+          "evidencePath": "<大A目录>/research/601168/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:58:34.798Z"
+      }
+    },
+    {
+      "recordId": "O9aKRfOmLf",
+      "code": "002050",
+      "name": "三花智控",
+      "industry": "家电",
+      "price": 34.91,
+      "changeAmount": -0.29,
+      "changePercent": -0.82,
+      "pe": 37.79,
+      "pb": 4.48,
+      "roe": 36.16,
+      "score": 100,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": null,
+      "stopPrice": 30.12,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【退出管理】已有仓位按条件分批退出。下一步：已有仓位按已复核方案分批降低；无仓位不建立新仓。每批执行前复核估值、流动性和基本面失效条件。 参照：风险参照 30.12。 关注：现价仍高于条件化价值基准或已出现明确失效条件；成交量和流动性能够承接分批执行。 禁止：不因单一价格信号机械一次性清仓；不在缺少流动性时集中执行。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "退出管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:58:35+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 29.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:58:35+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:58:40+08:00",
+          "evidencePath": "<大A目录>/research/002050/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:58:51.071Z"
+      }
+    },
+    {
+      "recordId": "OGhTBlYNRD",
+      "code": "002032",
+      "name": "苏 泊 尔",
+      "industry": "家电",
+      "price": 50.3,
+      "changeAmount": 0.15,
+      "changePercent": 0.3,
+      "pe": 20.02,
+      "pb": 7.35,
+      "roe": 19.12,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 58.43,
+      "stopPrice": 44.79,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:58:51+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 94.5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:58:51+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:58:56+08:00",
+          "evidencePath": "<大A目录>/research/002032/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.628Z"
+      }
+    },
+    {
+      "recordId": "OwL9ngy7IJ",
+      "code": "000933",
+      "name": "神火股份",
+      "industry": "有色",
+      "price": 21.89,
+      "changeAmount": 0.02,
+      "changePercent": 0.09,
+      "pe": 6.15,
+      "pb": 1.62,
+      "roe": 12.29,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 26.3,
+      "stopPrice": 20.17,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:59:04+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 7.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:59:04+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:59:10+08:00",
+          "evidencePath": "<大A目录>/research/000933/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:59:22.679Z"
+      }
+    },
+    {
+      "recordId": "PQojIJIMFr",
+      "code": "002847",
+      "name": "盐津铺子",
+      "industry": "食品",
+      "price": 36.35,
+      "changeAmount": -0.5,
+      "changePercent": -1.36,
+      "pe": 13.59,
+      "pb": 4.34,
+      "roe": 13.12,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:59:23+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:59:23+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:59:28+08:00",
+          "evidencePath": "<大A目录>/research/002847/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:59:38.103Z"
+      }
+    },
+    {
+      "recordId": "Qa66KmiFkL",
+      "code": "300628",
+      "name": "亿联网络",
+      "industry": "通信",
+      "price": 41.49,
+      "changeAmount": 0.46,
+      "changePercent": 1.12,
+      "pe": 18.01,
+      "pb": 5.63,
+      "roe": 20.21,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 20,
+      "targetPrice": 30.75,
+      "stopPrice": 35.51,
+      "kline": "锤子线",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "✅ 关注买入 - 下跌后出现长下影，可能反弹，配合成交量确认",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T21:59:38+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 74.8,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T21:59:38+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T21:59:44+08:00",
+          "evidencePath": "<大A目录>/research/300628/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T13:59:50.727Z"
+      }
+    },
+    {
+      "recordId": "RLfg0bmHot",
+      "code": "605099",
+      "name": "共创草坪",
+      "industry": "轻工",
+      "price": 25.12,
+      "changeAmount": -0.59,
+      "changePercent": -2.29,
+      "pe": 14.97,
+      "pb": 3.05,
+      "roe": 15.16,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 30.84,
+      "stopPrice": 23.64,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:10:06+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 6.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:10:06+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:10:11+08:00",
+          "evidencePath": "<大A目录>/research/605099/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:10:19.573Z"
+      }
+    },
+    {
+      "recordId": "Sin9jl86UZ",
+      "code": "688625",
+      "name": "呈和科技",
+      "industry": "化工",
+      "price": 36.43,
+      "changeAmount": 1.31,
+      "changePercent": 3.73,
+      "pe": 48.79,
+      "pb": 5.95,
+      "roe": 34.3,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 40.09,
+      "stopPrice": 30.74,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:10:20+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:10:20+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:10:25+08:00",
+          "evidencePath": "<大A目录>/research/688625/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:10:32.444Z"
+      }
+    },
+    {
+      "recordId": "SxxRa6mSOO",
+      "code": "603277",
+      "name": "银都股份",
+      "industry": "机械",
+      "price": 9.66,
+      "changeAmount": -0.14,
+      "changePercent": -1.43,
+      "pe": 34.39,
+      "pb": 2.29,
+      "roe": 12.14,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:00:19+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 18.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:00:19+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:00:24+08:00",
+          "evidencePath": "<大A目录>/research/603277/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:00:35.868Z"
+      }
+    },
+    {
+      "recordId": "TBRYFXUtxw",
+      "code": "000333",
+      "name": "美的集团",
+      "industry": "家电",
+      "price": 91.78,
+      "changeAmount": -0.72,
+      "changePercent": -0.78,
+      "pe": 14.76,
+      "pb": 3.2,
+      "roe": 15.94,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 10,
+      "targetPrice": 99.88348875314962,
+      "stopPrice": 77.82,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:33:58+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "staged_entry",
+          "actionLabel": "条件化分批建仓",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:34:11+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 92.2,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:34:11+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:34:03+08:00",
+          "evidencePath": "<大A目录>/research/000333/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:34:11.268Z"
+      }
+    },
+    {
+      "recordId": "UXoywhVCAe",
+      "code": "002043",
+      "name": "兔 宝 宝",
+      "industry": "其他",
+      "price": 12.88,
+      "changeAmount": -0.14,
+      "changePercent": -1.08,
+      "pe": 19.53,
+      "pb": 3.13,
+      "roe": 15.22,
+      "score": 100,
+      "suggestion": "持有",
+      "position": null,
+      "targetPrice": 17.04,
+      "stopPrice": 10.58,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:00:36+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 86.5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:00:36+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:00:42+08:00",
+          "evidencePath": "<大A目录>/research/002043/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:00:49.577Z"
+      }
+    },
+    {
+      "recordId": "VPuRXHwWya",
+      "code": "001232",
+      "name": "嘉立创",
+      "industry": "电子",
+      "price": 182.62,
+      "changeAmount": 8.74,
+      "changePercent": 5.03,
+      "pe": 45.43,
+      "pb": 7.66,
+      "roe": 77.67,
+      "score": 62.8,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：三表勾稽（partial）：解释或修正全部三表勾稽差异，并重新运行校验；法定年报证据（missing）：补齐法定年报章节、页码、原文和关键字段证据。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": false,
+          "count": 2
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.26666666666666666,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:00:50+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "insufficient_history",
+          "classification": "insufficient_history",
+          "label": "历史数据不足",
+          "score": null,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:00:50+08:00"
+        },
+        "annualEvidence": null,
+        "latestArtifactAt": "2026-12-01T14:00:55.854Z"
+      }
+    },
+    {
+      "recordId": "WhpTvVdPxR",
+      "code": "603040",
+      "name": "新坐标",
+      "industry": "交运",
+      "price": 39,
+      "changeAmount": 1,
+      "changePercent": 2.63,
+      "pe": 33.41,
+      "pb": 4.92,
+      "roe": 28.84,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:10:33+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 5.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:10:33+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:10:37+08:00",
+          "evidencePath": "<大A目录>/research/603040/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:10:48.019Z"
+      }
+    },
+    {
+      "recordId": "XfqvWrkFg5",
+      "code": "300750",
+      "name": "宁德时代",
+      "industry": "电池",
+      "price": 212.8,
+      "changeAmount": -7.2,
+      "changePercent": -3.27,
+      "pe": 11.23,
+      "pb": 2.55,
+      "roe": 13.64,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 299.33517954883877,
+      "stopPrice": 200.16,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:34:54+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_trend",
+          "actionLabel": "等待趋势转强",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:35:08+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 2,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:35:08+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:34:58+08:00",
+          "evidencePath": "<大A目录>/research/300750/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:35:08.412Z"
+      }
+    },
+    {
+      "recordId": "ZrcKliA2PT",
+      "code": "603207",
+      "name": "小方制药",
+      "industry": "医药",
+      "price": 20.28,
+      "changeAmount": 0.09,
+      "changePercent": 0.45,
+      "pe": 16.99,
+      "pb": 2.9,
+      "roe": 15.81,
+      "score": 61.8,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据；个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.8,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:01:12+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 21.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:01:12+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:01:14+08:00",
+          "evidencePath": "<大A目录>/research/603207/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:01:20.684Z"
+      }
+    },
+    {
+      "recordId": "ZtmDByQbZu",
+      "code": "600760",
+      "name": "中航沈飞",
+      "industry": "其他",
+      "price": 45.73,
+      "changeAmount": -0.39,
+      "changePercent": -0.85,
+      "pe": 40.98,
+      "pb": 5.41,
+      "roe": 36.85,
+      "score": 48.4,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】停止交易动作，先解除研究阻断。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：个人机器专家复核（blocked）：处理机器专家反对或证据不足角色后重新复核。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "blocked",
+          "verdict": "存在数据冲突或审计阻断，不能形成股票价值结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.9333333333333333,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:01:21+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 64.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:01:21+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:01:26+08:00",
+          "evidencePath": "<大A目录>/research/600760/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:01:34.798Z"
+      }
+    },
+    {
+      "recordId": "a59knEukxj",
+      "code": "600096",
+      "name": "云天化",
+      "industry": "化工",
+      "price": 25.28,
+      "changeAmount": -0.12,
+      "changePercent": -0.47,
+      "pe": 11.24,
+      "pb": 1.79,
+      "roe": 8.94,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 29.96,
+      "stopPrice": 22.97,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:01:35+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 22.2,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:01:35+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:01:42+08:00",
+          "evidencePath": "<大A目录>/research/600096/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:01:50.563Z"
+      }
+    },
+    {
+      "recordId": "bHuFCCzrq7",
+      "code": "601225",
+      "name": "陕西煤业",
+      "industry": "其他",
+      "price": 27.8,
+      "changeAmount": -0.15,
+      "changePercent": -0.54,
+      "pe": 12.76,
+      "pb": 2.52,
+      "roe": 16.08,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:01:51+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 91.3,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:01:51+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:01:58+08:00",
+          "evidencePath": "<大A目录>/research/601225/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.633Z"
+      }
+    },
+    {
+      "recordId": "bsZ4Mr1yNa",
+      "code": "603376",
+      "name": "大明电子",
+      "industry": "电子",
+      "price": 18.6,
+      "changeAmount": -0.06,
+      "changePercent": -0.32,
+      "pe": 64.91,
+      "pb": 4.28,
+      "roe": 30.02,
+      "score": 48.8,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】停止交易动作，先解除研究阻断。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：三表勾稽（partial）：解释或修正全部三表勾稽差异，并重新运行校验；法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "blocked",
+          "verdict": "存在数据冲突或审计阻断，不能形成股票价值结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.6666666666666666,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:02:10+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 2,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:02:10+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:02:11+08:00",
+          "evidencePath": "<大A目录>/research/603376/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:02:19.439Z"
+      }
+    },
+    {
+      "recordId": "cEMHl1MCKT",
+      "code": "605499",
+      "name": "东鹏饮料",
+      "industry": "饮料",
+      "price": 107.48,
+      "changeAmount": 0.11,
+      "changePercent": 0.1,
+      "pe": 16.44,
+      "pb": 4.25,
+      "roe": 17.87,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 20,
+      "targetPrice": 254.93,
+      "stopPrice": 99.33,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【持有管理】仅管理已有仓位，不新增。下一步：已有仓位可按已复核的风险参照继续观察；没有仓位时保持空仓，新增仓位必须重新满足建仓门禁。 参照：基准价值参照 254.93；乐观价值参照 425.65；风险参照 99.33。 关注：趋势未跌破关键风险参照；基本面和估值假设没有出现反向实质变化。 禁止：不把“持有”标签理解为允许买入；不在现有仓位上无条件加仓。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "持有管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:02:24+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 36.9,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:02:24+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:02:29+08:00",
+          "evidencePath": "<大A目录>/research/605499/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:02:39.654Z"
+      }
+    },
+    {
+      "recordId": "cIhXen912n",
+      "code": "300979",
+      "name": "华利集团",
+      "industry": "纺织",
+      "price": 37.77,
+      "changeAmount": 0.26,
+      "changePercent": 0.69,
+      "pe": 18.8,
+      "pb": 2.97,
+      "roe": 13.75,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 42.65,
+      "stopPrice": 32.7,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:02:40+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 82.2,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:02:40+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:02:45+08:00",
+          "evidencePath": "<大A目录>/research/300979/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.638Z"
+      }
+    },
+    {
+      "recordId": "dw4bFBnOsy",
+      "code": "603605",
+      "name": "珀莱雅",
+      "industry": "化妆品",
+      "price": 46.9,
+      "changeAmount": -0.3,
+      "changePercent": -0.64,
+      "pe": 10.75,
+      "pb": 2.95,
+      "roe": 12.4,
+      "score": 100,
+      "suggestion": "强烈买入",
+      "position": 30,
+      "targetPrice": 57.42,
+      "stopPrice": 44.02,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:02:53+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 10.2,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:02:53+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:02:59+08:00",
+          "evidencePath": "<大A目录>/research/603605/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:03:05.183Z"
+      }
+    },
+    {
+      "recordId": "eCD92eGloX",
+      "code": "603129",
+      "name": "春风动力",
+      "industry": "交运",
+      "price": 316.56,
+      "changeAmount": -9.94,
+      "changePercent": -3.04,
+      "pe": 21.37,
+      "pb": 5.37,
+      "roe": 29.09,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:03:05+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 89.5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:03:05+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:03:10+08:00",
+          "evidencePath": "<大A目录>/research/603129/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.642Z"
+      }
+    },
+    {
+      "recordId": "eJ1exR5umn",
+      "code": "688278",
+      "name": "特宝生物",
+      "industry": "生物",
+      "price": 42.32,
+      "changeAmount": -0.87,
+      "changePercent": -2.01,
+      "pe": 20.6,
+      "pb": 5.44,
+      "roe": 16.83,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 50.76,
+      "stopPrice": 38.92,
+      "kline": "黑三鸦",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "❌ 卖出/减仓 - 连续下跌趋势，建议减仓或止损，观望为主",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:03:20+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 13.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:03:20+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:03:25+08:00",
+          "evidencePath": "<大A目录>/research/688278/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:03:33.229Z"
+      }
+    },
+    {
+      "recordId": "fPICXCGH31",
+      "code": "000807",
+      "name": "云铝股份",
+      "industry": "有色",
+      "price": 21.14,
+      "changeAmount": -0.03,
+      "changePercent": -0.14,
+      "pe": 5.53,
+      "pb": 1.88,
+      "roe": 12.11,
+      "score": 100,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:03:33+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 9.5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:03:33+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:03:38+08:00",
+          "evidencePath": "<大A目录>/research/000807/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:03:50.621Z"
+      }
+    },
+    {
+      "recordId": "gTVmiZEOCc",
+      "code": "300033",
+      "name": "同花顺",
+      "industry": "互联网",
+      "price": 201.57,
+      "changeAmount": -0.38,
+      "changePercent": -0.19,
+      "pe": 37.59,
+      "pb": 17.65,
+      "roe": 47.33,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 253.08,
+      "stopPrice": 194.03,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:03:51+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 33.4,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:03:51+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:03:55+08:00",
+          "evidencePath": "<大A目录>/research/300033/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:04:01.914Z"
+      }
+    },
+    {
+      "recordId": "gYSW9V1DSv",
+      "code": "300705",
+      "name": "九典制药",
+      "industry": "医药",
+      "price": 9.68,
+      "changeAmount": 0.01,
+      "changePercent": 0.1,
+      "pe": 15.81,
+      "pb": 1.84,
+      "roe": 10.24,
+      "score": 100,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 11.47,
+      "stopPrice": 8.8,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:04:02+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 17.5,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:04:02+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:04:09+08:00",
+          "evidencePath": "<大A目录>/research/300705/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:04:16.165Z"
+      }
+    },
+    {
+      "recordId": "huWaGdQ7ku",
+      "code": "001337",
+      "name": "四川黄金",
+      "industry": "有色",
+      "price": 34.63,
+      "changeAmount": 0.13,
+      "changePercent": 0.38,
+      "pe": 22.37,
+      "pb": 6.66,
+      "roe": 31.22,
+      "score": 60.3,
+      "suggestion": "未分类",
+      "position": null,
+      "targetPrice": null,
+      "stopPrice": null,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.4666666666666667,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:04:17+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "downtrend",
+          "label": "下行趋势",
+          "score": 2,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:04:17+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:04:19+08:00",
+          "evidencePath": "<大A目录>/research/001337/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:04:29.432Z"
+      }
+    },
+    {
+      "recordId": "j4WOUgnrij",
+      "code": "002594",
+      "name": "比亚迪",
+      "industry": "新能源车",
+      "price": 73.85,
+      "changeAmount": -2.97,
+      "changePercent": -3.87,
+      "pe": 21.29,
+      "pb": 2.7,
+      "roe": 20.64,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 56.28314204905952,
+      "stopPrice": 73.1,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待趋势确认】暂不新增，等待趋势确认。下一步：当前只观察和补充研究，不建立或增加仓位；待收盘后重新计算并满足类型化趋势规则，再复核估值和组合预算。 关注：收盘价未高于至少两条主要均线；价格趋势向下。 禁止：不因估值较低提前建仓；不在下行趋势中补仓或摊薄成本。 重评：收盘价、MA20/60/120、趋势分类和ATR重新计算后满足门禁；出现新的年报、公告或行业证据。",
+      "queue": "等待趋势确认",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:34:39+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_trend",
+          "actionLabel": "等待趋势转强",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:34:54+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 14,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:34:54+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:34:43+08:00",
+          "evidencePath": "<大A目录>/research/002594/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:34:54.332Z"
+      }
+    },
+    {
+      "recordId": "kf7dfbm2W0",
+      "code": "002555",
+      "name": "三七互娱",
+      "industry": "游戏",
+      "price": 14.05,
+      "changeAmount": -0.1,
+      "changePercent": -0.71,
+      "pe": 15.26,
+      "pb": 2.37,
+      "roe": 10.66,
+      "score": 46.5,
+      "suggestion": "买入",
+      "position": 20,
+      "targetPrice": 17.02,
+      "stopPrice": 13.05,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【补齐研究证据】保留条件化价值区间，继续补证。下一步：不生成目标价、止损价或仓位；按补证清单完成来源复核后，重新运行财报、估值、趋势和组合联合决策。 关注：商业模式（partial）：补充收入来源、成本结构、客户、产品和盈利驱动证据；行业与竞争（missing）：补充行业规模、竞争格局、市占率和上下游议价证据。 禁止：不把条件化估值区间当作目标价；不使用问财、旧评分或表格旧标签绕过门禁。 重评：完成至少一项关键补证并重新运行联合决策；新财报、修订年报、监管公告或审计事项披露后。",
+      "queue": "补齐研究证据",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "conditional_value_range_only",
+          "verdict": "可以输出条件化价值区间，但不能据此独立判断公司价值或作出买卖结论。",
+          "conclusionAllowed": false,
+          "decisionReadiness": 0.6666666666666666,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:04:29+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_downtrend",
+          "label": "强下行趋势",
+          "score": 2.6,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:04:29+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:04:35+08:00",
+          "evidencePath": "<大A目录>/research/002555/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:04:44.110Z"
+      }
+    },
+    {
+      "recordId": "kroAtztVuI",
+      "code": "000568",
+      "name": "泸州老窖",
+      "industry": "白酒",
+      "price": 81.75,
+      "changeAmount": 2.58,
+      "changePercent": 3.26,
+      "pe": 20.97,
+      "pb": 2.56,
+      "roe": 11.11,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 94.36,
+      "stopPrice": 72.34,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:04:44+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 86.7,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:04:44+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:04:50+08:00",
+          "evidencePath": "<大A目录>/research/000568/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.647Z"
+      }
+    },
+    {
+      "recordId": "qR0KP4gfbT",
+      "code": "603198",
+      "name": "迎驾贡酒",
+      "industry": "白酒",
+      "price": 44.38,
+      "changeAmount": 1.78,
+      "changePercent": 4.18,
+      "pe": 17.32,
+      "pb": 3.22,
+      "roe": 17.88,
+      "score": 100,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": null,
+      "stopPrice": 36.7,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "观察研究：尚未通过大A价值判断门禁，不生成目标价、止损价、仓位或买卖动作。",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:05:00+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 83,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:05:00+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:05:05+08:00",
+          "evidencePath": "<大A目录>/research/603198/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:05:13.201Z"
+      }
+    },
+    {
+      "recordId": "rEsXc2UMIv",
+      "code": "000001",
+      "name": "平安银行",
+      "industry": "银行",
+      "price": 12.11,
+      "changeAmount": -0.05,
+      "changePercent": -0.41,
+      "pe": 5.4,
+      "pb": 0.49,
+      "roe": 5.51,
+      "score": 100,
+      "suggestion": "卖出",
+      "position": 0,
+      "targetPrice": 12.452117778190598,
+      "stopPrice": 11.13,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【禁止参与】暂不参与。下一步：不新增、不补仓、不摊薄成本；已有仓位按明确的风险和失效条件复核退出，重新出现完整正向证据后才可重启研究。 关注：财务风险、审计问题或证据阻断是否继续恶化；经营、行业和估值是否出现可验证的实质改善。 禁止：不抄底、不补仓、不摊薄成本；不因短期反弹改变禁入结论。 重评：新财报或公告使财务风险出现实质变化；完整补证并重新运行研究和组合门禁。",
+      "queue": "禁止参与",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:33:36+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "avoid",
+          "actionLabel": "暂不参与",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:33:58+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 91.2,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:33:58+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:33:42+08:00",
+          "evidencePath": "<大A目录>/research/000001/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:33:58.555Z"
+      }
+    },
+    {
+      "recordId": "rRNDZS9cU8",
+      "code": "600563",
+      "name": "法拉电子",
+      "industry": "电子",
+      "price": 114.32,
+      "changeAmount": -0.68,
+      "changePercent": -0.59,
+      "pe": 20.84,
+      "pb": 3.99,
+      "roe": 21.58,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 20,
+      "targetPrice": 85.23,
+      "stopPrice": 99,
+      "kline": "旭日东升",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "✅ 买入信号 - 大阴后大阳反攻，趋势可能反转",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": false,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 3
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:05:13+08:00"
+        },
+        "decision": null,
+        "trend": {
+          "status": "calculated",
+          "classification": "range",
+          "label": "区间震荡",
+          "score": 33,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:05:13+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:05:17+08:00",
+          "evidencePath": "<大A目录>/research/600563/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T14:05:24.752Z"
+      }
+    },
+    {
+      "recordId": "tZpNfzeO7A",
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "industry": "医疗",
+      "price": 177.92,
+      "changeAmount": -0.76,
+      "changePercent": -0.43,
+      "pe": 27.82,
+      "pb": 5.44,
+      "roe": 26.5,
+      "score": 100,
+      "suggestion": "持有",
+      "position": 10,
+      "targetPrice": 218.4,
+      "stopPrice": 167.44,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【等待组合放行】暂不增加仓位，等待组合放行。下一步：个股研究结论可以保留，但组合预算未放行前仓位保持为空；先处理集中度、相关性、流动性或回撤约束。 关注：缺少组合风险预算结果，不能生成仓位建议。 禁止：不绕过组合约束单独下单；不用降低单股评分的方式替代风险预算复核。 重评：组合权重、相关性、行业暴露或回撤约束发生变化；组合风险预算重新计算并通过。",
+      "queue": "等待组合放行",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T22:05:25+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "wait_for_portfolio",
+          "actionLabel": "等待组合风险预算确认",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-02T10:44:25+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 88,
+          "asOf": "2026-12-01",
+          "generatedAt": "2026-12-01T22:05:25+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T22:05:31+08:00",
+          "evidencePath": "<大A目录>/research/300760/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-02T02:44:25.652Z"
+      }
+    },
+    {
+      "recordId": "tkcb8FUgQY",
+      "code": "600887",
+      "name": "伊利股份",
+      "industry": "食品",
+      "price": 33.03,
+      "changeAmount": 0.18,
+      "changePercent": 0.55,
+      "pe": 21.01,
+      "pb": 3.68,
+      "roe": 18.07,
+      "score": 100,
+      "suggestion": "减持",
+      "position": 0,
+      "targetPrice": 19.85004013721519,
+      "stopPrice": 25.86,
+      "kline": "",
+      "updatedAt": "2026-12-02T17:04:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "【退出管理】已有仓位按条件分批退出。下一步：已有仓位按已复核方案分批降低；无仓位不建立新仓。每批执行前复核估值、流动性和基本面失效条件。 参照：风险参照 25.86。 关注：现价仍高于条件化价值基准或已出现明确失效条件；成交量和流动性能够承接分批执行。 禁止：不因单一价格信号机械一次性清仓；不在缺少流动性时集中执行。 重评：后续年报或公告推翻当前收入、利润、现金流和资产质量假设；价格跌破60日实际低点后，趋势证据失效并需要重新评估。",
+      "queue": "退出管理",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:35:20+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "staged_exit",
+          "actionLabel": "条件化分批减仓",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:35:31+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "strong_uptrend",
+          "label": "强上行趋势",
+          "score": 92.2,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:35:31+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:35:24+08:00",
+          "evidencePath": "<大A目录>/research/600887/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:35:31.728Z"
+      }
+    },
+    {
+      "recordId": "zR9ZYW2EAu",
+      "code": "000858",
+      "name": "五 粮 液",
+      "industry": "白酒",
+      "price": 74.12,
+      "changeAmount": 2.14,
+      "changePercent": 2.97,
+      "pe": 23.6,
+      "pb": 2.43,
+      "roe": 32.13,
+      "score": 100,
+      "suggestion": "卖出",
+      "position": 0,
+      "targetPrice": 70.98625985330067,
+      "stopPrice": 68.68,
+      "kline": "",
+      "updatedAt": "2026-12-02T16:47:00+08:00",
+      "dataStatus": "已更新",
+      "guidance": "📊 持有观望 - 无明显 K 线信号，按原计划持有，关注基本面变化",
+      "queue": "未分类",
+      "research": {
+        "coverage": {
+          "analysis": true,
+          "decision": true,
+          "trend": true,
+          "annualEvidence": true,
+          "count": 4
+        },
+        "analysis": {
+          "status": "decision_ready",
+          "verdict": "个人机器专家证据链和底层数据门禁已满足形成条件化价值结论的最低门槛。",
+          "conclusionAllowed": true,
+          "decisionReadiness": 1,
+          "annualEvidenceYears": 0,
+          "generatedAt": "2026-12-01T12:34:27+08:00"
+        },
+        "decision": {
+          "status": "action_ready",
+          "action": "avoid",
+          "actionLabel": "暂不参与",
+          "readinessStatus": "decision_ready",
+          "decisionAllowed": true,
+          "generatedAt": "2026-12-01T12:34:39+08:00"
+        },
+        "trend": {
+          "status": "calculated",
+          "classification": "uptrend",
+          "label": "上行趋势",
+          "score": 65.3,
+          "asOf": "2026-11-30",
+          "generatedAt": "2026-12-01T12:34:39+08:00"
+        },
+        "annualEvidence": {
+          "year": 2025,
+          "generatedAt": "2026-12-01T12:34:30+08:00",
+          "evidencePath": "<大A目录>/research/000858/evidence/2025/annual_evidence.json"
+        },
+        "latestArtifactAt": "2026-12-01T04:34:39.135Z"
+      }
+    }
+  ]
+}

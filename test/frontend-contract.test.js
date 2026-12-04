@@ -24,5 +24,22 @@ test("页面明确展示大A本地产物边界", async () => {
   const html = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
   assert.match(html, /大A本地数据源/);
   assert.match(html, /不连接钉钉表单/);
+  assert.match(html, /name="data-mode" content="dynamic"/);
   assert.doesNotMatch(html, /只读复检钉钉表/);
+});
+
+test("静态发布链路使用相对资源路径和 GitHub Pages 数据文件", async () => {
+  const [html, app, workflow, buildScript] = await Promise.all([
+    readFile(new URL("../public/index.html", import.meta.url), "utf8"),
+    readFile(new URL("../public/app.js", import.meta.url), "utf8"),
+    readFile(new URL("../.github/workflows/pages.yml", import.meta.url), "utf8"),
+    readFile(new URL("../scripts/build-static.mjs", import.meta.url), "utf8"),
+  ]);
+  assert.match(html, /href="\.\/styles\.css"/);
+  assert.match(html, /href="\.\/favicon\.svg"/);
+  assert.match(html, /src="\.\/app\.js"/);
+  assert.match(app, /fetchStatic\("records"\)/);
+  assert.match(workflow, /actions\/upload-pages-artifact@v3/);
+  assert.match(workflow, /path: site/);
+  assert.match(buildScript, /content="static"/);
 });

@@ -23,9 +23,9 @@
 - 影响：桌面信息密度和移动端可读性分别优化。
 - 相关文件：`public/app.js`、`public/styles.css`
 
-## 2026-12-04：GitHub 只发布程序代码
+## 2026-12-04：GitHub Pages 使用公开发布快照
 
-- 决策：创建私有 GitHub 仓库，不提交任何本机快照、研究报告、日志或密钥。
-- 原因：数据属于个人本机运行产物，且完整功能依赖本机大A目录。
-- 影响：配置 `CODEX_STOCK_HOME` 后在本机运行；仓库用于代码版本和 CI。
-- 相关文件：`.gitignore`、`.github/workflows/ci.yml`、README.md
+- 决策：仓库公开发布；GitHub Pages 只部署 `site/` 中生成后的只读快照。
+- 原因：用户要求可直接访问的公网链接，而浏览器无法通过公网访问本机 `~/.codex/stock`。
+- 影响：公网数据是发布时快照，不会自动更新；本机绝对路径在构建时替换为占位符。
+- 相关文件：`scripts/build-static.mjs`、`.github/workflows/pages.yml`、README.md

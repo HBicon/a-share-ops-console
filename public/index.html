@@ -4,12 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#071019" />
+    <meta name="data-mode" content="dynamic" />
     <meta
       name="description"
       content="直接展示大A技能本地行情、研究、估值、质量与日更运行数据的诊断台"
     />
     <title>大A数据哨兵</title>
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <svg aria-hidden="true" class="icon-sprite">
@@ -203,7 +205,7 @@
               <p class="eyebrow">BIG-A LOCAL SOURCES</p>
               <h2 id="sources-title">大A本地数据源</h2>
             </div>
-            <span class="status-badge success">仅本地读取</span>
+            <span class="status-badge success" id="data-mode-badge">仅本地读取</span>
           </div>
           <div class="sources-grid">
             <article class="source-item">
@@ -235,7 +237,7 @@
               </div>
             </article>
           </div>
-          <p class="source-boundary">
+          <p class="source-boundary" id="source-boundary">
             页面不登录、不直连、不写入钉钉；表格只参考监控表单的信息组织方式。
           </p>
         </section>
@@ -364,7 +366,7 @@
       <div id="dialog-content"></div>
     </dialog>
 
-    <script type="module" src="/app.js"></script>
+    <script type="module" src="./app.js"></script>
   </body>
 </html>
     <meta name="theme-color" content="#071019" />

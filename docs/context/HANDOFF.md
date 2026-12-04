@@ -4,7 +4,7 @@
 
 ## 当前目标
 
-已完成大A本地产物网页控制台，并将代码发布到 GitHub 私有仓库。
+提供大A本机动态控制台与 GitHub Pages 公网静态版。
 
 ## 项目现状
 
@@ -12,6 +12,7 @@
 - 本机地址：`http://127.0.0.1:4321`
 - 默认数据目录：`~/.codex/stock`
 - 页面只读取大A本地产物，不连接钉钉。
+- 公网静态版由 `site/` 发布到 GitHub Pages。
 
 ## 已完成
 
@@ -20,27 +21,29 @@
 - 桌面表格与移动端卡片两种布局。
 - 涨跌金额、当日涨幅和中文趋势标签。
 - 9 项自动测试和真实数据桌面/移动端截图验收。
+- 静态快照构建、脱敏、Pages 工作流和子路径布局验收。
 
 ## 关键决策
 
 - 使用原生 Web 与 Node.js 同源只读 API。
 - 不读取 `config/`，不连接钉钉，不包含任何写接口。
-- GitHub 只发布代码，不发布运行数据。
+- GitHub Pages 发布前生成只读快照并替换本机绝对路径。
 
 ## 未完成事项
 
-- 创建私有 GitHub 仓库并确认 CI。
+- 公开仓库并完成 Pages 线上验收。
 
 ## 下一步
 
-- 提交初始代码，推送仓库，检查 GitHub Actions。
-- 后续可从 `NEXT.md` 继续演进。
+- 推送静态构建和 Pages 工作流，确认公网链接。
+- 更新大A数据后执行 `npm run build:static` 并提交 `site/`。
 
 ## 验证命令
 
 ```bash
 npm run check
 npm test
+npm run build:static
 CODEX_STOCK_HOME="$HOME/.codex/stock" npm start
 curl -fsS http://127.0.0.1:4321/api/health
 ```

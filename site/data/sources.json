@@ -1,0 +1,35 @@
+{
+  "source": {
+    "id": "big-a-local-artifacts",
+    "label": "大A技能本地产物",
+    "description": "页面只读取大A技能已生成的快照、日志、质量报告和研究文件。",
+    "externalWrite": false
+  },
+  "sources": {
+    "snapshot": {
+      "label": "行情与监控快照",
+      "file": "stock_data_2026-12-02_20261202_170638.json",
+      "updatedAt": "2026-12-02T09:06:38.216Z",
+      "count": 70
+    },
+    "quality": {
+      "label": "质量门禁报告",
+      "file": "state/quality/latest.json",
+      "updatedAt": "2026-12-03T08:01:45.675Z",
+      "status": "healthy"
+    },
+    "runLogs": {
+      "label": "日更运行日志",
+      "count": 30,
+      "latestAt": "2026-12-03T16:01:51.036749+08:00"
+    },
+    "research": {
+      "label": "研究报告",
+      "companies": 99,
+      "analysis": 73,
+      "decision": 26,
+      "trend": 73,
+      "annualEvidence": 98
+    }
+  }
+}
