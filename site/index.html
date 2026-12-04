@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#071019" />
+    <meta name="theme-color" content="#f3f0e8" />
     <meta name="data-mode" content="static" />
     <meta
       name="description"
       content="直接展示大A技能本地行情、研究、估值、质量与日更运行数据的诊断台"
     />
-    <title>大A数据哨兵</title>
+    <title>大A研究台</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -56,31 +56,31 @@
 
     <div class="app-shell">
       <aside class="sidebar" aria-label="主导航">
-        <a class="brand" href="#overview" aria-label="大A数据哨兵首页">
+        <a class="brand" href="#overview" aria-label="大A研究台首页">
           <span class="brand-mark"><svg><use href="#icon-radar"></use></svg></span>
           <span>
-            <strong>大A数据哨兵</strong>
-            <small>Operations Console</small>
+            <strong>大A研究台</strong>
+            <small>A-SHARE INTELLIGENCE</small>
           </span>
         </a>
 
         <nav class="nav-list">
           <a class="nav-item active" href="#overview" data-section="overview">
-            <svg><use href="#icon-activity"></use></svg><span>运行总览</span>
+            <svg><use href="#icon-activity"></use></svg><span>研究总览</span>
           </a>
           <a class="nav-item" href="#records" data-section="records">
-            <svg><use href="#icon-database"></use></svg><span>监控股票</span>
+            <svg><use href="#icon-database"></use></svg><span>股票研究池</span>
           </a>
           <a class="nav-item" href="#quality" data-section="quality">
-            <svg><use href="#icon-shield"></use></svg><span>质量与证据</span>
+            <svg><use href="#icon-shield"></use></svg><span>质量门禁</span>
           </a>
         </nav>
 
         <div class="sidebar-note">
           <span class="security-dot"></span>
           <div>
-            <strong>大A本地产物</strong>
-            <p>直接读取大A技能数据，不连接钉钉表单。</p>
+            <strong>只读数据源</strong>
+            <p>行情、研究与质量结论均来自大A技能本地产物。</p>
           </div>
         </div>
       </aside>
@@ -88,9 +88,9 @@
       <main class="main-content">
         <header class="topbar">
           <div>
-            <p class="eyebrow">A-SHARE DATA RELIABILITY</p>
-            <h1>运行总览</h1>
-            <p class="page-subtitle">大A本地产物、研究覆盖与运行质量一屏核验</p>
+            <p class="eyebrow">A股研究控制台</p>
+            <h1>研究总览</h1>
+            <p class="page-subtitle">把行情、研究成果与数据质量放在同一条决策链上</p>
           </div>
           <div class="topbar-actions">
               <span class="last-refresh" id="last-refresh">正在读取本地数据</span>
@@ -122,7 +122,7 @@
         <section class="metrics-grid" aria-label="关键指标">
           <article class="metric-card">
             <div class="metric-heading">
-              <span>最近备份记录</span>
+              <span>监控快照</span>
               <svg><use href="#icon-database"></use></svg>
             </div>
             <strong id="metric-records">—</strong>
@@ -130,7 +130,7 @@
           </article>
           <article class="metric-card">
             <div class="metric-heading">
-              <span>最近日更</span>
+              <span>数据运行</span>
               <svg><use href="#icon-activity"></use></svg>
             </div>
             <strong id="metric-run-status">—</strong>
@@ -158,7 +158,7 @@
           <article class="panel diagnosis-detail">
             <div class="panel-heading">
               <div>
-                <p class="eyebrow">INCIDENT EVIDENCE</p>
+                <p class="eyebrow">诊断日志</p>
                 <h2>诊断依据</h2>
               </div>
               <span class="muted" id="diagnosis-code">—</span>
@@ -177,7 +177,7 @@
           <article class="panel freshness-panel">
             <div class="panel-heading">
               <div>
-                <p class="eyebrow">DATA FRESHNESS</p>
+                <p class="eyebrow">数据时间</p>
                 <h2>数据新鲜度</h2>
               </div>
               <span class="status-badge" id="freshness-badge">读取中</span>
@@ -202,7 +202,7 @@
         <section class="panel sources-panel" aria-labelledby="sources-title">
           <div class="panel-heading">
             <div>
-              <p class="eyebrow">BIG-A LOCAL SOURCES</p>
+              <p class="eyebrow">本地数据覆盖</p>
               <h2 id="sources-title">大A本地数据源</h2>
             </div>
             <span class="status-badge success" id="data-mode-badge">仅本地读取</span>
@@ -238,14 +238,14 @@
             </article>
           </div>
           <p class="source-boundary" id="source-boundary">
-            页面不登录、不直连、不写入钉钉；表格只参考监控表单的信息组织方式。
+            页面直接读取大A本地产物，不连接钉钉表单；只参考监控表单的信息组织方式。
           </p>
         </section>
 
         <section class="panel runs-panel" aria-labelledby="runs-title">
           <div class="panel-heading">
             <div>
-              <p class="eyebrow">RUN HISTORY</p>
+              <p class="eyebrow">运行记录</p>
               <h2 id="runs-title">最近运行</h2>
             </div>
             <span class="muted" id="run-count">—</span>
@@ -272,7 +272,7 @@
         <section class="panel records-panel" id="records" aria-labelledby="records-title">
           <div class="panel-heading records-heading">
             <div>
-              <p class="eyebrow">MONITOR POOL</p>
+              <p class="eyebrow">股票研究池</p>
               <h2 id="records-title">监控股票</h2>
             </div>
             <div class="records-tools">
@@ -325,7 +325,7 @@
         <section class="panel quality-panel" id="quality" aria-labelledby="quality-title">
           <div class="panel-heading">
             <div>
-              <p class="eyebrow">QUALITY GATE</p>
+              <p class="eyebrow">质量门禁</p>
               <h2 id="quality-title">质量与证据</h2>
             </div>
             <span class="status-badge" id="quality-status">读取中</span>
@@ -349,7 +349,7 @@
         </section>
 
         <footer>
-          <span>大A数据哨兵 · 本地只读诊断台</span>
+          <span>大A研究台 · 本地只读研究终端</span>
           <span id="footer-time">—</span>
         </footer>
       </main>
@@ -358,7 +358,7 @@
     <dialog id="record-dialog" aria-labelledby="dialog-title">
       <div class="dialog-heading">
         <div>
-          <p class="eyebrow" id="dialog-code">STOCK DETAIL</p>
+          <p class="eyebrow" id="dialog-code">个股证据</p>
           <h2 id="dialog-title">股票详情</h2>
         </div>
         <button class="icon-button" id="dialog-close" type="button" aria-label="关闭详情">×</button>
@@ -369,4 +369,3 @@
     <script type="module" src="./app.js"></script>
   </body>
 </html>
-    <meta name="theme-color" content="#071019" />

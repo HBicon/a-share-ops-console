@@ -1,7 +1,7 @@
 {
   "meta": {
     "productName": "大A数据哨兵",
-    "generatedAt": "2026-12-04T03:46:33.658Z",
+    "generatedAt": "2026-12-04T04:23:32.396Z",
     "stockHomeLabel": "stock",
     "readOnly": true,
     "source": {
@@ -16,7 +16,7 @@
     "currentProgressStatus": "failed",
     "freshness": {
       "level": "aging",
-      "ageHours": 42.66540111111111,
+      "ageHours": 43.28171722222222,
       "label": "需关注"
     }
   },
