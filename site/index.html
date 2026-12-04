@@ -71,6 +71,9 @@
           <a class="nav-item" href="#records" data-section="records">
             <svg><use href="#icon-database"></use></svg><span>股票研究池</span>
           </a>
+          <a class="nav-item" href="#runs" data-section="runs">
+            <svg><use href="#icon-activity"></use></svg><span>运行记录</span>
+          </a>
           <a class="nav-item" href="#quality" data-section="quality">
             <svg><use href="#icon-shield"></use></svg><span>质量门禁</span>
           </a>
@@ -122,7 +125,7 @@
         <section class="metrics-grid" aria-label="关键指标">
           <article class="metric-card">
             <div class="metric-heading">
-              <span>监控快照</span>
+              <span>监控股票</span>
               <svg><use href="#icon-database"></use></svg>
             </div>
             <strong id="metric-records">—</strong>
@@ -130,19 +133,19 @@
           </article>
           <article class="metric-card">
             <div class="metric-heading">
-              <span>数据运行</span>
+              <span>预警记录</span>
               <svg><use href="#icon-activity"></use></svg>
             </div>
-            <strong id="metric-run-status">—</strong>
-            <p id="metric-run-note">等待数据</p>
+            <strong id="metric-alerts">—</strong>
+            <p id="metric-alerts-note">等待数据</p>
           </article>
           <article class="metric-card">
             <div class="metric-heading">
-              <span>行动指引</span>
+              <span>研究闭环</span>
               <svg><use href="#icon-check"></use></svg>
             </div>
-            <strong id="metric-guidance">—</strong>
-            <p id="metric-guidance-note">等待数据</p>
+            <strong id="metric-research">—</strong>
+            <p id="metric-research-note">等待数据</p>
           </article>
           <article class="metric-card">
             <div class="metric-heading">
@@ -242,7 +245,7 @@
           </p>
         </section>
 
-        <section class="panel runs-panel" aria-labelledby="runs-title">
+        <section class="panel runs-panel" id="runs" aria-labelledby="runs-title">
           <div class="panel-heading">
             <div>
               <p class="eyebrow">运行记录</p>
@@ -289,7 +292,7 @@
               </label>
             </div>
           </div>
-          <div class="queue-chips" id="queue-chips" aria-label="行动队列分布"></div>
+          <div class="queue-chips" id="queue-chips" role="group" aria-label="按行动队列筛选"></div>
           <div class="table-wrap">
             <table class="records-table">
               <thead>

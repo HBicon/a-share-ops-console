@@ -2,12 +2,17 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-test("页面包含诊断、股票、质量三个核心区域", async () => {
+test("页面包含诊断、运行、股票、质量四个核心区域", async () => {
   const html = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
   assert.match(html, /id="diagnosis-title"/);
+  assert.match(html, /id="runs"/);
   assert.match(html, /id="records"/);
   assert.match(html, /id="quality"/);
   assert.match(html, /aria-live="polite"/);
+  assert.match(html, /监控股票/);
+  assert.match(html, /预警记录/);
+  assert.match(html, /研究闭环/);
+  assert.match(html, /质量门禁/);
 });
 
 test("前端只调用大A本地产物接口且不连接钉钉", async () => {
@@ -16,6 +21,9 @@ test("前端只调用大A本地产物接口且不连接钉钉", async () => {
   assert.match(app, /\/api\/records/);
   assert.match(app, /formatChangeAmount\(record\.changeAmount\)/);
   assert.match(app, /data-label="研究覆盖"/);
+  assert.match(app, /aria-pressed/);
+  assert.match(app, /setQueue\(button\.dataset\.queue\)/);
+  assert.match(app, /IntersectionObserver/);
   assert.doesNotMatch(app, /\/api\/live-check/);
   assert.doesNotMatch(app, /webhook|access_token/i);
 });
@@ -39,6 +47,8 @@ test("静态发布链路使用相对资源路径和 GitHub Pages 数据文件", 
   assert.match(html, /href="\.\/favicon\.svg"/);
   assert.match(html, /src="\.\/app\.js"/);
   assert.match(app, /fetchStatic\("records"\)/);
+  assert.match(app, /state\.staticCache\.clear\(\)/);
+  assert.match(app, /重新载入公开静态快照/);
   assert.match(workflow, /actions\/upload-pages-artifact@v3/);
   assert.match(workflow, /path: site/);
   assert.match(buildScript, /content="static"/);

@@ -27,10 +27,10 @@ const elements = {
   actionList: document.querySelector("#action-list"),
   metricRecords: document.querySelector("#metric-records"),
   metricRecordsNote: document.querySelector("#metric-records-note"),
-  metricRunStatus: document.querySelector("#metric-run-status"),
-  metricRunNote: document.querySelector("#metric-run-note"),
-  metricGuidance: document.querySelector("#metric-guidance"),
-  metricGuidanceNote: document.querySelector("#metric-guidance-note"),
+  metricAlerts: document.querySelector("#metric-alerts"),
+  metricAlertsNote: document.querySelector("#metric-alerts-note"),
+  metricResearch: document.querySelector("#metric-research"),
+  metricResearchNote: document.querySelector("#metric-research-note"),
   metricQuality: document.querySelector("#metric-quality"),
   metricQualityNote: document.querySelector("#metric-quality-note"),
   freshnessBadge: document.querySelector("#freshness-badge"),
@@ -194,6 +194,12 @@ async function staticApi(requestPath) {
 function configureDataSourceMode() {
   if (!staticMode) return;
   elements.dataModeBadge.textContent = "公开静态快照";
+  elements.refreshButton.innerHTML =
+    '<svg><use href="#icon-refresh"></use></svg>重新载入';
+  elements.refreshButton.title = "重新读取已发布的静态快照";
+  elements.refreshLocalButton.innerHTML =
+    '<svg><use href="#icon-database"></use></svg>查看股票研究池';
+  elements.refreshLocalButton.title = "静态页面不会读取发布后的本机更新";
   elements.sourceBoundary.textContent =
     "当前展示发布时生成的大A本地只读快照；页面不登录、不直连、不写入钉钉，也不会自动读取发布后的本机更新。";
 }
@@ -216,21 +222,22 @@ function renderDiagnosis(diagnosis) {
     .join("");
 }
 
-function renderSummary(data, runs = []) {
+function renderSummary(data) {
   const { summary, status, latestBackup, quality, qualityWarnings } = data;
   elements.metricRecords.textContent = formatNumber(summary.latestBackupCount);
-  elements.metricRecordsNote.textContent = `${summary.monitorRecords} 条可展示 · ${status.freshness.label}`;
-  elements.metricRunStatus.textContent =
-    status.latestRunStatus === "success" ? "成功" : status.latestRunStatus === "failure" ? "失败" : "未知";
-  elements.metricRunStatus.className = status.latestRunStatus === "failure" ? "negative" : status.latestRunStatus === "success" ? "positive" : "";
-  elements.metricRunNote.textContent = runs[0]?.timestamp
-    ? formatDateTime(runs[0].timestamp)
-    : "暂无运行记录";
-  elements.metricGuidance.textContent = formatNumber(summary.actionGuidance);
-  elements.metricGuidanceNote.textContent = `投资池 ${summary.investableRecords} · 预警 ${summary.alerts}`;
+  elements.metricRecordsNote.textContent =
+    `${summary.monitorRecords} 只可展示 · 快照${status.freshness.label}`;
+  elements.metricAlerts.textContent = formatNumber(summary.alerts);
+  elements.metricAlerts.className = Number(summary.alerts) > 0 ? "attention" : "positive";
+  elements.metricAlertsNote.textContent =
+    `投资池 ${summary.investableRecords} · 行动指引 ${summary.actionGuidance}`;
+  elements.metricResearch.textContent =
+    `${formatNumber(summary.fullyResearchedRecords)}/${formatNumber(summary.monitorRecords)}`;
+  elements.metricResearchNote.textContent =
+    `${summary.researchedRecords} 只已连接本地研究 · 四类证据齐全`;
   elements.metricQuality.textContent = summary.qualityScore === null ? "—" : `${summary.qualityScore}`;
   elements.metricQualityNote.textContent =
-    `${quality?.status || "未知"} · 旧格式待同步 ${qualityWarnings.legacyGuidanceFormat || 0}`;
+    `${quality?.status || "未知"} · 内容门禁不替代数据新鲜度`;
 
   elements.freshnessBadge.textContent = status.freshness.label;
   elements.freshnessRing.className = `freshness-ring ${status.freshness.level}`;
@@ -275,26 +282,75 @@ function renderRuns(runs) {
     .map(
       (run) => `
         <tr>
-          <td><span class="run-status ${run.status === "failure" ? "failure" : ""}">${run.status === "failure" ? "失败" : "成功"}</span></td>
-          <td>${escapeHtml(formatDateTime(run.timestamp))}</td>
-          <td>${escapeHtml(formatNumber(run.stats.records))}</td>
-          <td>${escapeHtml(formatNumber(run.stats.updatedToday))}</td>
-          <td>${escapeHtml(run.failedStep || "—")}</td>
-          <td>${run.durationSeconds ? `${run.durationSeconds.toFixed(1)} 秒` : "—"}</td>
+          <td data-label="状态"><span class="run-status ${run.status === "failure" ? "failure" : ""}">${run.status === "failure" ? "失败" : "成功"}</span></td>
+          <td data-label="运行时间">${escapeHtml(formatDateTime(run.timestamp))}</td>
+          <td data-label="记录数">${escapeHtml(formatNumber(run.stats.records))}</td>
+          <td data-label="更新数">${escapeHtml(formatNumber(run.stats.updatedToday))}</td>
+          <td data-label="失败步骤"${run.failedStep ? "" : ' class="mobile-empty"'}>${escapeHtml(run.failedStep || "无")}</td>
+          <td data-label="耗时">${run.durationSeconds ? `${run.durationSeconds.toFixed(1)} 秒` : "—"}</td>
         </tr>`,
     )
     .join("");
 }
 
 function renderQueueOptions(queueCounts) {
-  const entries = Object.entries(queueCounts).sort((a, b) => b[1] - a[1]);
+  const queueOrder = [
+    "退出管理",
+    "等待组合放行",
+    "等待趋势确认",
+    "补齐研究证据",
+    "持有管理",
+    "禁止参与",
+    "未分类",
+  ];
+  const rank = (queue) => {
+    const index = queueOrder.indexOf(queue);
+    return index === -1 ? queueOrder.length : index;
+  };
+  const entries = Object.entries(queueCounts).sort(
+    (left, right) => rank(left[0]) - rank(right[0]) || right[1] - left[1],
+  );
   elements.queueFilter.innerHTML = [
     '<option value="全部">全部队列</option>',
     ...entries.map(([queue]) => `<option value="${escapeHtml(queue)}">${escapeHtml(queue)}</option>`),
   ].join("");
-  elements.queueChips.innerHTML = entries
-    .map(([queue, count]) => `<span class="queue-chip">${escapeHtml(queue)}<strong>${count}</strong></span>`)
+  const total = entries.reduce((sum, [, count]) => sum + count, 0);
+  elements.queueChips.innerHTML = [
+    ["全部", total],
+    ...entries,
+  ]
+    .map(
+      ([queue, count]) => `
+        <button
+          class="queue-chip${queue === state.queue ? " active" : ""}"
+          type="button"
+          data-queue="${escapeHtml(queue)}"
+          aria-pressed="${queue === state.queue}"
+        >
+          ${escapeHtml(queue)}<strong>${count}</strong>
+        </button>`,
+    )
     .join("");
+  for (const button of elements.queueChips.querySelectorAll("[data-queue]")) {
+    button.addEventListener("click", () => setQueue(button.dataset.queue));
+  }
+}
+
+function syncQueueControls() {
+  elements.queueFilter.value = state.queue;
+  for (const button of elements.queueChips.querySelectorAll("[data-queue]")) {
+    const active = button.dataset.queue === state.queue;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  }
+}
+
+function setQueue(queue) {
+  if (state.queue === queue) return;
+  state.queue = queue;
+  state.page = 1;
+  syncQueueControls();
+  loadRecords();
 }
 
 function renderQuality(quality, warnings) {
@@ -438,14 +494,21 @@ async function loadDashboard({ showSuccess = false } = {}) {
     renderSummary(dashboard);
     const runs = await api("/api/runs");
     renderRuns(runs.items || []);
-    renderSummary(dashboard, runs.items || []);
+    renderSummary(dashboard);
     renderSources(dashboard.sources);
     renderQueueOptions(dashboard.queueCounts);
     renderQuality(dashboard.quality, dashboard.qualityWarnings);
     await loadRecords();
     const now = new Date();
-    elements.lastRefresh.textContent = `刷新于 ${dateFormatter.format(now)}`;
-    if (showSuccess) setGlobalMessage("本地状态已刷新。", "success");
+    elements.lastRefresh.textContent = staticMode
+      ? `快照生成于 ${dateFormatter.format(new Date(dashboard.meta.generatedAt))}`
+      : `刷新于 ${dateFormatter.format(now)}`;
+    if (showSuccess) {
+      setGlobalMessage(
+        staticMode ? "已重新载入公开静态快照。" : "本地状态已刷新。",
+        "success",
+      );
+    }
   } catch (error) {
     setGlobalMessage(`本地数据读取失败：${error.message}`, "error");
     elements.lastRefresh.textContent = "刷新失败";
@@ -457,8 +520,17 @@ async function loadDashboard({ showSuccess = false } = {}) {
 }
 
 let searchTimer;
-elements.refreshButton.addEventListener("click", () => loadDashboard({ showSuccess: true }));
-elements.refreshLocalButton.addEventListener("click", () => loadDashboard({ showSuccess: true }));
+elements.refreshButton.addEventListener("click", () => {
+  if (staticMode) state.staticCache.clear();
+  loadDashboard({ showSuccess: true });
+});
+elements.refreshLocalButton.addEventListener("click", () => {
+  if (staticMode) {
+    document.querySelector("#records").scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
+  loadDashboard({ showSuccess: true });
+});
 elements.recordSearch.addEventListener("input", (event) => {
   clearTimeout(searchTimer);
   searchTimer = setTimeout(() => {
@@ -468,9 +540,7 @@ elements.recordSearch.addEventListener("input", (event) => {
   }, 220);
 });
 elements.queueFilter.addEventListener("change", (event) => {
-  state.queue = event.target.value;
-  state.page = 1;
-  loadRecords();
+  setQueue(event.target.value);
 });
 elements.prevPage.addEventListener("click", () => {
   if (state.page > 1) {
@@ -489,11 +559,38 @@ elements.recordDialog.addEventListener("click", (event) => {
   if (event.target === elements.recordDialog) elements.recordDialog.close();
 });
 
-for (const link of document.querySelectorAll(".nav-item")) {
+const navLinks = [...document.querySelectorAll(".nav-item")];
+for (const link of navLinks) {
   link.addEventListener("click", () => {
-    for (const item of document.querySelectorAll(".nav-item")) item.classList.remove("active");
+    for (const item of navLinks) item.classList.remove("active");
     link.classList.add("active");
   });
+}
+
+const sectionLinks = new Map(
+  navLinks.map((link) => [link.dataset.section, link]),
+);
+const observedSections = [...sectionLinks.keys()]
+  .map((id) => document.getElementById(id))
+  .filter(Boolean);
+
+if ("IntersectionObserver" in window && observedSections.length) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((left, right) => right.intersectionRatio - left.intersectionRatio)[0];
+      if (!visible) return;
+      for (const link of navLinks) {
+        link.classList.toggle("active", link.dataset.section === visible.target.id);
+      }
+    },
+    {
+      rootMargin: "-18% 0px -68% 0px",
+      threshold: [0, 0.08, 0.2, 0.5],
+    },
+  );
+  for (const section of observedSections) sectionObserver.observe(section);
 }
 
 configureDataSourceMode();
