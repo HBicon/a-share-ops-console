@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 
 test("页面包含诊断、运行、股票、质量四个核心区域", async () => {
   const html = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
@@ -24,6 +24,8 @@ test("前端只调用大A本地产物接口且不连接钉钉", async () => {
   assert.match(app, /aria-pressed/);
   assert.match(app, /setQueue\(button\.dataset\.queue\)/);
   assert.match(app, /IntersectionObserver/);
+  assert.match(app, /研判明细/);
+  assert.match(app, /\.\/stock\/\?code=/);
   assert.doesNotMatch(app, /\/api\/live-check/);
   assert.doesNotMatch(app, /webhook|access_token/i);
 });
@@ -54,31 +56,86 @@ test("静态发布链路使用相对资源路径和 GitHub Pages 数据文件", 
   assert.match(buildScript, /content="static"/);
 });
 
-test("中际旭创个人研判页具备完整数据、交互图表和证据边界", async () => {
+test("统一研判明细页具备交互图表、代码路由和证据边界", async () => {
   const [html, app, rawData] = await Promise.all([
-    readFile(new URL("../public/stock/300308/index.html", import.meta.url), "utf8"),
-    readFile(new URL("../public/stock/300308/app.js", import.meta.url), "utf8"),
-    readFile(new URL("../public/stock/300308/data.json", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/index.html", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/app.js", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/data/300308.json", import.meta.url), "utf8"),
   ]);
   const data = JSON.parse(rawData);
 
   assert.match(html, /价格趋势与均线/);
   assert.match(html, /五年经营质量/);
   assert.match(html, /历史估值位置/);
-  assert.match(html, /结论为什么还没有放行/);
+  assert.match(html, /研究结论与证据边界/);
   assert.match(html, /个人研判结论摘要/);
   assert.match(app, /data-range/);
   assert.match(app, /renderValuation/);
-  assert.match(app, /fetch\("\.\/data\.json"/);
+  assert.match(app, /new URLSearchParams\(window\.location\.search\)/);
+  assert.match(app, /fetch\(`\.\/data\/\$\{encodeURIComponent\(requestedCode\)\}\.json`/);
   assert.doesNotMatch(app, /webhook|access_token|dingtalk/i);
 
   assert.equal(data.company.code, "300308");
-  assert.equal(data.signals ?? data.signal.decisionAllowed, false);
+  assert.equal(data.signal.decisionAllowed, false);
   assert.equal(data.financials.length, 5);
   assert.equal(data.evidence.statementChecks.passed, data.evidence.statementChecks.total);
   assert.equal(data.evidence.annualEvidence.completedCount, 1);
   assert.equal(data.valuation.peer.status, "missing_configuration");
   assert.equal(data.valuation.internalRange, null);
   assert.ok(data.priceSeries.length >= 200);
-  assert.ok(data.capitalFlow.every((item) => item.value < 0));
+  assert.equal(data.capitalFlow.status, "unavailable");
+});
+
+test("其他监控股票也生成结构一致的研判明细", async () => {
+  const [rawData, files] = await Promise.all([
+    readFile(new URL("../public/stock/data/000333.json", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/data/600519.json", import.meta.url), "utf8"),
+  ]);
+  const meide = JSON.parse(rawData);
+  const maotai = JSON.parse(files);
+
+  for (const data of [meide, maotai]) {
+    assert.match(data.company.code, /^\d{6}$/);
+    assert.equal(data.financials.length, 5);
+    assert.ok(data.priceSeries.length >= 200);
+    assert.ok(Array.isArray(data.valuation.historical));
+    assert.ok(Array.isArray(data.evidence.tasks));
+    assert.ok(data.boundaries.length >= 4);
+  }
+  assert.equal(meide.company.name, "美的集团");
+  assert.equal(maotai.company.name, "贵州茅台");
+  assert.ok(meide.valuation.internalRange);
+  assert.ok(maotai.valuation.internalRange);
+});
+
+test("全部个股研判文件完整且覆盖银行、保险、证券和短历史样本", async () => {
+  const dataDirectory = new URL("../public/stock/data/", import.meta.url);
+  const files = (await readdir(dataDirectory))
+    .filter((fileName) => fileName.endsWith(".json"))
+    .sort();
+  assert.ok(files.length >= 74);
+
+  const reports = await Promise.all(
+    files.map(async (fileName) =>
+      JSON.parse(await readFile(new URL(fileName, dataDirectory), "utf8")),
+    ),
+  );
+  const codes = reports.map((report) => report.company.code);
+  assert.equal(new Set(codes).size, codes.length);
+
+  for (const [index, report] of reports.entries()) {
+    assert.equal(`${report.company.code}.json`, files[index]);
+    assert.equal(report.financials.length, 5);
+    assert.ok(Array.isArray(report.priceSeries));
+    assert.ok(report.priceSeries.length || report.priceSource.status !== "fresh");
+    assert.ok(report.sources.length > 0);
+    assert.ok(report.boundaries.length >= 4);
+  }
+
+  const byCode = new Map(reports.map((report) => [report.company.code, report]));
+  assert.equal(byCode.get("000001").company.industry, "银行");
+  assert.equal(byCode.get("601318").company.industry, "保险");
+  assert.equal(byCode.get("600030").company.companyType, "证券");
+  assert.equal(byCode.get("001232").trend.classification, "insufficient_history");
+  assert.ok(byCode.get("001232").priceSeries.length < 200);
 });

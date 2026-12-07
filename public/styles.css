@@ -1117,6 +1117,13 @@ select {
   font-weight: 600;
 }
 
+.queue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
 .coverage-badge {
   display: inline-flex;
   border-radius: 5px;
@@ -1154,10 +1161,18 @@ select {
   color: var(--blue);
   font-size: 0.7rem;
   font-weight: 600;
+  text-decoration: none;
 }
 
 .detail-button:hover {
   text-decoration: underline;
+}
+
+.detail-link {
+  border: 1px solid color-mix(in srgb, var(--blue) 28%, transparent);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 3px 6px;
 }
 
 .pagination {

@@ -403,8 +403,15 @@ function renderRecords() {
               <small class="table-subtext">${escapeHtml(record.research?.trend?.label || "无本地研究")}</small>
             </td>
             <td data-label="行动队列">
-              <span class="queue-label">${escapeHtml(record.queue)}</span>
-              <button class="detail-button" type="button" data-record-index="${state.page * state.pageSize + index}">查看</button>
+              <div class="queue-actions">
+                <span class="queue-label">${escapeHtml(record.queue)}</span>
+                <a
+                  class="detail-button detail-link"
+                  href="./stock/?code=${encodeURIComponent(record.code || "")}"
+                  aria-label="查看${escapeHtml(record.name || record.code)}研判明细"
+                >研判明细</a>
+                <button class="detail-button" type="button" data-record-index="${state.page * state.pageSize + index}">查看</button>
+              </div>
             </td>
             <td data-label="数据状态">${escapeHtml(record.dataStatus || "未标记")}</td>
           </tr>`,
