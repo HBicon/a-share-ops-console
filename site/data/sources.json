@@ -25,11 +25,11 @@
     },
     "research": {
       "label": "研究报告",
-      "companies": 99,
-      "analysis": 73,
+      "companies": 100,
+      "analysis": 74,
       "decision": 26,
-      "trend": 73,
-      "annualEvidence": 98
+      "trend": 74,
+      "annualEvidence": 99
     }
   }
 }

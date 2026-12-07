@@ -63,7 +63,12 @@ function filterRecords(records, searchParams) {
 }
 
 async function serveStatic(requestPath, response) {
-  const relativePath = requestPath === "/" ? "index.html" : requestPath.slice(1);
+  const relativePath =
+    requestPath === "/"
+      ? "index.html"
+      : requestPath.endsWith("/")
+        ? `${requestPath.slice(1)}index.html`
+        : requestPath.slice(1);
   const filePath = path.resolve(publicRoot, relativePath);
   if (!filePath.startsWith(`${publicRoot}${path.sep}`) && filePath !== path.join(publicRoot, "index.html")) {
     sendJson(response, 404, { error: "资源不存在" });
@@ -80,7 +85,7 @@ async function serveStatic(requestPath, response) {
       "X-Content-Type-Options": "nosniff",
       "Referrer-Policy": "no-referrer",
       "Content-Security-Policy":
-        "default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'",
+        "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'",
     });
     response.end(body);
   } catch {

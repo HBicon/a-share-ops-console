@@ -1,7 +1,7 @@
 {
   "meta": {
     "productName": "大A数据哨兵",
-    "generatedAt": "2026-12-07T09:18:40.517Z",
+    "generatedAt": "2026-12-07T09:36:46.201Z",
     "stockHomeLabel": "stock",
     "readOnly": true,
     "source": {
@@ -16,7 +16,7 @@
     "currentProgressStatus": "success",
     "freshness": {
       "level": "fresh",
-      "ageHours": 0.028344166666666667,
+      "ageHours": 0.32992305555555557,
       "label": "新鲜"
     }
   },
@@ -170,11 +170,11 @@
     },
     "research": {
       "label": "研究报告",
-      "companies": 99,
-      "analysis": 73,
+      "companies": 100,
+      "analysis": 74,
       "decision": 26,
-      "trend": 73,
-      "annualEvidence": 98
+      "trend": 74,
+      "annualEvidence": 99
     }
   }
 }

@@ -53,3 +53,32 @@ test("静态发布链路使用相对资源路径和 GitHub Pages 数据文件", 
   assert.match(workflow, /path: site/);
   assert.match(buildScript, /content="static"/);
 });
+
+test("中际旭创个人研判页具备完整数据、交互图表和证据边界", async () => {
+  const [html, app, rawData] = await Promise.all([
+    readFile(new URL("../public/stock/300308/index.html", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/300308/app.js", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/300308/data.json", import.meta.url), "utf8"),
+  ]);
+  const data = JSON.parse(rawData);
+
+  assert.match(html, /价格趋势与均线/);
+  assert.match(html, /五年经营质量/);
+  assert.match(html, /历史估值位置/);
+  assert.match(html, /结论为什么还没有放行/);
+  assert.match(html, /个人研判结论摘要/);
+  assert.match(app, /data-range/);
+  assert.match(app, /renderValuation/);
+  assert.match(app, /fetch\("\.\/data\.json"/);
+  assert.doesNotMatch(app, /webhook|access_token|dingtalk/i);
+
+  assert.equal(data.company.code, "300308");
+  assert.equal(data.signals ?? data.signal.decisionAllowed, false);
+  assert.equal(data.financials.length, 5);
+  assert.equal(data.evidence.statementChecks.passed, data.evidence.statementChecks.total);
+  assert.equal(data.evidence.annualEvidence.completedCount, 1);
+  assert.equal(data.valuation.peer.status, "missing_configuration");
+  assert.equal(data.valuation.internalRange, null);
+  assert.ok(data.priceSeries.length >= 200);
+  assert.ok(data.capitalFlow.every((item) => item.value < 0));
+});
