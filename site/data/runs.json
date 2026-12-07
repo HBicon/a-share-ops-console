@@ -1,6 +1,245 @@
 {
   "items": [
     {
+      "id": "daily_success_20261207_184654.json",
+      "status": "success",
+      "timestamp": "2026-12-07T18:46:54.963484+08:00",
+      "sortKey": 20261207184654,
+      "durationSeconds": 1.2,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "自动增补规则",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 自动增补检查完成：候选 0 只，新增 0 只，本地池 70 只\n  ℹ️ <大A目录>/tmp/iwencai_capital_latest.json：skipped，快照不存在"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "本地监控统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资候选与可执行股票同步\n📅 今日日期：2026-12-07\n============================================================\n\n🔍 步骤 1: 从本地监控快照筛选候选与可执行股票...\n   📊 联合决策门禁：表格标签不参与升级判断\n   🔒 未升级 56 只：决策动作 wait_for_trend 未通过趋势或执行资格 23 只；价值判断就绪度为 conditional_value_range_only 12 只；决策动作 hold 未通过趋势或执行资格 9 只；决策动作 staged_exit 未通过趋势或执行资格 6 只；价值判断就绪度为 blocked 3 只\n   🧭 门禁漏斗：候选 14 只，可执行 0 只；诊断已写入 <大A目录>/state/quality/stock-pool-diagnostics_latest.json\n   📈 找到 14 只可投资候选，0 只可执行\n   📡 腾讯涨跌数据：14/14 只完整\n📋 【预览模式】本地将写入 14 条候选/执行记录\n\n✅ 增量同步完成！\n   候选 14 只，可执行 0 只"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 14 只，触发预警 56 只，研究已连接 70 只，研究信号 71 条，行动指引 70 只"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 14,
+        "alerts": 56,
+        "actionGuidance": 70,
+        "operationAdviceFilled": 70
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 14,
+        "alert_count": 56,
+        "levels": {
+          "警告": 44,
+          "提示": 5,
+          "紧急": 7
+        },
+        "research_linked_count": 70,
+        "research_unavailable_count": 0,
+        "research_alert_count": 71,
+        "action_guidance_count": 70,
+        "action_queue_counts": {
+          "退出管理": 6,
+          "持有管理": 9,
+          "等待趋势确认": 23,
+          "等待组合放行": 14,
+          "补齐研究证据": 15,
+          "禁止参与": 3
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261207_184649.json",
+      "status": "success",
+      "timestamp": "2026-12-07T18:46:49.203909+08:00",
+      "sortKey": 20261207184649,
+      "durationSeconds": 1.8,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "自动增补规则",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 自动增补检查完成：候选 0 只，新增 0 只，本地池 70 只\n  ℹ️ <大A目录>/tmp/iwencai_capital_latest.json：skipped，快照不存在"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "本地历史归档",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 已归档本地快照 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-07_20261207_184648.json"
+        },
+        {
+          "name": "本地监控统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 70/70，今日更新 70 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资候选与可执行股票同步\n📅 今日日期：2026-12-07\n============================================================\n\n🔍 步骤 1: 从本地监控快照筛选候选与可执行股票...\n   📊 联合决策门禁：表格标签不参与升级判断\n   🔒 未升级 56 只：决策动作 wait_for_trend 未通过趋势或执行资格 23 只；价值判断就绪度为 conditional_value_range_only 12 只；决策动作 hold 未通过趋势或执行资格 9 只；决策动作 staged_exit 未通过趋势或执行资格 6 只；价值判断就绪度为 blocked 3 只\n   🧭 门禁漏斗：候选 14 只，可执行 0 只；诊断已写入 <大A目录>/state/quality/stock-pool-diagnostics_latest.json\n   📈 找到 14 只可投资候选，0 只可执行\n   📡 腾讯涨跌数据：14/14 只完整\n\n✅ 本地可投资快照已更新：14 条，<大A目录>/data/investable_history/investable_2026-12-07.json\n\n✅ 增量同步完成！\n   候选 14 只，可执行 0 只"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 70 只，可投资股票 14 只，触发预警 56 只，研究已连接 70 只，研究信号 71 条，行动指引 70 只"
+        },
+        {
+          "name": "质量基线刷新",
+          "ok": true,
+          "returncode": 0,
+          "detail": "完整性清单：<大A目录>/state/quality/artifact-manifest.json，360 个文件"
+        }
+      ],
+      "stats": {
+        "records": 70,
+        "valid": 70,
+        "updatedToday": 70,
+        "investable": 14,
+        "alerts": 56,
+        "actionGuidance": 70,
+        "operationAdviceFilled": 70
+      },
+      "monitor": {
+        "monitor_count": 70,
+        "investable_count": 14,
+        "alert_count": 56,
+        "levels": {
+          "警告": 44,
+          "提示": 5,
+          "紧急": 7
+        },
+        "research_linked_count": 70,
+        "research_unavailable_count": 0,
+        "research_alert_count": 71,
+        "action_guidance_count": 70,
+        "action_queue_counts": {
+          "退出管理": 6,
+          "持有管理": 9,
+          "等待趋势确认": 23,
+          "等待组合放行": 14,
+          "补齐研究证据": 15,
+          "禁止参与": 3
+        }
+      }
+    },
+    {
+      "id": "daily_success_20261207_184626.json",
+      "status": "success",
+      "timestamp": "2026-12-07T18:46:26.089389+08:00",
+      "sortKey": 20261207184626,
+      "durationSeconds": 4.1,
+      "failedStep": null,
+      "error": "",
+      "components": [
+        {
+          "name": "质量门禁预检",
+          "ok": true,
+          "returncode": 0,
+          "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        },
+        {
+          "name": "自动增补规则",
+          "ok": true,
+          "returncode": 0,
+          "detail": "✅ 自动增补检查完成：候选 0 只，新增 0 只，本地池 70 只\n  ℹ️ <大A目录>/tmp/iwencai_capital_latest.json：skipped，快照不存在"
+        },
+        {
+          "name": "腾讯行情同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "同步函数执行完成"
+        },
+        {
+          "name": "本地监控统计",
+          "ok": true,
+          "returncode": 0,
+          "detail": "有效记录 1/1，今日更新 1 条"
+        },
+        {
+          "name": "可投资股票增量同步",
+          "ok": true,
+          "returncode": 0,
+          "detail": "============================================================\n📈 增量可投资候选与可执行股票同步\n📅 今日日期：2026-12-07\n============================================================\n\n🔍 步骤 1: 从本地监控快照筛选候选与可执行股票...\n   📊 联合决策门禁：表格标签不参与升级判断\n   🧭 门禁漏斗：候选 1 只，可执行 0 只；诊断已写入 <大A目录>/state/quality/stock-pool-diagnostics_latest.json\n   📈 找到 1 只可投资候选，0 只可执行\n   📡 腾讯涨跌数据：1/1 只完整\n📋 【预览模式】本地将写入 1 条候选/执行记录\n\n✅ 增量同步完成！\n   候选 1 只，可执行 0 只"
+        },
+        {
+          "name": "预警计算",
+          "ok": true,
+          "returncode": 0,
+          "detail": "监控股票 1 只，可投资股票 0 只，触发预警 1 只，研究已连接 1 只，研究信号 2 条，行动指引 1 只"
+        }
+      ],
+      "stats": {
+        "records": 1,
+        "valid": 1,
+        "updatedToday": 1,
+        "investable": 0,
+        "alerts": 1,
+        "actionGuidance": 1,
+        "operationAdviceFilled": 1
+      },
+      "monitor": {
+        "monitor_count": 1,
+        "investable_count": 0,
+        "alert_count": 1,
+        "levels": {
+          "警告": 1
+        },
+        "research_linked_count": 1,
+        "research_unavailable_count": 0,
+        "research_alert_count": 2,
+        "action_guidance_count": 1,
+        "action_queue_counts": {
+          "等待组合放行": 1
+        }
+      }
+    },
+    {
       "id": "daily_success_20261207_171831.json",
       "status": "success",
       "timestamp": "2026-12-07T17:18:31.829736+08:00",
@@ -1389,93 +1628,6 @@
           "提示": 6
         }
       }
-    },
-    {
-      "id": "daily_failure_20261127_142231.json",
-      "status": "failure",
-      "timestamp": "2026-11-27T14:22:31.260329+08:00",
-      "sortKey": 20261127142231,
-      "durationSeconds": 0,
-      "failedStep": "预警计算",
-      "error": "get_stock_data_fast() got an unexpected keyword argument 'today_only'",
-      "components": [
-        {
-          "name": "腾讯行情同步",
-          "ok": true,
-          "returncode": 0,
-          "detail": "同步函数执行完成"
-        },
-        {
-          "name": "可投资股票增量同步",
-          "ok": true,
-          "returncode": 0,
-          "detail": "\n📊 步骤 1: 获取现有记录...\n   ⚠️ JSON 解析失败: Expecting property name enclosed in double quotes: line 2360 column 9 (char 58603)\n   📁 现有 0 只股票的历史记录\n\n🔍 步骤 2: 获取今日买入股票（使用最新 PE/PB/ROE）...\n   📄 第 1 页: 获取 43 条记录\n   📊 从监控股票池获取最新财务数据 (PE/PB/ROE/评分)\n   📈 找到 4 只今日买入股票\n\n📝 步骤 3: 创建新记录（使用最新财务数据）...\n   ➕ 601899 紫金矿业 - 新增今日推荐 (PE:8.84, PB:3.03, ROE:12.2)\n   ➕ 002594 比亚迪 - 新增今日推荐 (PE:21.22, PB:2.7, ROE:20.58)\n   ➕ 600563 法拉电子 - 新增今日推荐 (PE:19.44, PB:3.73, ROE:20.13)\n   ➕ 000858 五 粮 液 - 新增今日推荐 (PE:22.67, PB:2.33, ROE:30.86)\n   ✅ 批次 1: 创建 4 条记录\n✅ 成功创建 4 条新记录\n\n✅ 增量同步完成！\n🔗 表格链接：https://alidocs.dingtalk.com/i/nodes/r1R7q3QmWe7wjGOaTXO56P9vJxkXOEP2?iframeQuery=entrance%3Ddata%26sheetId%3DuWiWlz6"
-        }
-      ],
-      "stats": {
-        "records": 0,
-        "valid": 0,
-        "updatedToday": 0,
-        "investable": 0,
-        "alerts": 0,
-        "actionGuidance": 0,
-        "operationAdviceFilled": 0
-      },
-      "monitor": {}
-    },
-    {
-      "id": "daily_failure_20261127_142212.json",
-      "status": "failure",
-      "timestamp": "2026-11-27T14:22:12.486960+08:00",
-      "sortKey": 20261127142212,
-      "durationSeconds": 0,
-      "failedStep": "腾讯行情同步",
-      "error": "腾讯行情同步返回失败",
-      "components": [
-        {
-          "name": "腾讯行情同步",
-          "ok": false,
-          "returncode": 1,
-          "detail": "同步函数返回失败"
-        }
-      ],
-      "stats": {
-        "records": 0,
-        "valid": 0,
-        "updatedToday": 0,
-        "investable": 0,
-        "alerts": 0,
-        "actionGuidance": 0,
-        "operationAdviceFilled": 0
-      },
-      "monitor": {}
-    },
-    {
-      "id": "daily_failure_20261127_142125.json",
-      "status": "failure",
-      "timestamp": "2026-11-27T14:21:25.230649+08:00",
-      "sortKey": 20261127142125,
-      "durationSeconds": 0,
-      "failedStep": "腾讯行情同步",
-      "error": "腾讯行情同步返回失败",
-      "components": [
-        {
-          "name": "腾讯行情同步",
-          "ok": false,
-          "returncode": 1,
-          "detail": "同步函数返回失败"
-        }
-      ],
-      "stats": {
-        "records": 0,
-        "valid": 0,
-        "updatedToday": 0,
-        "investable": 0,
-        "alerts": 0,
-        "actionGuidance": 0,
-        "operationAdviceFilled": 0
-      },
-      "monitor": {}
     }
   ]
 }

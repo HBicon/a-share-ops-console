@@ -10,6 +10,7 @@
   "scripts": {
     "start": "node server/index.js",
     "dev": "node --watch server/index.js",
+    "build": "npm run build:static",
     "build:reports": "node scripts/build-stock-research-reports.mjs",
     "build:static": "npm run build:reports && node scripts/build-static.mjs",
     "check": "node --check server/index.js && node --check server/data-store.js && node --check public/app.js && node --check public/stock/app.js && node --check scripts/build-static.mjs && node --check scripts/build-stock-research-reports.mjs",

@@ -397,7 +397,10 @@ function renderRecords() {
               </span>
             </td>
             <td data-label="估值">PE ${escapeHtml(formatNumber(record.pe))} · PB ${escapeHtml(formatNumber(record.pb))}</td>
-            <td data-label="规则信号">${escapeHtml(record.suggestion || "未分类")}</td>
+            <td data-label="旧规则信号">
+              <span class="legacy-signal">${escapeHtml(record.suggestion || "未分类")}</span>
+              <small class="table-subtext">未过联合门禁，不生效</small>
+            </td>
             <td data-label="研究覆盖">
               <span class="coverage-badge level-${record.research?.coverage?.count || 0}">${record.research?.coverage?.count || 0}/4</span>
               <small class="table-subtext">${escapeHtml(record.research?.trend?.label || "无本地研究")}</small>
@@ -443,7 +446,7 @@ function openRecord(record) {
       <div><dt>现价</dt><dd>${escapeHtml(formatNumber(record.price))}</dd></div>
       <div><dt>涨跌金额</dt><dd>${escapeHtml(formatChangeAmount(record.changeAmount))}</dd></div>
       <div><dt>当日涨幅</dt><dd>${escapeHtml(formatChange(record.changePercent))}</dd></div>
-      <div><dt>规则信号</dt><dd>${escapeHtml(record.suggestion)}</dd></div>
+      <div><dt>旧规则信号（仅复盘）</dt><dd>${escapeHtml(record.suggestion)}</dd></div>
       <div><dt>PE / PB / ROE</dt><dd>${escapeHtml(formatNumber(record.pe))} / ${escapeHtml(formatNumber(record.pb))} / ${escapeHtml(formatNumber(record.roe))}</dd></div>
       <div><dt>目标价</dt><dd>${escapeHtml(formatNumber(record.targetPrice))}</dd></div>
       <div><dt>止损价</dt><dd>${escapeHtml(formatNumber(record.stopPrice))}</dd></div>
@@ -451,7 +454,7 @@ function openRecord(record) {
       <div><dt>K 线组合</dt><dd>${escapeHtml(record.kline || "—")}</dd></div>
       <div><dt>本地研究覆盖</dt><dd>${coverage.count || 0}/4 · 分析 ${coverage.analysis ? "有" : "无"} · 决策 ${coverage.decision ? "有" : "无"}</dd></div>
       <div><dt>趋势分类</dt><dd>${escapeHtml(research.trend?.label || "无本地趋势文件")}</dd></div>
-      <div><dt>联合决策</dt><dd>${escapeHtml(research.decision?.actionLabel || "无本地决策文件")}</dd></div>
+      <div><dt>联合决策（执行口径）</dt><dd>${escapeHtml(research.decision?.actionLabel || "无本地决策文件")}</dd></div>
       <div><dt>价值判断门禁</dt><dd>${escapeHtml(research.analysis?.status || "无本地分析文件")}</dd></div>
       <div><dt>年报证据</dt><dd>${escapeHtml(research.annualEvidence?.year ? `${research.annualEvidence.year} 年` : "无本地年报证据")}</dd></div>
       <div><dt>最新研究生成</dt><dd>${escapeHtml(formatDateTime(research.latestArtifactAt))}</dd></div>

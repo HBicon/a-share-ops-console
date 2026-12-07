@@ -99,3 +99,10 @@
 - 原因：数据完整度决定结论边界，页面视觉完整不能替代研究证据。
 - 影响：例如 `300308` 保持研究门禁未放行；其他通过门禁的股票仍保留证伪条件和使用边界。
 - 相关文件：`scripts/build-stock-research-reports.mjs`、`public/stock/data/`、`public/stock/app.js`
+
+## 2026-12-07：行动队列是唯一执行口径（18:54 复核）
+
+- 决策：联合门禁产出的行动队列是唯一执行结论；旧“交易建议”只用于历史复盘，研究预警只触发事实或假设复核。
+- 原因：旧规则信号、研究目标参照和门禁动作原先没有明确层级，导致“持有管理”股票同时出现“复核分批减仓”等冲突观感。
+- 影响：持有管理的目标参照提醒只提示价值兑现复核，不生成减仓动作；只有 `staged_exit` 才保留“复核分批减仓”文案。列表页和研判 JSON 均明确该口径。
+- 相关文件：`/Users/hz/.codex/skills/stock-monitor/scripts/research_alert_link.py`、`public/app.js`、`public/index.html`、`scripts/build-stock-research-reports.mjs`

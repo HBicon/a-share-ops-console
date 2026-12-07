@@ -21,6 +21,8 @@ test("前端只调用大A本地产物接口且不连接钉钉", async () => {
   assert.match(app, /\/api\/records/);
   assert.match(app, /formatChangeAmount\(record\.changeAmount\)/);
   assert.match(app, /data-label="研究覆盖"/);
+  assert.match(app, /旧规则信号/);
+  assert.match(app, /未过联合门禁，不生效/);
   assert.match(app, /aria-pressed/);
   assert.match(app, /setQueue\(button\.dataset\.queue\)/);
   assert.match(app, /IntersectionObserver/);
@@ -34,6 +36,8 @@ test("页面明确展示大A本地产物边界", async () => {
   const html = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
   assert.match(html, /大A本地数据源/);
   assert.match(html, /不连接钉钉表单/);
+  assert.match(html, /行动队列是唯一执行口径/);
+  assert.match(html, /旧规则信号仅保留历史对照/);
   assert.match(html, /name="data-mode" content="dynamic"/);
   assert.doesNotMatch(html, /只读复检钉钉表/);
 });

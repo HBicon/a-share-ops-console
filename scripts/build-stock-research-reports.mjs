@@ -862,9 +862,9 @@ async function buildReport(stockHome, preparedItem, priceHistory) {
     quickFacts: quickFacts(metrics, statementChecks, annualEvidence, readiness),
     dataConflicts: [
       {
-        label: "行动队列口径",
-        value: guidance.slice(0, 120) || "本地快照未提供行动指引",
-        note: "页面复用当前监控表队列，具体条件以最新日更与联合决策为准。",
+        label: "执行口径",
+        value: `行动队列：${queue}`,
+        note: "行动队列是唯一执行口径；旧规则信号和研究预警只用于历史对照与复核，发生冲突时不改变队列。",
       },
     ],
   };

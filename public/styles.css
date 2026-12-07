@@ -1155,6 +1155,29 @@ select {
   text-overflow: ellipsis;
 }
 
+.legacy-signal {
+  color: var(--text-muted);
+}
+
+.records-note {
+  margin: -2px 0 12px;
+  border-left: 3px solid var(--amber);
+  background: var(--amber-soft);
+  padding: 8px 10px;
+  color: #755519;
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.column-note {
+  display: block;
+  margin-top: 3px;
+  color: var(--text-muted);
+  font-size: 0.57rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
 .detail-button {
   border: 0;
   background: transparent;
