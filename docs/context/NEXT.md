@@ -4,8 +4,7 @@
 
 ## 下一任务
 
-- 等待 `data: refresh dashboard snapshot for 2026-12-07` 对应 GitHub Pages 部署完成。
-- 用公网页面和静态 JSON 核验日期、监控记录数、运行状态与质量状态。
+- 后续大A日更成功后，重新生成并发布 `site/` 静态快照。
 - 考虑增加个股详情中的价值区间可视化、证据缺口分层和条件化行动说明。
 - 增加键盘导航与队列筛选的浏览器交互回归。
 
@@ -13,7 +12,7 @@
 
 - 公网快照不包含本机绝对路径、日志原文、Token、Webhook 或 mcporter 配置。
 - 公网地址 `https://hbicon.github.io/a-share-ops-console/` 可返回页面和静态 JSON。
-- 线上 `dashboard.json` 的 `generatedAt` 为 `2026-12-07`，最近备份为 70 条。
+- 2026-12-07 线上 `dashboard.json` 已验证为当天快照，最近备份 70 条。
 - `npm run check` 与 `npm test` 全部通过。
 - CI 与 Pages 部署工作流全部通过。
 
