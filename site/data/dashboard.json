@@ -1,7 +1,7 @@
 {
   "meta": {
     "productName": "大A数据哨兵",
-    "generatedAt": "2026-12-04T06:08:39.772Z",
+    "generatedAt": "2026-12-07T09:11:18.381Z",
     "stockHomeLabel": "stock",
     "readOnly": true,
     "source": {
@@ -12,12 +12,12 @@
     }
   },
   "status": {
-    "latestRunStatus": "failure",
-    "currentProgressStatus": "failed",
+    "latestRunStatus": "success",
+    "currentProgressStatus": "success",
     "freshness": {
-      "level": "aging",
-      "ageHours": 45.03376611111111,
-      "label": "需关注"
+      "level": "fresh",
+      "ageHours": 0.03436583333333333,
+      "label": "新鲜"
     }
   },
   "summary": {
@@ -25,83 +25,115 @@
     "latestBackupCount": 70,
     "latestUpdatedRecords": 70,
     "investableRecords": 0,
-    "alerts": 58,
+    "alerts": 61,
     "actionGuidance": 70,
-    "qualityScore": 100,
-    "runCount": 30,
+    "qualityScore": 97.5,
+    "runCount": 37,
     "researchedRecords": 70,
     "fullyResearchedRecords": 25
   },
   "queueCounts": {
-    "未分类": 30,
-    "等待趋势确认": 11,
-    "补齐研究证据": 11,
-    "持有管理": 5,
-    "等待组合放行": 8,
-    "退出管理": 4,
-    "禁止参与": 1
+    "禁止参与": 3,
+    "等待组合放行": 14,
+    "持有管理": 9,
+    "等待趋势确认": 23,
+    "补齐研究证据": 15,
+    "退出管理": 6
   },
   "qualityWarnings": {
     "missingGuidance": 0,
-    "legacyGuidanceFormat": 30
+    "legacyGuidanceFormat": 0
   },
   "diagnosis": {
-    "severity": "critical",
-    "code": "transient_empty_query",
-    "title": "这次 0 条与最近快照相矛盾",
-    "summary": "失败日志中的查询返回空结果，但最近快照仍有记录。现有证据支持“查询链路瞬时读空”，尚不能进一步确定是钉钉、查询桥接还是网络层。",
+    "severity": "warning",
+    "code": "success_with_warnings",
+    "title": "最近日更成功，但存在质量警告",
+    "summary": "已完成 70 条监控记录，行动指引覆盖 70 条。",
     "confidence": "高",
     "evidence": [
-      "最近成功备份：70 条（2026-12-02T17:06:38.214409+08:00）",
-      "失败步骤：历史备份",
-      "失败日志：❌ 股票历史备份失败：监控股票池没有记录，停止备份",
-      "上一成功运行的监控记录数：70"
+      "运行时间：2026-12-07T17:11:06.939902+08:00",
+      "数据质量评分：97.5",
+      "质量警告：3"
     ],
     "actions": [
-      "先核对查询链路，不把 0 条当成空表执行覆盖或清理",
-      "对空结果增加有限次只读复检，并在连续为空时报警",
-      "重新读取大A最新落盘产物，并检查大A查询适配层；保留本次失败日志作为异常证据"
+      "查看质量警告并确认是否需要补证"
     ]
   },
   "latestBackup": {
-    "fileName": "stock_data_2026-12-02_20261202_170638.json",
-    "backupTime": "2026-12-02T17:06:38.214409+08:00",
+    "fileName": "stock_data_2026-12-07_20261207_170914.json",
+    "backupTime": "2026-12-07T17:09:14.665055+08:00",
     "recordCount": 70
   },
   "progress": {
-    "runId": "2026-12-03T16:01:45.360345+08:00",
-    "status": "failed",
-    "currentStep": "历史备份",
-    "startedAt": "2026-12-03T16:01:45.360345+08:00",
-    "updatedAt": "2026-12-03T16:01:51.036433+08:00",
+    "runId": "2026-12-07T17:08:53.373824+08:00",
+    "status": "success",
+    "currentStep": "完成",
+    "startedAt": "2026-12-07T17:08:53.373824+08:00",
+    "updatedAt": "2026-12-07T17:11:06.940067+08:00",
     "steps": [
       {
         "name": "初始化",
         "status": "success",
-        "updatedAt": "2026-12-03T16:01:45.360357+08:00",
+        "updatedAt": "2026-12-07T17:08:53.373835+08:00",
         "detail": ""
       },
       {
         "name": "质量门禁预检",
         "status": "success",
-        "updatedAt": "2026-12-03T16:01:45.681941+08:00",
-        "detail": "状态 healthy，评分 100.0，警告 0，关键异常 0"
+        "updatedAt": "2026-12-07T17:08:53.691617+08:00",
+        "detail": "状态 watch，评分 97.5，警告 3，关键异常 0"
       },
       {
         "name": "历史备份",
-        "status": "failed",
-        "updatedAt": "2026-12-03T16:01:51.036433+08:00",
-        "detail": "❌ 股票历史备份失败：监控股票池没有记录，停止备份"
+        "status": "success",
+        "updatedAt": "2026-12-07T17:09:14.693671+08:00",
+        "detail": "✅ 已备份 70 条记录到 <大A目录>/data/stock_history/stock_data_2026-12-07_20261207_170914.json\n⚠️ 监控股票池第 1 次查询不完整，1 秒后重试"
+      },
+      {
+        "name": "腾讯行情同步",
+        "status": "success",
+        "updatedAt": "2026-12-07T17:09:56.612952+08:00",
+        "detail": "同步函数执行完成"
+      },
+      {
+        "name": "监控表格统计",
+        "status": "success",
+        "updatedAt": "2026-12-07T17:09:59.568944+08:00",
+        "detail": "有效记录 70/70，今日更新 70 条"
+      },
+      {
+        "name": "可投资股票增量同步",
+        "status": "success",
+        "updatedAt": "2026-12-07T17:10:51.531721+08:00",
+        "detail": "============================================================\n📈 增量可投资股票同步（修复版）\n📅 今日日期：2026-12-07\n============================================================\n\n📊 步骤 1: 获取现有记录...\n   📄 共获取 1270 条记录\n   📁 现有 1270 只股票的历史记录\n\n🔍 步骤 2: 筛选通过联合决策门禁的可投资股票...\n   📄 共获取 0 条记录\n   📊 联合决策门禁：表格标签不参与升级判断\n   📈 找到 0 只可投资候选\n✅ 今日无可投资候选，观察层保持不变"
+      },
+      {
+        "name": "预警计算",
+        "status": "success",
+        "updatedAt": "2026-12-07T17:11:06.486763+08:00",
+        "detail": "监控股票 70 只，可投资股票 0 只，触发预警 61 只，研究已连接 70 只，研究信号 69 条，行动指引 70 只"
+      },
+      {
+        "name": "质量基线刷新",
+        "status": "success",
+        "updatedAt": "2026-12-07T17:11:06.939345+08:00",
+        "detail": "完整性清单：<大A目录>/state/quality/artifact-manifest.json，360 个文件"
+      },
+      {
+        "name": "完成",
+        "status": "success",
+        "updatedAt": "2026-12-07T17:11:06.940067+08:00",
+        "detail": "运行记录 <大A目录>/logs/daily_success_20261207_171106.json"
       }
     ]
   },
   "quality": {
-    "status": "healthy",
-    "score": 100,
+    "status": "watch",
+    "score": 97.5,
     "summary": {
       "checks": 26,
-      "passed": 26,
-      "warnings": 0,
+      "passed": 23,
+      "warnings": 3,
       "critical": 0,
       "company_count": 40,
       "review_mode": "personal_machine_expert",
@@ -121,20 +153,20 @@
   "sources": {
     "snapshot": {
       "label": "行情与监控快照",
-      "file": "stock_data_2026-12-02_20261202_170638.json",
-      "updatedAt": "2026-12-02T09:06:38.216Z",
+      "file": "stock_data_2026-12-07_20261207_170914.json",
+      "updatedAt": "2026-12-07T09:09:14.667Z",
       "count": 70
     },
     "quality": {
       "label": "质量门禁报告",
       "file": "state/quality/latest.json",
-      "updatedAt": "2026-12-03T08:01:45.675Z",
-      "status": "healthy"
+      "updatedAt": "2026-12-07T09:08:53.685Z",
+      "status": "watch"
     },
     "runLogs": {
       "label": "日更运行日志",
-      "count": 30,
-      "latestAt": "2026-12-03T16:01:51.036749+08:00"
+      "count": 37,
+      "latestAt": "2026-12-07T17:11:06.939902+08:00"
     },
     "research": {
       "label": "研究报告",

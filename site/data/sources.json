@@ -8,20 +8,20 @@
   "sources": {
     "snapshot": {
       "label": "行情与监控快照",
-      "file": "stock_data_2026-12-02_20261202_170638.json",
-      "updatedAt": "2026-12-02T09:06:38.216Z",
+      "file": "stock_data_2026-12-07_20261207_170914.json",
+      "updatedAt": "2026-12-07T09:09:14.667Z",
       "count": 70
     },
     "quality": {
       "label": "质量门禁报告",
       "file": "state/quality/latest.json",
-      "updatedAt": "2026-12-03T08:01:45.675Z",
-      "status": "healthy"
+      "updatedAt": "2026-12-07T09:08:53.685Z",
+      "status": "watch"
     },
     "runLogs": {
       "label": "日更运行日志",
-      "count": 30,
-      "latestAt": "2026-12-03T16:01:51.036749+08:00"
+      "count": 37,
+      "latestAt": "2026-12-07T17:11:06.939902+08:00"
     },
     "research": {
       "label": "研究报告",
