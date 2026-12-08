@@ -106,3 +106,10 @@
 - 原因：旧规则信号、研究目标参照和门禁动作原先没有明确层级，导致“持有管理”股票同时出现“复核分批减仓”等冲突观感。
 - 影响：持有管理的目标参照提醒只提示价值兑现复核，不生成减仓动作；只有 `staged_exit` 才保留“复核分批减仓”文案。列表页和研判 JSON 均明确该口径。
 - 相关文件：`/Users/hz/.codex/skills/stock-monitor/scripts/research_alert_link.py`、`public/app.js`、`public/index.html`、`scripts/build-stock-research-reports.mjs`
+
+## 2026-12-08：研判页使用令牌化图标系统
+
+- 决策：研判页工具图标使用 16px、18px、22px 尺寸令牌和统一 2.2px 描边；侧栏图标放入 30px 居中容器并使用 20px SVG。
+- 原因：旧图标尺寸分散在 13–22px，部分仅为 14–16px 且描边偏细，在普通密度和移动设备上辨识度不足。
+- 影响：导航、提示、来源和页脚图标拥有明确层级；所有工具 SVG 使用块级布局和固定尺寸，避免裁切及文字基线错位。图表 SVG 继续使用独立尺寸规则。
+- 相关文件：`public/stock/index.html`、`public/stock/styles.css`、`test/frontend-contract.test.js`

@@ -80,12 +80,30 @@
         </div>
 
         <nav class="rail-nav" aria-label="个股报表导航">
-          <a class="active" href="#overview"><svg><use href="#icon-grid"></use></svg>研判总览</a>
-          <a href="#market"><svg><use href="#icon-chart"></use></svg>价格与资金</a>
-          <a href="#financials"><svg><use href="#icon-ledger"></use></svg>五年财务</a>
-          <a href="#valuation"><svg><use href="#icon-trend"></use></svg>估值参照</a>
-          <a href="#evidence"><svg><use href="#icon-shield"></use></svg>证据门禁</a>
-          <a href="#sources"><svg><use href="#icon-source"></use></svg>来源与边界</a>
+          <a class="active" href="#overview">
+            <span class="nav-icon" aria-hidden="true"><svg><use href="#icon-grid"></use></svg></span>
+            研判总览
+          </a>
+          <a href="#market">
+            <span class="nav-icon" aria-hidden="true"><svg><use href="#icon-chart"></use></svg></span>
+            价格与资金
+          </a>
+          <a href="#financials">
+            <span class="nav-icon" aria-hidden="true"><svg><use href="#icon-ledger"></use></svg></span>
+            五年财务
+          </a>
+          <a href="#valuation">
+            <span class="nav-icon" aria-hidden="true"><svg><use href="#icon-trend"></use></svg></span>
+            估值参照
+          </a>
+          <a href="#evidence">
+            <span class="nav-icon" aria-hidden="true"><svg><use href="#icon-shield"></use></svg></span>
+            证据门禁
+          </a>
+          <a href="#sources">
+            <span class="nav-icon" aria-hidden="true"><svg><use href="#icon-source"></use></svg></span>
+            来源与边界
+          </a>
         </nav>
 
         <div class="rail-footer">
@@ -128,29 +146,30 @@
             <div class="quote-block">
               <div class="quote-label">最新价</div>
               <div class="quote-price" id="quote-price">—</div>
-          <div class="quote-change down" id="quote-change">—</div>
-          <p class="personal-note">个人研究视图 · 非交易指令</p>
-        </div>
-      </div>
-      <div class="overview-lens" aria-label="个人研判结论摘要">
-        <article>
-          <span>经营面</span>
-          <strong id="overview-fundamental">正在读取经营面</strong>
-          <small id="overview-fundamental-detail">—</small>
-        </article>
-        <article>
-          <span>定价面</span>
-          <strong id="overview-valuation">正在读取定价面</strong>
-          <small id="overview-valuation-detail">—</small>
-        </article>
-        <article>
-          <span>交易面</span>
-          <strong id="overview-trend">正在读取交易面</strong>
-          <small id="overview-trend-detail">—</small>
-        </article>
-      </div>
+              <div class="quote-change down" id="quote-change">—</div>
+              <p class="personal-note">个人研究视图 · 非交易指令</p>
+            </div>
+          </div>
 
-      <div class="quote-strip" aria-label="行情摘要">
+          <div class="overview-lens" aria-label="个人研判结论摘要">
+            <article>
+              <span>经营面</span>
+              <strong id="overview-fundamental">正在读取经营面</strong>
+              <small id="overview-fundamental-detail">—</small>
+            </article>
+            <article>
+              <span>定价面</span>
+              <strong id="overview-valuation">正在读取定价面</strong>
+              <small id="overview-valuation-detail">—</small>
+            </article>
+            <article>
+              <span>交易面</span>
+              <strong id="overview-trend">正在读取交易面</strong>
+              <small id="overview-trend-detail">—</small>
+            </article>
+          </div>
+
+          <div class="quote-strip" aria-label="行情摘要">
             <div><span>今开</span><strong id="quote-open">—</strong></div>
             <div><span>最高</span><strong id="quote-high">—</strong></div>
             <div><span>最低</span><strong id="quote-low">—</strong></div>
@@ -161,7 +180,9 @@
         </header>
 
         <section class="verdict" aria-labelledby="verdict-title">
-          <div class="verdict-mark"><svg><use href="#icon-trend"></use></svg></div>
+          <div class="verdict-mark">
+            <svg aria-hidden="true"><use href="#icon-trend"></use></svg>
+          </div>
           <div class="verdict-copy">
             <div class="verdict-tags">
               <span class="tag strong" id="fundamental-tag">财务质量：强</span>
@@ -278,7 +299,7 @@
               </div>
               <ul id="quality-reasons" class="reason-list"></ul>
               <div class="quality-note">
-                <svg><use href="#icon-info"></use></svg>
+                <svg aria-hidden="true"><use href="#icon-info"></use></svg>
                 <p>财务质量强不等于当前价格有安全边际，仍需结合估值假设、行业周期和风险预算。</p>
               </div>
             </article>
@@ -382,12 +403,14 @@
           </div>
 
           <div class="evidence-callout">
-            <div class="callout-icon"><svg><use href="#icon-info"></use></svg></div>
+            <div class="callout-icon">
+              <svg aria-hidden="true"><use href="#icon-info"></use></svg>
+            </div>
             <div>
               <strong id="peer-status">同业池尚未配置</strong>
               <p id="peer-reason">无法进行可靠横向估值比较。</p>
             </div>
-            <a href="#evidence">查看补证清单<svg><use href="#icon-arrow"></use></svg></a>
+            <a href="#evidence">查看补证清单<svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
           </div>
         </section>
 
@@ -471,7 +494,7 @@
             <span class="brand-symbol small">A</span>
             <p>由大A技能本地研究产物生成 · <span id="generated-at">—</span></p>
           </div>
-          <a id="raw-json" href="./data.json">查看原始 JSON <svg><use href="#icon-external"></use></svg></a>
+          <a id="raw-json" href="./data.json">查看原始 JSON <svg aria-hidden="true"><use href="#icon-external"></use></svg></a>
         </footer>
       </main>
     </div>

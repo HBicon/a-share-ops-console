@@ -1038,7 +1038,7 @@ function renderSources(data) {
         }>
           <div class="source-card-top">
             <span>${escapeHtml(source.tag)}${source.official ? " · 官方" : ""}</span>
-            <svg><use href="#icon-external"></use></svg>
+            <svg aria-hidden="true"><use href="#icon-external"></use></svg>
           </div>
           <strong>${escapeHtml(source.label)}</strong>
           <p>${escapeHtml(source.detail)}</p>

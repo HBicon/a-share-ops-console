@@ -90,6 +90,24 @@ test("统一研判明细页具备交互图表、代码路由和证据边界", as
   assert.equal(data.capitalFlow.status, "unavailable");
 });
 
+test("统一研判明细页使用清晰、统一且可对齐的图标系统", async () => {
+  const [html, css] = await Promise.all([
+    readFile(new URL("../public/stock/index.html", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/styles.css", import.meta.url), "utf8"),
+  ]);
+
+  assert.match(css, /--icon-sm:\s*16px/);
+  assert.match(css, /--icon-md:\s*18px/);
+  assert.match(css, /--icon-lg:\s*22px/);
+  assert.match(css, /--icon-stroke:\s*2\.2/);
+  assert.match(css, /svg\s*\{[^}]*display:\s*block/s);
+  assert.match(css, /svg\s*\{[^}]*shape-rendering:\s*geometricPrecision/s);
+  assert.match(css, /\.nav-icon\s*\{[^}]*place-items:\s*center/s);
+  assert.match(css, /\.nav-icon svg\s*\{[^}]*width:\s*20px;[^}]*height:\s*20px/s);
+  assert.equal((html.match(/class="nav-icon"/g) || []).length, 6);
+  assert.doesNotMatch(css, /\.rail-nav svg\s*\{[^}]*width:\s*16px/s);
+});
+
 test("其他监控股票也生成结构一致的研判明细", async () => {
   const [rawData, files] = await Promise.all([
     readFile(new URL("../public/stock/data/000333.json", import.meta.url), "utf8"),
