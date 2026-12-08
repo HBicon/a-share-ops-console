@@ -108,6 +108,24 @@ test("统一研判明细页使用清晰、统一且可对齐的图标系统", as
   assert.doesNotMatch(css, /\.rail-nav svg\s*\{[^}]*width:\s*16px/s);
 });
 
+test("研判图表按容器真实宽度重绘，避免移动端整体缩放发虚", async () => {
+  const [app, css] = await Promise.all([
+    readFile(new URL("../public/stock/app.js", import.meta.url), "utf8"),
+    readFile(new URL("../public/stock/styles.css", import.meta.url), "utf8"),
+  ]);
+
+  assert.match(app, /function measuredChartWidth\(container\)/);
+  assert.match(app, /container\.clientWidth/);
+  assert.match(app, /new ResizeObserver\(redraw\)/);
+  assert.match(app, /observer\.observe\(elements\.priceChart\)/);
+  assert.match(app, /observer\.observe\(elements\.financialChart\)/);
+  assert.match(app, /renderFinancialLegend\(series, "bar"\)/);
+  assert.match(app, /renderFinancialLegend\(series, "line"\)/);
+  assert.doesNotMatch(app, /const width = 900/);
+  assert.match(css, /\.chart-axis-label\s*\{[^}]*font-size:\s*11px/s);
+  assert.match(css, /@media \(max-width: 560px\)\s*\{[^}]*\.chart-bar-value\s*\{[^}]*display:\s*none/s);
+});
+
 test("其他监控股票也生成结构一致的研判明细", async () => {
   const [rawData, files] = await Promise.all([
     readFile(new URL("../public/stock/data/000333.json", import.meta.url), "utf8"),

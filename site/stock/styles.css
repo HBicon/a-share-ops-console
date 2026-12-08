@@ -95,6 +95,7 @@ svg {
   stroke-linecap: round;
   stroke-linejoin: round;
   shape-rendering: geometricPrecision;
+  text-rendering: geometricPrecision;
 }
 
 .icon-sprite {
@@ -860,6 +861,37 @@ h3 {
   width: 100%;
 }
 
+.financial-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 17px;
+  min-height: 22px;
+  margin-top: 11px;
+  color: var(--ink-soft);
+  font-size: 0.61rem;
+}
+
+.financial-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.financial-chart-legend i {
+  display: block;
+  width: 10px;
+  height: 10px;
+  flex: 0 0 auto;
+  border-radius: 2px;
+  background: var(--legend-color);
+}
+
+.financial-chart-legend i.line {
+  width: 17px;
+  height: 3px;
+  border-radius: 999px;
+}
+
 .price-chart svg,
 .financial-chart svg {
   display: block;
@@ -873,10 +905,18 @@ h3 {
   stroke-width: 1;
 }
 
-.chart-axis-label {
-  fill: #8a958f;
+.price-chart .chart-axis-label {
+  fill: #647269;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.financial-chart .chart-axis-label {
+  fill: #647269;
   font-family: var(--font-mono);
   font-size: 10px;
+  font-weight: 600;
 }
 
 .chart-path-close {
@@ -2300,6 +2340,34 @@ td:first-child {
 }
 
 @media (max-width: 560px) {
+  .chart-bar-value {
+    display: none !important;
+  }
+
+  .price-chart .chart-axis-label {
+    font-size: 12px;
+  }
+
+  .financial-chart .chart-axis-label {
+    font-size: 11px;
+  }
+
+  .financial-chart-legend {
+    gap: 7px 13px;
+    font-size: 0.66rem;
+  }
+
+  .valuation-label small,
+  .valuation-percentile span {
+    font-size: 0.56rem;
+  }
+
+  .source-card-top span,
+  .source-card p,
+  .source-card small {
+    font-size: 0.61rem;
+  }
+
   .page {
     padding-right: 13px;
     padding-left: 13px;

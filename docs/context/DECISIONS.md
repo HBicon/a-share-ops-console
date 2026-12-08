@@ -113,3 +113,10 @@
 - 原因：旧图标尺寸分散在 13–22px，部分仅为 14–16px 且描边偏细，在普通密度和移动设备上辨识度不足。
 - 影响：导航、提示、来源和页脚图标拥有明确层级；所有工具 SVG 使用块级布局和固定尺寸，避免裁切及文字基线错位。图表 SVG 继续使用独立尺寸规则。
 - 相关文件：`public/stock/index.html`、`public/stock/styles.css`、`test/frontend-contract.test.js`
+
+## 2026-12-08：研判图表按容器真实宽度生成
+
+- 决策：行情图和财务图读取容器实际宽度生成 SVG `viewBox`，并通过 `ResizeObserver` 在尺寸变化时重绘。
+- 原因：固定 900px 画布在 390px 手机上被整体压缩到 332px，11px 图内文字视觉上只剩约 4px，造成图表和刻度发虚。
+- 影响：桌面与手机分别生成匹配渲染宽度的坐标、字体和线条；手机减少横轴刻度、隐藏重叠柱顶数值，并使用 HTML 图例。
+- 相关文件：`public/stock/app.js`、`public/stock/index.html`、`public/stock/styles.css`、`test/frontend-contract.test.js`

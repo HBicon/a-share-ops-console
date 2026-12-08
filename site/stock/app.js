@@ -47,6 +47,7 @@ const elements = {
   priceSource: document.querySelector("#price-source"),
   priceTooltip: document.querySelector("#price-tooltip"),
   financialChart: document.querySelector("#financial-chart"),
+  financialChartLegend: document.querySelector("#financial-chart-legend"),
   financialChartTitle: document.querySelector("#financial-chart-title"),
   financialChartUnit: document.querySelector("#financial-chart-unit"),
   qualityLabel: document.querySelector("#quality-label"),
@@ -421,15 +422,24 @@ function renderTrendStats(data) {
     .join("");
 }
 
+function measuredChartWidth(container) {
+  return Math.max(280, Math.round(container.clientWidth || 900));
+}
+
 function buildLineChart(series, movingAverages, count) {
   const start = Math.max(0, series.length - count);
   const rows = series.slice(start);
   const ma20 = movingAverages.ma20.slice(start);
   const ma60 = movingAverages.ma60.slice(start);
   const ma120 = movingAverages.ma120.slice(start);
-  const width = 900;
-  const height = 348;
-  const plot = { left: 53, top: 17, right: 13, bottom: 31 };
+  const width = measuredChartWidth(elements.priceChart);
+  const height = Math.round(clamp(width * 0.46, 245, 348));
+  const plot = {
+    left: width < 420 ? 47 : 53,
+    top: 17,
+    right: width < 420 ? 9 : 13,
+    bottom: 31,
+  };
   const plotWidth = width - plot.left - plot.right;
   const plotHeight = height - plot.top - plot.bottom;
   const candidates = rows.flatMap((row, index) => [
@@ -467,8 +477,9 @@ function buildLineChart(series, movingAverages, count) {
       )}</text>`;
   }).join("");
 
-  const tickIndexes = [...new Set(Array.from({ length: 6 }, (_, index) =>
-    Math.round((index / 5) * (rows.length - 1)),
+  const tickCount = width < 420 ? 4 : width < 620 ? 5 : 6;
+  const tickIndexes = [...new Set(Array.from({ length: tickCount }, (_, index) =>
+    Math.round((index / (tickCount - 1)) * (rows.length - 1)),
   ))];
   const xLabels = tickIndexes
     .map(
@@ -529,9 +540,9 @@ function attachPriceHover() {
 
   const update = (event) => {
     const rect = svg.getBoundingClientRect();
-    const { rows, xAt, plot } = state.priceHover;
-    const viewX = ((event.clientX - rect.left) / rect.width) * 900;
-    const ratio = clamp((viewX - plot.left) / (900 - plot.left - plot.right), 0, 1);
+    const { rows, xAt, width, height, plot } = state.priceHover;
+    const viewX = ((event.clientX - rect.left) / rect.width) * width;
+    const ratio = clamp((viewX - plot.left) / (width - plot.left - plot.right), 0, 1);
     const index = Math.round(ratio * (rows.length - 1));
     const row = rows[index];
     if (!row) return;
@@ -567,7 +578,7 @@ function attachPriceHover() {
         <div><dt>成交额</dt><dd>${formatMoney(globalRow.amount)}</dd></div>
         <div><dt>换手</dt><dd>${formatRatio(globalRow.turnover / 100)}</dd></div>
       </dl>`;
-    const relativeX = (x / 900) * rect.width;
+    const relativeX = (x / width) * rect.width;
     const tooltipWidth = 176;
     const left =
       relativeX + tooltipWidth + 20 > rect.width
@@ -575,7 +586,7 @@ function attachPriceHover() {
         : relativeX + 12;
     elements.priceTooltip.style.left = `${left}px`;
     elements.priceTooltip.style.top = `${clamp(
-      (top / 348) * rect.height,
+      (top / height) * rect.height,
       0,
       rect.height - 130,
     )}px`;
@@ -636,9 +647,14 @@ function renderFinancialTable(data) {
 
 function buildBarChart(data) {
   const rows = [...data].reverse();
-  const width = 900;
-  const height = 286;
-  const plot = { left: 53, top: 35, right: 12, bottom: 31 };
+  const width = measuredChartWidth(elements.financialChart);
+  const height = Math.round(clamp(width * 0.37, 210, 286));
+  const plot = {
+    left: width < 420 ? 47 : 53,
+    top: 38,
+    right: width < 420 ? 8 : 12,
+    bottom: 31,
+  };
   const plotWidth = width - plot.left - plot.right;
   const plotHeight = height - plot.top - plot.bottom;
   const series = [
@@ -684,7 +700,7 @@ function buildBarChart(data) {
             <rect x="${x.toFixed(2)}" y="${barY.toFixed(2)}" width="${barWidth.toFixed(
               2,
             )}" height="${barHeight.toFixed(2)}" rx="2.5" fill="${item.color}" />
-            <text class="chart-axis-label" x="${(x + barWidth / 2).toFixed(
+            <text class="chart-axis-label chart-bar-value" x="${(x + barWidth / 2).toFixed(
               2,
             )}" y="${(y + (Number(value) < 0 ? 13 : -5)).toFixed(
               2,
@@ -696,24 +712,23 @@ function buildBarChart(data) {
       }" text-anchor="middle">${row.year}</text>`;
     })
     .join("");
-  const legend = series
-    .map(
-      (item, index) => `
-        <rect x="${plot.left + index * 110}" y="12" width="9" height="9" rx="2" fill="${item.color}" />
-        <text class="chart-axis-label" x="${plot.left + 15 + index * 110}" y="20">${item.label}</text>`,
-    )
-    .join("");
+  renderFinancialLegend(series, "bar");
   elements.financialChart.innerHTML = `
     <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="五年营业收入、归母净利和经营现金流柱状图">
-      ${legend}${grid}${bars}
+      ${grid}${bars}
     </svg>`;
 }
 
 function buildReturnsChart(data) {
   const rows = [...data].reverse();
-  const width = 900;
-  const height = 286;
-  const plot = { left: 53, top: 34, right: 12, bottom: 31 };
+  const width = measuredChartWidth(elements.financialChart);
+  const height = Math.round(clamp(width * 0.37, 210, 286));
+  const plot = {
+    left: width < 420 ? 47 : 53,
+    top: 34,
+    right: width < 420 ? 8 : 12,
+    bottom: 31,
+  };
   const plotWidth = width - plot.left - plot.right;
   const plotHeight = height - plot.top - plot.bottom;
   const series = [
@@ -760,23 +775,28 @@ function buildReturnsChart(data) {
         }</text>`,
     )
     .join("");
-  const legend = series
-    .map(
-      (item, index) => `
-        <line x1="${plot.left + index * 110}" x2="${plot.left + 17 + index * 110}" y1="17" y2="17" stroke="${
-          item.color
-        }" stroke-width="2.5" />
-        <text class="chart-axis-label" x="${plot.left + 23 + index * 110}" y="20">${item.label}</text>`,
-    )
-    .join("");
+  renderFinancialLegend(series, "line");
   elements.financialChart.innerHTML = `
     <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="五年毛利率、ROE与ROIC趋势图">
-      ${legend}${grid}${paths}${yearLabels}
+      ${grid}${paths}${yearLabels}
     </svg>`;
+}
+
+function renderFinancialLegend(series, shape) {
+  elements.financialChartLegend.innerHTML = series
+    .map(
+      (item) => `
+        <span>
+          <i class="${escapeHtml(shape)}" style="--legend-color:${escapeHtml(item.color)}"></i>
+          ${escapeHtml(item.label)}
+        </span>`,
+    )
+    .join("");
 }
 
 function renderFinancialChart(data) {
   if (!data.financials.length) {
+    elements.financialChartLegend.innerHTML = "";
     elements.financialChart.innerHTML =
       '<div class="empty-state"><strong>年度财务数据不足</strong><span>当前没有可绘制的结构化年度记录。</span></div>';
     return;
@@ -1073,6 +1093,29 @@ function configureControls(data) {
   });
 }
 
+function configureResponsiveCharts(data) {
+  let lastWidth = measuredChartWidth(elements.priceChart);
+  let frame = 0;
+
+  const redraw = () => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => {
+      const nextWidth = measuredChartWidth(elements.priceChart);
+      if (nextWidth === lastWidth) return;
+      lastWidth = nextWidth;
+      renderPriceChart(data);
+      renderFinancialChart(data);
+    });
+  };
+
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(redraw);
+    observer.observe(elements.priceChart);
+    observer.observe(elements.financialChart);
+  }
+  window.addEventListener("resize", redraw, { passive: true });
+}
+
 function configureNavigation() {
   const links = [...document.querySelectorAll(".rail-nav a")];
   const sections = links
@@ -1129,6 +1172,7 @@ async function main() {
     renderEvidence(data);
     renderSources(data);
     configureControls(data);
+    configureResponsiveCharts(data);
     configureNavigation();
   } catch (error) {
     renderError(error);
