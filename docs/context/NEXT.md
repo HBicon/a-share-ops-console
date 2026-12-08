@@ -1,11 +1,12 @@
 # 下一步
 
-更新时间：2026-12-08T11:10:00+08:00
+更新时间：2026-12-08T15:04:00+08:00
 
 ## 下一任务
 
 - 后续每次大A日更成功后执行 `npm run build:static` 并发布最新快照。
-- 继续补齐资金流、年报证据、同业估值和经复核的估值假设。
+- 监控资金流采集在日更中的 `fresh / stale / unavailable` 状态，避免外部接口异常静默落盘。
+- 继续补齐年报证据、同业估值和经复核的估值假设。
 
 ## 验收标准
 
@@ -19,6 +20,9 @@
 - 1440px 与 390px 下图标清楚、文字对齐且无横向溢出。
 - 手机图表 `viewBox` 宽度与容器宽度一致，不再使用固定 900px 画布整体缩放。
 - 价格图、财务图、规模/回报切换和手机图例均清晰可读。
+- 研判页资金流显示腾讯证券来源、3/5/10 日净流入和正流入天数。
+- 资金流 `asOf` 不晚于价格序列最新日期；接口失败时只允许 `stale` 或 `unavailable`。
+- 74 份研判 JSON 的资金流数据均不含推测补齐值。
 - `npm run check` 与 `npm test` 全部通过。
 - GitHub Actions 的 CI 与 Pages 部署均成功。
 
@@ -32,6 +36,7 @@
 - `scripts/build-stock-research-reports.mjs`
 - `scripts/build-static.mjs`
 - `site/stock/`
+- `test/capital-flow.test.js`
 - `test/frontend-contract.test.js`
 - `.github/workflows/pages.yml`
 

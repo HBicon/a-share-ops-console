@@ -3,7 +3,7 @@
     "title": "五 粮 液 · 个人研判",
     "code": "000858",
     "market": "深市主板",
-    "generatedAt": "2026-12-07T10:52:11.756Z",
+    "generatedAt": "2026-12-08T07:03:15.518Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -149,10 +149,114 @@
     "capex": "自由现金流 277.39 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": 7,
+      "ratio": null,
+      "close": 76.84,
+      "changePercent": 3.1963
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": 9.5,
+        "positiveDays": 3,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": 15.09,
+        "positiveDays": 5,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": 14.5,
+        "positiveDays": 8,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": -149580240,
+        "mainNetInflowRatio": null,
+        "close": 71.35,
+        "changePercent": -1.5726
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": 67769613,
+        "mainNetInflowRatio": null,
+        "close": 71.61,
+        "changePercent": 0.3644
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": 9098145,
+        "mainNetInflowRatio": null,
+        "close": 71.2,
+        "changePercent": -0.5725
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 13485000,
+        "mainNetInflowRatio": null,
+        "close": 72.55,
+        "changePercent": 1.8961
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -294796,
+        "mainNetInflowRatio": null,
+        "close": 72.2,
+        "changePercent": -0.4824
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": 63572025,
+        "mainNetInflowRatio": null,
+        "close": 71.98,
+        "changePercent": -0.3047
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": 495580678,
+        "mainNetInflowRatio": null,
+        "close": 74.12,
+        "changePercent": 2.973
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": 138410468,
+        "mainNetInflowRatio": null,
+        "close": 74.05,
+        "changePercent": -0.0944
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": 112183615,
+        "mainNetInflowRatio": null,
+        "close": 74.46,
+        "changePercent": 0.5537
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": 699681086,
+        "mainNetInflowRatio": null,
+        "close": 76.84,
+        "changePercent": 3.1963
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",

@@ -120,3 +120,10 @@
 - 原因：固定 900px 画布在 390px 手机上被整体压缩到 332px，11px 图内文字视觉上只剩约 4px，造成图表和刻度发虚。
 - 影响：桌面与手机分别生成匹配渲染宽度的坐标、字体和线条；手机减少横轴刻度、隐藏重叠柱顶数值，并使用 HTML 图例。
 - 相关文件：`public/stock/app.js`、`public/stock/index.html`、`public/stock/styles.css`、`test/frontend-contract.test.js`
+
+## 2026-12-08：资金流使用腾讯主源、东方财富备源并保留旧快照状态
+
+- 决策：日度主力资金流优先读取腾讯证券 `hsfundtab`，失败后尝试东方财富；资金流请求单线程执行，每次间隔 500ms，最多重试 3 次并轮换腾讯主机。
+- 原因：原实现只请求东方财富且没有采集资金流，批量并发会触发限流，导致大量股票被误报为“不可用”。
+- 影响：资金流按行情最新交易日截断，避免把盘中或未来记录混入历史；本次失败时沿用最近落盘数据并标记 `stale`，没有数据才标记 `unavailable`，不补零、不推测。
+- 相关文件：`scripts/build-stock-research-reports.mjs`、`public/stock/app.js`、`public/stock/index.html`、`test/capital-flow.test.js`

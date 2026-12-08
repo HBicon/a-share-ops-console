@@ -39,6 +39,7 @@ const elements = {
   quickFacts: document.querySelector("#quick-facts"),
   trendStats: document.querySelector("#trend-stats"),
   capitalFlow: document.querySelector("#capital-flow"),
+  capitalFlowSource: document.querySelector("#capital-flow-source"),
   capitalFlowNote: document.querySelector("#capital-flow-note"),
   dayDown: document.querySelector("#day-down"),
   dayStats: document.querySelector("#day-stats"),
@@ -300,6 +301,20 @@ function renderQuickFacts(data) {
 function renderCapitalFlow(data) {
   const flow = data.capitalFlow || {};
   const items = Array.isArray(flow) ? flow : flow.items || [];
+  const provider =
+    flow.source?.provider === "tencent"
+      ? "腾讯证券"
+      : flow.source?.provider === "eastmoney"
+        ? "东方财富"
+        : "本地研究";
+  elements.capitalFlowSource.textContent =
+    flow.status === "fresh"
+      ? `${provider} · 主力资金`
+      : flow.status === "partial"
+        ? `${provider} · 部分历史`
+        : flow.status === "stale"
+          ? `${provider} · 历史回退`
+          : "资金流不可用";
   if (!items.length) {
     elements.capitalFlow.innerHTML = `
       <div class="empty-state compact">
@@ -313,16 +328,22 @@ function renderCapitalFlow(data) {
   const max = Math.max(...items.map((item) => Math.abs(item.value)), 1);
   elements.capitalFlow.innerHTML = items
     .map((item) => {
+      const direction = Number(item.value) < 0 ? "negative" : "positive";
+      const movement = Number(item.value) < 0 ? "净流出" : "净流入";
       const width = Math.max(2, (Math.abs(item.value) / max) * 50);
       return `
-        <div class="flow-row">
+        <div class="flow-row" title="${escapeHtml(
+          `${item.window}中 ${item.positiveDays ?? "—"} 个交易日主力净流入`,
+        )}">
           <span>${escapeHtml(item.window)}</span>
-          <div class="flow-track" aria-label="${escapeHtml(item.window)}净流出${Math.abs(
+          <div class="flow-track" aria-label="${escapeHtml(item.window)}主力${movement}${Math.abs(
             item.value,
           )}亿元">
-            <i class="flow-fill" style="width:${width}%;transform:translateX(-100%)"></i>
+            <i class="flow-fill ${direction}" style="width:${width}%;${
+              direction === "negative" ? "transform:translateX(-100%)" : ""
+            }"></i>
           </div>
-          <strong>${formatSignedNumber(item.value)} 亿</strong>
+          <strong class="${direction}">${formatSignedNumber(item.value)} 亿</strong>
         </div>`;
     })
     .join("");

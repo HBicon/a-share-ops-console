@@ -3,7 +3,7 @@
     "title": "赛力斯 · 个人研判",
     "code": "601127",
     "market": "沪市主板",
-    "generatedAt": "2026-12-07T10:52:11.590Z",
+    "generatedAt": "2026-12-08T07:03:15.283Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -36,9 +36,9 @@
     "amount": 487763800,
     "marketCap": 72449159726.74,
     "floatMarketCap": null,
-    "sharesOutstanding": 1741985086,
-    "peTtm": 208.45876912,
-    "pbMrq": 1.9076963,
+    "sharesOutstanding": 1826756422.7619772,
+    "peTtm": 198.78515949,
+    "pbMrq": 1.81916892,
     "quotePe": null,
     "quotePb": null,
     "earningsYield": null,
@@ -149,10 +149,114 @@
     "capex": "自由现金流 247.44 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": 0.12,
+      "ratio": null,
+      "close": 39.66,
+      "changePercent": 0.3797
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": 0.26,
+        "positiveDays": 2,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -0.24,
+        "positiveDays": 3,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -0.85,
+        "positiveDays": 4,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": -5187629,
+        "mainNetInflowRatio": null,
+        "close": 40.58,
+        "changePercent": 0.3214
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -18827438,
+        "mainNetInflowRatio": null,
+        "close": 39.77,
+        "changePercent": -1.9961
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": -14269325,
+        "mainNetInflowRatio": null,
+        "close": 39,
+        "changePercent": -1.9361
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 18145935,
+        "mainNetInflowRatio": null,
+        "close": 41.14,
+        "changePercent": 5.4872
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -41689160,
+        "mainNetInflowRatio": null,
+        "close": 41.59,
+        "changePercent": 1.0938
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": 1845177,
+        "mainNetInflowRatio": null,
+        "close": 41.24,
+        "changePercent": -0.8415
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -51244632,
+        "mainNetInflowRatio": null,
+        "close": 40.09,
+        "changePercent": -2.7886
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": 51613871,
+        "mainNetInflowRatio": null,
+        "close": 40.49,
+        "changePercent": 0.9978
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -37910735,
+        "mainNetInflowRatio": null,
+        "close": 39.51,
+        "changePercent": -2.4204
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": 12041081,
+        "mainNetInflowRatio": null,
+        "close": 39.66,
+        "changePercent": 0.3797
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",
@@ -176,69 +280,69 @@
       "status": "requires_reconciliation",
       "primaryMethod": "fcff_dcf",
       "secondMethod": "reverse_dcf",
-      "impliedGrowth": -0.3463,
+      "impliedGrowth": -0.3694,
       "interpretation": "两种模型的数值差异需要回到资产质量、资本回报、增长和折现假设解释。"
     },
     "historical": [
       {
         "id": "pe_ttm",
         "label": "PE-TTM",
-        "current": 208.4588,
-        "p10": -47.285,
-        "median": -15.9985,
-        "p90": 52.9345,
-        "percentile": 0.9595
+        "current": 198.7852,
+        "p10": -46.9643,
+        "median": -15.7932,
+        "p90": 53.4276,
+        "percentile": 0.9482
       },
       {
         "id": "pe_lar",
         "label": "PE-LAR",
-        "current": 12.1625,
-        "p10": -56.3547,
-        "median": -17.0687,
-        "p90": 35.8778,
-        "percentile": 0.6356
+        "current": 11.5981,
+        "p10": -56.3529,
+        "median": -16.8582,
+        "p90": 35.8775,
+        "percentile": 0.6238
       },
       {
         "id": "pb_mrq",
         "label": "PB-MRQ",
-        "current": 1.9077,
-        "p10": 3.377,
-        "median": 7.9491,
-        "p90": 13.7045,
-        "percentile": 0.0105
+        "current": 1.8192,
+        "p10": 3.1186,
+        "median": 7.9398,
+        "p90": 13.6982,
+        "percentile": 0.0024
       },
       {
         "id": "pcf_ocf_ttm",
         "label": "PCF-OCF",
-        "current": -8.7848,
-        "p10": -36.0652,
-        "median": 7.5565,
-        "p90": 55.4527,
-        "percentile": 0.2692
+        "current": -8.3772,
+        "p10": -35.9699,
+        "median": 7.5405,
+        "p90": 54.5613,
+        "percentile": 0.2812
       },
       {
         "id": "ps_ttm",
         "label": "PS-TTM",
-        "current": 0.5172,
-        "p10": 0.8127,
-        "median": 1.8281,
-        "p90": 4.9281,
-        "percentile": 0.0291
+        "current": 0.4932,
+        "p10": 0.7505,
+        "median": 1.819,
+        "p90": 4.9003,
+        "percentile": 0.0113
       },
       {
         "id": "peg_car",
         "label": "PEG-CAR",
-        "current": 1385.7202,
-        "p10": -0.688,
-        "median": 0.1732,
-        "p90": 202.4486,
+        "current": 1321.4153,
+        "p10": -0.6884,
+        "median": 0.171,
+        "p90": 202.5148,
         "percentile": 1
       }
     ],
     "peer": {
       "status": "complete",
       "label": "同日同业估值已完成",
-      "reason": "已完成 5 家同日同业比较，倍数只作背景，不自动证明估值趋同。"
+      "reason": "已完成 6 家同日同业比较，倍数只作背景，不自动证明估值趋同。"
     },
     "assumptions": [
       {
@@ -261,23 +365,23 @@
   "trend": {
     "classification": "strong_downtrend",
     "label": "强下行趋势",
-    "score": 6.8,
-    "pricePercentile250d": 0.052,
-    "atr14ToPrice": 0.0335,
-    "return120d": -0.4554,
+    "score": 8.7,
+    "pricePercentile250d": 0.012,
+    "atr14ToPrice": 0.0374,
+    "return120d": -0.4143,
     "maxDrawdown250d": -0.701,
-    "volumeRatio": 1.0069,
+    "volumeRatio": 1.1279,
     "movingAverages": {
-      "ma20": 41.679500000000004,
-      "ma60": 44.79933333333334,
-      "ma120": 51.80058333333333,
-      "slope20": -0.005206757221031555,
-      "slope60": -0.003739549257390352
+      "ma20": 40.852999999999994,
+      "ma60": 44.024166666666666,
+      "ma120": 50.507083333333334,
+      "slope20": -0.0033146533629007983,
+      "slope60": -0.003642250449821403
     },
     "levels": {
       "support_20d": 38.68,
       "support_60d": 38.68,
-      "resistance_20d": 45,
+      "resistance_20d": 43.73,
       "resistance_60d": 54,
       "method": "历史20日和60日实际高低点，不代表未来支撑或阻力。"
     },
@@ -285,9 +389,9 @@
       "benchmark_code": "000300",
       "status": "calculated",
       "window": 120,
-      "stock_return": -0.45541442974990176,
-      "benchmark_return": -0.161156022223355,
-      "excess_return": -0.29425840752654675,
+      "stock_return": -0.4142667257421355,
+      "benchmark_return": -0.1542221026975633,
+      "excess_return": -0.2600446230445722,
       "relative_strength": "underperform"
     },
     "trendGate": {
@@ -4963,7 +5067,7 @@
           "label": "当期价格",
           "status": "pass",
           "required_for_decision": true,
-          "evidence": "当期价格参照为 41.59 元。",
+          "evidence": "当期价格参照为 39.66 元。",
           "next_step": "补充同一时点的股价、市值和估值倍数。"
         }
       ],
@@ -5035,7 +5139,7 @@
       "boundary": "该状态只表示证据是否足够支持研究结论，不构成买卖建议。个人模式使用机器专家复核，不冒充真实人类专家。"
     },
     "tasks": [
-      "继续处理证据不足或反对角色；条件化价值区间可以保留，但最终价值结论和交易动作仍须等待该门禁解除。"
+      "个人机器专家复核（blocked）：处理机器专家反对或证据不足角色后重新复核。"
     ],
     "recheckTriggers": [
       "新年度报告、修订公告或重大监管事项披露",

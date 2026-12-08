@@ -3,7 +3,7 @@
     "title": "招商银行 · 个人研判",
     "code": "600036",
     "market": "沪市主板",
-    "generatedAt": "2026-12-07T10:52:11.760Z",
+    "generatedAt": "2026-12-08T07:03:15.521Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -149,10 +149,114 @@
     "capex": "自由现金流缺失，暂不判断资本开支回报。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": -3.3,
+      "ratio": null,
+      "close": 42.44,
+      "changePercent": 0.6164
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -1.74,
+        "positiveDays": 2,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -10.19,
+        "positiveDays": 2,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -28.87,
+        "positiveDays": 2,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": -71937644,
+        "mainNetInflowRatio": null,
+        "close": 43.52,
+        "changePercent": 0.601
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -323304055,
+        "mainNetInflowRatio": null,
+        "close": 43.2,
+        "changePercent": -0.7353
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": -430684854,
+        "mainNetInflowRatio": null,
+        "close": 43.38,
+        "changePercent": 0.4167
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": -716250930,
+        "mainNetInflowRatio": null,
+        "close": 42.58,
+        "changePercent": -1.8442
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -325729213,
+        "mainNetInflowRatio": null,
+        "close": 41.99,
+        "changePercent": -1.3856
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": -548228409,
+        "mainNetInflowRatio": null,
+        "close": 42.34,
+        "changePercent": 0.8335
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -296837918,
+        "mainNetInflowRatio": null,
+        "close": 41.99,
+        "changePercent": -0.8266
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": 12526698,
+        "mainNetInflowRatio": null,
+        "close": 42.05,
+        "changePercent": 0.1429
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": 143683556,
+        "mainNetInflowRatio": null,
+        "close": 42.18,
+        "changePercent": 0.3092
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": -329790200,
+        "mainNetInflowRatio": null,
+        "close": 42.44,
+        "changePercent": 0.6164
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "reference_only",

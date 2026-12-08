@@ -3,7 +3,7 @@
     "title": "悍高集团 · 个人研判",
     "code": "001221",
     "market": "深市主板",
-    "generatedAt": "2026-12-07T10:52:11.577Z",
+    "generatedAt": "2026-12-08T07:03:15.262Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -37,8 +37,8 @@
     "marketCap": 13472336800,
     "floatMarketCap": 2588966578.72,
     "sharesOutstanding": 400010000,
-    "peTtm": 19.25171329,
-    "pbMrq": 4.39089953,
+    "peTtm": 20.21707298,
+    "pbMrq": 4.6110772,
     "quotePe": 20.17,
     "quotePb": 4.26,
     "earningsYield": 0.049579,
@@ -149,10 +149,114 @@
     "capex": "自由现金流 8.16 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": -0.02,
+      "ratio": null,
+      "close": 36.44,
+      "changePercent": 3.8769
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -0.19,
+        "positiveDays": 0,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -0.29,
+        "positiveDays": 0,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -0.19,
+        "positiveDays": 3,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": 5063565,
+        "mainNetInflowRatio": null,
+        "close": 33.08,
+        "changePercent": 2.9567
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": 5612114,
+        "mainNetInflowRatio": null,
+        "close": 31.35,
+        "changePercent": -5.2297
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": -2350931,
+        "mainNetInflowRatio": null,
+        "close": 30.63,
+        "changePercent": -2.2967
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": -386034,
+        "mainNetInflowRatio": null,
+        "close": 32.23,
+        "changePercent": 5.2236
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": 2354302,
+        "mainNetInflowRatio": null,
+        "close": 33.68,
+        "changePercent": 4.4989
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": -3564055,
+        "mainNetInflowRatio": null,
+        "close": 34.7,
+        "changePercent": 3.0285
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -6610375,
+        "mainNetInflowRatio": null,
+        "close": 34.48,
+        "changePercent": -0.634
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": -7010844,
+        "mainNetInflowRatio": null,
+        "close": 34.66,
+        "changePercent": 0.522
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -9961401,
+        "mainNetInflowRatio": null,
+        "close": 35.08,
+        "changePercent": 1.2118
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": -2140282,
+        "mainNetInflowRatio": null,
+        "close": 36.44,
+        "changePercent": 3.8769
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",
@@ -183,56 +287,56 @@
       {
         "id": "pe_ttm",
         "label": "PE-TTM",
-        "current": 19.2517,
-        "p10": 18.657,
-        "median": 34.3697,
-        "p90": 41.4107,
-        "percentile": 0.1354
+        "current": 20.2171,
+        "p10": 18.6725,
+        "median": 34.3516,
+        "p90": 41.3623,
+        "percentile": 0.1793
       },
       {
         "id": "pe_lar",
         "label": "PE-LAR",
-        "current": 19.7302,
-        "p10": 19.1207,
-        "median": 35.1703,
-        "p90": 44.8481,
-        "percentile": 0.1262
+        "current": 20.7195,
+        "p10": 19.1366,
+        "median": 35.0254,
+        "p90": 44.815,
+        "percentile": 0.1854
       },
       {
         "id": "pb_mrq",
         "label": "PB-MRQ",
-        "current": 4.3909,
-        "p10": 4.2623,
-        "median": 8.3828,
-        "p90": 10.3465,
-        "percentile": 0.1262
+        "current": 4.6111,
+        "p10": 4.2628,
+        "median": 8.3571,
+        "p90": 10.3445,
+        "percentile": 0.1489
       },
       {
         "id": "pcf_ocf_ttm",
         "label": "PCF-OCF",
-        "current": 15.4988,
-        "p10": 14.986,
-        "median": 23.6102,
-        "p90": 28.9011,
-        "percentile": 0.1692
+        "current": 16.2759,
+        "p10": 15.0003,
+        "median": 23.5981,
+        "p90": 28.9,
+        "percentile": 0.2158
       },
       {
         "id": "ps_ttm",
         "label": "PS-TTM",
-        "current": 3.5514,
-        "p10": 3.4537,
-        "median": 6.7386,
-        "p90": 8.1294,
-        "percentile": 0.1231
+        "current": 3.7294,
+        "p10": 3.4595,
+        "median": 6.6489,
+        "p90": 8.129,
+        "percentile": 0.1581
       },
       {
         "id": "peg_car",
         "label": "PEG-CAR",
-        "current": 0.5615,
-        "p10": 0.5441,
-        "median": 0.9404,
-        "p90": 1.1799,
-        "percentile": 0.1354
+        "current": 0.5896,
+        "p10": 0.5446,
+        "median": 0.9375,
+        "p90": 1.178,
+        "percentile": 0.1793
       }
     ],
     "peer": {
@@ -261,34 +365,34 @@
   "trend": {
     "classification": "range",
     "label": "区间震荡",
-    "score": 31.9,
-    "pricePercentile250d": 0.164,
-    "atr14ToPrice": 0.0481,
-    "return120d": -0.2325,
+    "score": 46,
+    "pricePercentile250d": 0.244,
+    "atr14ToPrice": 0.0464,
+    "return120d": -0.1322,
     "maxDrawdown250d": -0.5977,
-    "volumeRatio": 0.9963,
+    "volumeRatio": 1.2517,
     "movingAverages": {
-      "ma20": 33.2605,
-      "ma60": 34.08166666666667,
-      "ma120": 37.044583333333335,
-      "slope20": -0.0021468713650604743,
-      "slope60": -0.002729188185909847
+      "ma20": 33.548,
+      "ma60": 33.76566666666667,
+      "ma120": 36.7975,
+      "slope20": 0.0017526228830691236,
+      "slope60": -0.0013213011788369097
     },
     "levels": {
       "support_20d": 30.08,
       "support_60d": 30.08,
-      "resistance_20d": 35.95,
-      "resistance_60d": 42.8,
+      "resistance_20d": 36.67,
+      "resistance_60d": 39.77,
       "method": "历史20日和60日实际高低点，不代表未来支撑或阻力。"
     },
     "relativeStrength": {
       "benchmark_code": "000300",
       "status": "calculated",
       "window": 120,
-      "stock_return": -0.23247069232470685,
-      "benchmark_return": -0.15251446982719252,
-      "excess_return": -0.07995622249751433,
-      "relative_strength": "underperform"
+      "stock_return": -0.13217432722076694,
+      "benchmark_return": -0.1542221026975633,
+      "excess_return": 0.022047775476796372,
+      "relative_strength": "outperform"
     },
     "trendGate": {
       "status": "pass",
@@ -4941,9 +5045,9 @@
         {
           "id": "cross_valuation",
           "label": "多方法交叉估值",
-          "status": "partial",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "两种模型、历史分位和同业比较已计算，但模型差异解释尚未完成Codex 机器专家（个人模式）复核，非真人签字。",
+          "evidence": "两种模型、历史分位和至少三家同日同业比较均已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "运行第二种模型、历史/同业估值，并书面解释模型差异和当前价格隐含预期。"
         },
         {
@@ -4951,7 +5055,7 @@
           "label": "当期价格",
           "status": "pass",
           "required_for_decision": true,
-          "evidence": "当期价格参照为 34.70 元。",
+          "evidence": "当期价格参照为 36.44 元。",
           "next_step": "补充同一时点的股价、市值和估值倍数。"
         }
       ],
@@ -5019,15 +5123,13 @@
       ],
       "blockers": [
         "法定年报证据：仅 1 个年度法定年报已建立证据；最新年报 189 页，关键字段定位 24/24。",
-        "个人机器专家复核：证据不足角色为 financial_auditor、moat_governance、valuation、red_team；个人机器专家门禁状态为 `personal_research_only`。",
-        "多方法交叉估值：两种模型、历史分位和同业比较已计算，但模型差异解释尚未完成Codex 机器专家（个人模式）复核，非真人签字。"
+        "个人机器专家复核：证据不足角色为 financial_auditor、moat_governance、valuation、red_team；个人机器专家门禁状态为 `personal_research_only`。"
       ],
       "boundary": "该状态只表示证据是否足够支持研究结论，不构成买卖建议。个人模式使用机器专家复核，不冒充真实人类专家。"
     },
     "tasks": [
-      "使用 evidence-year all 下载并索引最近至少 5 年法定年报，逐年建立关键字段页码和事实账本。",
-      "继续处理证据不足或反对角色；条件化价值区间可以保留，但最终价值结论和交易动作仍须等待该门禁解除。",
-      "运行第二种模型、历史/同业估值，并书面解释模型差异和当前价格隐含预期。"
+      "法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据。",
+      "个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。"
     ],
     "recheckTriggers": [
       "新年度报告、修订公告或重大监管事项披露",

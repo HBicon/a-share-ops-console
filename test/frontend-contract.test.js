@@ -73,8 +73,10 @@ test("统一研判明细页具备交互图表、代码路由和证据边界", as
   assert.match(html, /历史估值位置/);
   assert.match(html, /研究结论与证据边界/);
   assert.match(html, /个人研判结论摘要/);
+  assert.match(html, /id="capital-flow-source"/);
   assert.match(app, /data-range/);
   assert.match(app, /renderValuation/);
+  assert.match(app, /腾讯证券|东方财富/);
   assert.match(app, /new URLSearchParams\(window\.location\.search\)/);
   assert.match(app, /fetch\(`\.\/data\/\$\{encodeURIComponent\(requestedCode\)\}\.json`/);
   assert.doesNotMatch(app, /webhook|access_token|dingtalk/i);
@@ -87,7 +89,9 @@ test("统一研判明细页具备交互图表、代码路由和证据边界", as
   assert.equal(data.valuation.peer.status, "missing_configuration");
   assert.equal(data.valuation.internalRange, null);
   assert.ok(data.priceSeries.length >= 200);
-  assert.equal(data.capitalFlow.status, "unavailable");
+  assert.equal(data.capitalFlow.status, "fresh");
+  assert.equal(data.capitalFlow.items.length, 3);
+  assert.ok(data.capitalFlow.items.every((item) => Number.isFinite(item.value)));
 });
 
 test("统一研判明细页使用清晰、统一且可对齐的图标系统", async () => {

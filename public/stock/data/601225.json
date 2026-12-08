@@ -3,7 +3,7 @@
     "title": "陕西煤业 · 个人研判",
     "code": "601225",
     "market": "沪市主板",
-    "generatedAt": "2026-12-07T10:52:11.700Z",
+    "generatedAt": "2026-12-08T07:03:15.438Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -149,10 +149,114 @@
     "capex": "自由现金流 182.10 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": -0.21,
+      "ratio": null,
+      "close": 28.14,
+      "changePercent": 3.3419
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -2.36,
+        "positiveDays": 0,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -3.37,
+        "positiveDays": 0,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -5.74,
+        "positiveDays": 1,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": -43007176,
+        "mainNetInflowRatio": null,
+        "close": 27.34,
+        "changePercent": -0.8702
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -35322081,
+        "mainNetInflowRatio": null,
+        "close": 27.15,
+        "changePercent": -0.695
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": 3093851,
+        "mainNetInflowRatio": null,
+        "close": 27.78,
+        "changePercent": 2.3204
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": -94126307,
+        "mainNetInflowRatio": null,
+        "close": 27.22,
+        "changePercent": -2.0158
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -67923108,
+        "mainNetInflowRatio": null,
+        "close": 27.14,
+        "changePercent": -0.2939
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": -12466340,
+        "mainNetInflowRatio": null,
+        "close": 27.95,
+        "changePercent": 2.9845
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -88724416,
+        "mainNetInflowRatio": null,
+        "close": 27.8,
+        "changePercent": -0.5367
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": -162170534,
+        "mainNetInflowRatio": null,
+        "close": 27.22,
+        "changePercent": -2.0863
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -52252158,
+        "mainNetInflowRatio": null,
+        "close": 27.23,
+        "changePercent": 0.0367
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": -21307076,
+        "mainNetInflowRatio": null,
+        "close": 28.14,
+        "changePercent": 3.3419
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",

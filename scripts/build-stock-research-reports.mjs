@@ -8,8 +8,20 @@ const defaultStockHome = process.env.CODEX_STOCK_HOME || path.join(os.homedir(),
 const outputRoot = path.join(projectRoot, "public", "stock", "data");
 const TENCENT_KLINE =
   "https://web.ifzq.gtimg.cn/appstock/app/newfqkline/get";
+const TENCENT_FUND_FLOW =
+  "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab";
+const TENCENT_FUND_FLOW_HOSTS = [
+  "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+  "https://gu.qq.com/proxy/cgi/cgi-bin/fundflow/hsfundtab",
+];
+const EASTMONEY_FUND_FLOW =
+  "https://push2his.eastmoney.com/api/qt/stock/fflow/daykline/get";
 const PRICE_HISTORY_LIMIT = 320;
 const FETCH_CONCURRENCY = 6;
+const CAPITAL_FLOW_CONCURRENCY = 1;
+const CAPITAL_FLOW_DELAY_MS = 500;
+const CAPITAL_FLOW_RETRIES = 3;
+const CAPITAL_FLOW_RETRY_DELAY_MS = 700;
 
 const TREND_LABELS = {
   strong_uptrend: "强上行趋势",
@@ -69,8 +81,16 @@ function tencentSymbol(code) {
   return `${market === "SH" ? "sh" : market === "BJ" ? "bj" : "sz"}${code}`;
 }
 
+function eastmoneySecId(code) {
+  return `${code.startsWith("6") ? "1" : "0"}.${code}`;
+}
+
 function eastmoneyQuoteUrl(code) {
   return `https://quote.eastmoney.com/${marketForCode(code).toLowerCase()}${code}.html`;
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 function chinaDate() {
@@ -220,6 +240,305 @@ async function fetchPriceHistory(code, name) {
   } finally {
     clearTimeout(timeout);
   }
+}
+
+function flowItems(rows) {
+  return [3, 5, 10]
+    .filter((days) => rows.length >= days)
+    .map((days) => {
+      const windowRows = rows.slice(-days);
+      return {
+        window: `${days}日`,
+        value: round(
+          windowRows.reduce((sum, row) => sum + row.mainNetInflow, 0) / 100_000_000,
+          2,
+        ),
+        positiveDays: windowRows.filter((row) => row.mainNetInflow > 0).length,
+        days,
+      };
+    });
+}
+
+function finalizeFlowRows(candidates, asOfDate = null) {
+  const sorted = candidates
+    .filter(
+      (row) =>
+        row.date &&
+        row.mainNetInflow !== null &&
+        Number.isFinite(row.mainNetInflow),
+    )
+    .sort((left, right) => String(left.date).localeCompare(String(right.date)));
+  const bounded = asOfDate
+    ? sorted.filter((row) => String(row.date) <= String(asOfDate))
+    : sorted;
+  return bounded
+    .map((row, index) => {
+      const previous = bounded[index - 1];
+      const previousClose = previous?.close;
+      return {
+        ...row,
+        changePercent:
+          row.changePercent !== null && row.changePercent !== undefined
+            ? row.changePercent
+            : previousClose && row.close
+              ? round((row.close / previousClose - 1) * 100, 4)
+              : null,
+      };
+    })
+    .slice(-10);
+}
+
+function capitalFlowResult(rows, source, note) {
+  const latest = rows.at(-1);
+  const status = rows.length >= 10 ? "fresh" : "partial";
+  return {
+    status,
+    label: "主力净流入",
+    asOf: latest.date,
+    latest: {
+      date: latest.date,
+      value: round(latest.mainNetInflow / 100_000_000, 2),
+      ratio:
+        latest.mainNetInflowRatio === null
+          ? null
+          : round(latest.mainNetInflowRatio / 100, 4),
+      close: latest.close,
+      changePercent: latest.changePercent,
+    },
+    items: flowItems(rows),
+    rows,
+    source: {
+      ...source,
+      status,
+    },
+    note,
+  };
+}
+
+function unavailableCapitalFlow(source, reason, note = null) {
+  return {
+    status: "unavailable",
+    label: "资金流数据不可用",
+    asOf: null,
+    items: [],
+    rows: [],
+    source: {
+      ...source,
+      status: "unavailable",
+      reason,
+    },
+    note:
+      note ||
+      "资金流接口本次未返回有效数据，页面保留缺口，不以推测值补齐。",
+  };
+}
+
+export function parseCapitalFlowKlines(klines, asOfDate = null) {
+  const candidates = (Array.isArray(klines) ? klines : []).map((line) => {
+    const fields = String(line).split(",");
+    return {
+      date: fields[0],
+      mainNetInflow: number(fields[1]),
+      mainNetInflowRatio: number(fields[6]),
+      close: number(fields[11]),
+      changePercent: number(fields[12]),
+    };
+  });
+  const rows = finalizeFlowRows(candidates, asOfDate);
+  if (!rows.length) {
+    return unavailableCapitalFlow(
+      {
+        provider: "eastmoney",
+        url: EASTMONEY_FUND_FLOW,
+      },
+      asOfDate
+        ? `截至行情日 ${asOfDate}，东方财富接口没有返回有效的日度主力资金流`
+        : "东方财富接口没有返回有效的日度主力资金流",
+    );
+  }
+  return capitalFlowResult(
+    rows,
+    {
+      provider: "eastmoney",
+      url: EASTMONEY_FUND_FLOW,
+    },
+    rows.length >= 10
+      ? "东方财富日度主力资金口径；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
+      : `仅取得 ${rows.length} 个交易日资金流，展示已有窗口，不补造缺失历史。`,
+  );
+}
+
+export function parseTencentCapitalFlow(payload, asOfDate = null) {
+  const history = payload?.data?.historyFundFlow;
+  const rawRows =
+    history?.oneDayKlineList ||
+    payload?.data?.fiveDayFundFlow?.DayMainNetInList ||
+    [];
+  const candidates = (Array.isArray(rawRows) ? rawRows : []).map((row) => ({
+    date: row?.date,
+    mainNetInflow: number(row?.mainNetIn ?? row?.mainNetInflow),
+    mainNetInflowRatio: null,
+    close: number(row?.price ?? row?.close),
+    changePercent: null,
+  }));
+  const rows = finalizeFlowRows(candidates, asOfDate);
+  if (!rows.length) {
+    return unavailableCapitalFlow(
+      {
+        provider: "tencent",
+        url: TENCENT_FUND_FLOW,
+      },
+      asOfDate
+        ? `截至行情日 ${asOfDate}，腾讯证券接口没有返回有效的日度主力资金流`
+        : "腾讯证券接口没有返回有效的日度主力资金流",
+    );
+  }
+  return capitalFlowResult(
+    rows,
+    {
+      provider: "tencent",
+      url: TENCENT_FUND_FLOW,
+    },
+    rows.length >= 10
+      ? "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
+      : `仅取得 ${rows.length} 个交易日资金流，展示已有窗口，不补造缺失历史。`,
+  );
+}
+
+async function fetchJsonWithTimeout(url, timeoutMs = 15_000) {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const response = await fetch(url, {
+      signal: controller.signal,
+      headers: {
+        Accept: "application/json,text/plain,*/*",
+        Referer: "https://quote.eastmoney.com/",
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36",
+      },
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return await response.json();
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+async function fetchTencentCapitalFlow(code, asOfDate) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= CAPITAL_FLOW_RETRIES; attempt += 1) {
+    const host = TENCENT_FUND_FLOW_HOSTS[(attempt - 1) % TENCENT_FUND_FLOW_HOSTS.length];
+    const url = new URL(host);
+    url.searchParams.set("code", tencentSymbol(code));
+    url.searchParams.set("type", "historyFundFlow");
+    url.searchParams.set("klineNeedDay", "20");
+    try {
+      const payload = await fetchJsonWithTimeout(url);
+      if (payload?.code !== 0) {
+        throw new Error(
+          `腾讯接口返回 ${payload?.code}: ${payload?.msg || "未知错误"}`,
+        );
+      }
+      const flow = parseTencentCapitalFlow(payload, asOfDate);
+      if (flow.status !== "unavailable") return flow;
+      throw new Error(flow.source.reason || "腾讯接口没有返回有效资金流");
+    } catch (error) {
+      lastError = error instanceof Error ? error.message : String(error);
+      if (attempt < CAPITAL_FLOW_RETRIES) {
+        await sleep(CAPITAL_FLOW_RETRY_DELAY_MS * attempt);
+      }
+    }
+  }
+  return {
+    status: "unavailable",
+    label: "资金流数据不可用",
+    asOf: null,
+    items: [],
+    rows: [],
+    source: {
+      provider: "tencent",
+      status: "unavailable",
+      url: TENCENT_FUND_FLOW,
+      reason: lastError || "腾讯证券资金流接口请求失败",
+    },
+    note: "腾讯证券资金流接口本次未返回数据，页面保留缺口，不以推测值补齐。",
+  };
+}
+
+async function fetchEastmoneyCapitalFlow(code, asOfDate) {
+  const url = new URL(EASTMONEY_FUND_FLOW);
+  url.searchParams.set("lmt", "10");
+  url.searchParams.set("klt", "101");
+  url.searchParams.set("secid", eastmoneySecId(code));
+  url.searchParams.set("fields1", "f1,f2,f3,f7");
+  url.searchParams.set(
+    "fields2",
+    "f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61,f62,f63",
+  );
+  try {
+    const payload = await fetchJsonWithTimeout(url);
+    return parseCapitalFlowKlines(payload?.data?.klines, asOfDate);
+  } catch (error) {
+    return unavailableCapitalFlow(
+      {
+        provider: "eastmoney",
+        url: EASTMONEY_FUND_FLOW,
+      },
+      error instanceof Error ? error.message : String(error),
+    );
+  }
+}
+
+async function fetchCapitalFlow(code, asOfDate) {
+  const tencentFlow = await fetchTencentCapitalFlow(code, asOfDate);
+  if (tencentFlow.status !== "unavailable") return tencentFlow;
+  const eastmoneyFlow = await fetchEastmoneyCapitalFlow(code, asOfDate);
+  if (eastmoneyFlow.status !== "unavailable") {
+    return {
+      ...eastmoneyFlow,
+      source: {
+        ...eastmoneyFlow.source,
+        tencentFailure: tencentFlow.source.reason,
+      },
+    };
+  }
+  return {
+    ...tencentFlow,
+    source: {
+      ...tencentFlow.source,
+      eastmoneyFailure: eastmoneyFlow.source.reason,
+    },
+  };
+}
+
+export function resolveCapitalFlow(current, previous, asOfDate = null) {
+  if (current?.status && current.status !== "unavailable") return current;
+  const previousHasData =
+    previous &&
+    ["fresh", "partial", "stale"].includes(previous.status) &&
+    ((Array.isArray(previous.rows) && previous.rows.length > 0) ||
+      (Array.isArray(previous.items) && previous.items.length > 0));
+  if (!previousHasData) return current;
+  const previousAsOf =
+    previous.asOf ||
+    previous.latest?.date ||
+    previous.rows?.at(-1)?.date ||
+    "未知日期";
+  return {
+    ...previous,
+    status: "stale",
+    label: "主力净流入（历史回退）",
+    source: {
+      ...(previous.source || {}),
+      status: "stale",
+      reason:
+        current?.source?.reason ||
+        "本次资金流接口未取得新数据，沿用最近落盘数据",
+      fallbackAsOf: previousAsOf,
+    },
+    note: `本次资金流请求失败，沿用截至 ${previousAsOf} 的最近落盘数据；不代表 ${asOfDate || "当前行情日"} 已取得新数据。`,
+  };
 }
 
 async function mapLimit(items, concurrency, mapper) {
@@ -712,17 +1031,25 @@ function buildFinancialNarrative(metrics) {
   };
 }
 
-async function buildReport(stockHome, preparedItem, priceHistory) {
+async function buildReport(stockHome, preparedItem, priceHistory, capitalFlow) {
   const { record } = preparedItem;
   const code = preparedItem.code;
   const directory = path.join(stockHome, "research", code);
-  const [analysis, decisionLatest, trendData, annualEvidenceLatest, financials] =
+  const [
+    analysis,
+    decisionLatest,
+    trendData,
+    annualEvidenceLatest,
+    financials,
+    previousReport,
+  ] =
     await Promise.all([
       readJson(path.join(directory, "analysis_latest.json")),
       readJson(path.join(directory, "decision_latest.json")),
       readJson(path.join(directory, "trend_latest.json")),
       readJson(path.join(directory, "annual_evidence_latest.json")),
       readJson(path.join(directory, "financials.json")),
+      readJson(path.join(outputRoot, `${code}.json`)),
     ]);
   const name =
     preparedItem.name ||
@@ -773,6 +1100,11 @@ async function buildReport(stockHome, preparedItem, priceHistory) {
     trendData?.as_of ||
     analysis?.data_cutoff ||
     null;
+  const effectiveCapitalFlow = resolveCapitalFlow(
+    capitalFlow,
+    previousReport?.capitalFlow,
+    asOf,
+  );
   return {
     meta: {
       title: `${name} · 个人研判`,
@@ -808,12 +1140,7 @@ async function buildReport(stockHome, preparedItem, priceHistory) {
     }),
     financials: metrics,
     financialNarrative: narratives,
-    capitalFlow: {
-      status: "unavailable",
-      label: "资金流数据未落盘",
-      items: [],
-      note: "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。",
-    },
+    capitalFlow: effectiveCapitalFlow,
     valuation,
     trend,
     priceSeries: priceHistory.series,
@@ -922,15 +1249,30 @@ async function main() {
     FETCH_CONCURRENCY,
     ({ code, name }) => fetchPriceHistory(code, name),
   );
+  const capitalFlows = await mapLimit(
+    prepared,
+    CAPITAL_FLOW_CONCURRENCY,
+    async ({ code }, index) => {
+      if (index > 0) await sleep(CAPITAL_FLOW_DELAY_MS);
+      const asOfDate = histories[index]?.series?.at(-1)?.date || null;
+      return fetchCapitalFlow(code, asOfDate);
+    },
+  );
   const reports = await mapLimit(
     prepared,
     FETCH_CONCURRENCY,
     async (item, index) =>
-      buildReport(stockHome, item, histories[index]),
+      buildReport(stockHome, item, histories[index], capitalFlows[index]),
   );
   const failures = histories
     .map((history, index) => ({ history, code: prepared[index].code }))
     .filter(({ history }) => history.source.status !== "fresh");
+  const flowFailures = capitalFlows
+    .map((flow, index) => ({ flow, code: prepared[index].code }))
+    .filter(({ flow }) => flow.status === "unavailable");
+  const flowFallbacks = reports
+    .map((report) => ({ flow: report.capitalFlow, code: report.meta.code }))
+    .filter(({ flow }) => flow?.status === "stale");
 
   await rm(outputRoot, { recursive: true, force: true });
   await mkdir(outputRoot, { recursive: true });
@@ -944,6 +1286,20 @@ async function main() {
   if (failures.length) {
     console.log(
       `有 ${failures.length} 只股票未取得前复权日线：${failures
+        .map((item) => item.code)
+        .join("、")}`,
+    );
+  }
+  if (flowFailures.length) {
+    console.log(
+      `有 ${flowFailures.length} 只股票未取得资金流：${flowFailures
+        .map((item) => item.code)
+        .join("、")}`,
+    );
+  }
+  if (flowFallbacks.length) {
+    console.log(
+      `有 ${flowFallbacks.length} 只股票本次未取得新资金流，已沿用旧快照：${flowFallbacks
         .map((item) => item.code)
         .join("、")}`,
     );

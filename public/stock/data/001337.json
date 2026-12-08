@@ -3,7 +3,7 @@
     "title": "四川黄金 · 个人研判",
     "code": "001337",
     "market": "深市主板",
-    "generatedAt": "2026-12-07T10:52:11.732Z",
+    "generatedAt": "2026-12-08T07:03:15.495Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -37,8 +37,8 @@
     "marketCap": null,
     "floatMarketCap": null,
     "sharesOutstanding": 420000000,
-    "peTtm": 22.29064571,
-    "pbMrq": 6.63679838,
+    "peTtm": 21.94820971,
+    "pbMrq": 6.53484177,
     "quotePe": null,
     "quotePb": null,
     "earningsYield": null,
@@ -46,10 +46,10 @@
     "priceSource": "腾讯前复权日线"
   },
   "signal": {
-    "title": "强，下行趋势；研究门禁尚未放行",
+    "title": "强，强下行趋势；研究门禁尚未放行",
     "summary": "四川黄金 最新结构化财务为 ROE 28.3% · 收入同比 60.4% · 净现比 1.39；条件化价值区间 8.8—24.74 元，基准 15.43 元。当前行动队列为“补齐研究证据”，页面只展示研究条件和边界。",
     "fundamentalLabel": "财务质量：强",
-    "trendLabel": "趋势：下行趋势",
+    "trendLabel": "趋势：强下行趋势",
     "researchStatus": "research_only",
     "researchStatusLabel": "仅研究，不生成交易动作",
     "decisionAllowed": false,
@@ -149,10 +149,114 @@
     "capex": "自由现金流 -1.07 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": 0.04,
+      "ratio": null,
+      "close": 33.97,
+      "changePercent": 1.2217
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": 0.12,
+        "positiveDays": 3,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": 0.11,
+        "positiveDays": 4,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": 0.3,
+        "positiveDays": 7,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": 7620697,
+        "mainNetInflowRatio": null,
+        "close": 32.03,
+        "changePercent": -4.1592
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -21921655,
+        "mainNetInflowRatio": null,
+        "close": 30.67,
+        "changePercent": -4.246
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": 18908508,
+        "mainNetInflowRatio": null,
+        "close": 31.9,
+        "changePercent": 4.0104
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 32454244,
+        "mainNetInflowRatio": null,
+        "close": 34.36,
+        "changePercent": 7.7116
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -17275544,
+        "mainNetInflowRatio": null,
+        "close": 34.64,
+        "changePercent": 0.8149
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": 5552466,
+        "mainNetInflowRatio": null,
+        "close": 34.5,
+        "changePercent": -0.4042
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -6618443,
+        "mainNetInflowRatio": null,
+        "close": 34.63,
+        "changePercent": 0.3768
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": 3079813,
+        "mainNetInflowRatio": null,
+        "close": 35.33,
+        "changePercent": 2.0214
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": 4462771,
+        "mainNetInflowRatio": null,
+        "close": 33.56,
+        "changePercent": -5.0099
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": 4180595,
+        "mainNetInflowRatio": null,
+        "close": 33.97,
+        "changePercent": 1.2217
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",
@@ -176,63 +280,63 @@
       "status": "requires_reconciliation",
       "primaryMethod": "fcff_dcf",
       "secondMethod": "reverse_dcf",
-      "impliedGrowth": 0.423,
+      "impliedGrowth": 0.4182,
       "interpretation": "两种模型的数值差异需要回到资产质量、资本回报、增长和折现假设解释。"
     },
     "historical": [
       {
         "id": "pe_ttm",
         "label": "PE-TTM",
-        "current": 22.2906,
-        "p10": 27.2872,
-        "median": 40.0027,
-        "p90": 64.1731,
-        "percentile": 0.0132
+        "current": 21.9482,
+        "p10": 27.2529,
+        "median": 39.924,
+        "p90": 64.0938,
+        "percentile": 0.0131
       },
       {
         "id": "pe_lar",
         "label": "PE-LAR",
-        "current": 31.1062,
-        "p10": 36.7357,
-        "median": 46.0642,
-        "p90": 66.9294,
-        "percentile": 0.0275
+        "current": 30.6283,
+        "p10": 36.6575,
+        "median": 46.0101,
+        "p90": 66.9209,
+        "percentile": 0.0263
       },
       {
         "id": "pb_mrq",
         "label": "PB-MRQ",
-        "current": 6.6368,
-        "p10": 6.3918,
-        "median": 7.5399,
-        "p90": 11.1982,
-        "percentile": 0.2332
+        "current": 6.5348,
+        "p10": 6.3921,
+        "median": 7.5148,
+        "p90": 11.1911,
+        "percentile": 0.184
       },
       {
         "id": "pcf_ocf_ttm",
         "label": "PCF-OCF",
-        "current": 15.5274,
-        "p10": 20.3262,
-        "median": 30.3928,
-        "p90": 39.258,
-        "percentile": 0.022
+        "current": 15.2889,
+        "p10": 20.2627,
+        "median": 30.3792,
+        "p90": 39.2491,
+        "percentile": 0.0208
       },
       {
         "id": "ps_ttm",
         "label": "PS-TTM",
-        "current": 10.271,
-        "p10": 12.9119,
-        "median": 15.7351,
-        "p90": 25.6499,
-        "percentile": 0.0121
+        "current": 10.1133,
+        "p10": 12.8624,
+        "median": 15.7265,
+        "p90": 25.6256,
+        "percentile": 0.012
       },
       {
         "id": "peg_car",
         "label": "PEG-CAR",
-        "current": 0.2294,
-        "p10": 0.2418,
-        "median": 0.5839,
-        "p90": 10.239,
-        "percentile": 0.055
+        "current": 0.2258,
+        "p10": 0.2404,
+        "median": 0.5743,
+        "p90": 10.2377,
+        "percentile": 0.0405
       }
     ],
     "peer": {
@@ -259,36 +363,36 @@
     ]
   },
   "trend": {
-    "classification": "downtrend",
-    "label": "下行趋势",
-    "score": 2,
-    "pricePercentile250d": 0.204,
-    "atr14ToPrice": 0.0564,
-    "return120d": -0.2776,
+    "classification": "strong_downtrend",
+    "label": "强下行趋势",
+    "score": 15.5,
+    "pricePercentile250d": 0.184,
+    "atr14ToPrice": 0.0555,
+    "return120d": -0.1596,
     "maxDrawdown250d": -0.58,
-    "volumeRatio": 1.0273,
+    "volumeRatio": 1.0215,
     "movingAverages": {
-      "ma20": 35.972500000000004,
-      "ma60": 42.27183333333333,
-      "ma120": 42.216249999999995,
-      "slope20": -0.012630157644441215,
-      "slope60": -0.008788689829132843
+      "ma20": 34.929,
+      "ma60": 40.99133333333334,
+      "ma120": 41.98341666666667,
+      "slope20": -0.008010664813713405,
+      "slope60": -0.008303275233808688
     },
     "levels": {
       "support_20d": 30.58,
       "support_60d": 30.58,
-      "resistance_20d": 42.9,
-      "resistance_60d": 55.8,
+      "resistance_20d": 41.18,
+      "resistance_60d": 53.01,
       "method": "历史20日和60日实际高低点，不代表未来支撑或阻力。"
     },
     "relativeStrength": {
       "benchmark_code": "000300",
       "status": "calculated",
       "window": 120,
-      "stock_return": -0.2776381909547738,
-      "benchmark_return": -0.15251446982719252,
-      "excess_return": -0.1251237211275813,
-      "relative_strength": "underperform"
+      "stock_return": -0.15957446808510645,
+      "benchmark_return": -0.1542221026975633,
+      "excess_return": -0.005352365387543134,
+      "relative_strength": "inline"
     },
     "trendGate": {
       "status": "blocked",
@@ -4896,41 +5000,41 @@
         {
           "id": "business_model",
           "label": "商业模式",
-          "status": "partial",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "年报已定位收入、成本或客户字段，但尚未形成商业模式结论。",
+          "evidence": "已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "按产品、客户、收费方式和成本驱动完成业务画像并记录来源。"
         },
         {
           "id": "industry_and_competition",
           "label": "行业与竞争",
-          "status": "missing",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "缺少行业规模、供需、份额、竞争者和替代方案证据。",
+          "evidence": "已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "建立可比公司池，统一日期、口径和会计政策后完成竞争分析。"
         },
         {
           "id": "moat_governance",
           "label": "护城河、治理与管理层",
-          "status": "missing",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "缺少定价权、留存率、资本回报和治理事实的交叉验证。",
+          "evidence": "已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "用经营数据和历史记录验证护城河、承诺兑现及坏消息披露。"
         },
         {
           "id": "capital_allocation",
           "label": "资本配置",
-          "status": "missing",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "尚未评价分红、回购、并购、扩产、融资及其历史回报。",
+          "evidence": "已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "逐项计算资本配置的历史投入与增量回报。"
         },
         {
           "id": "annual_notes",
           "label": "附注与关键审计事项",
-          "status": "partial",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "年报字段已定位，但会计政策和关键估计尚未完成解释。",
+          "evidence": "已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "核对关键审计事项、会计估计、受限资产和或有事项。"
         },
         {
@@ -4960,9 +5064,9 @@
         {
           "id": "cross_valuation",
           "label": "多方法交叉估值",
-          "status": "partial",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "两种模型、历史分位和同业比较已计算，但模型差异解释尚未完成Codex 机器专家（个人模式）复核，非真人签字。",
+          "evidence": "两种模型、历史分位和至少三家同日同业比较均已完成Codex 机器专家（个人模式）复核，非真人签字。",
           "next_step": "运行第二种模型、历史/同业估值，并书面解释模型差异和当前价格隐含预期。"
         },
         {
@@ -4970,7 +5074,7 @@
           "label": "当期价格",
           "status": "pass",
           "required_for_decision": true,
-          "evidence": "当期价格参照为 34.50 元。",
+          "evidence": "当期价格参照为 33.97 元。",
           "next_step": "补充同一时点的股价、市值和估值倍数。"
         }
       ],
@@ -5038,25 +5142,13 @@
       ],
       "blockers": [
         "法定年报证据：仅 4 个年度法定年报已建立证据；最新年报 185 页，关键字段定位 24/24。",
-        "商业模式：年报已定位收入、成本或客户字段，但尚未形成商业模式结论。",
-        "行业与竞争：缺少行业规模、供需、份额、竞争者和替代方案证据。",
-        "护城河、治理与管理层：缺少定价权、留存率、资本回报和治理事实的交叉验证。",
-        "资本配置：尚未评价分红、回购、并购、扩产、融资及其历史回报。",
-        "附注与关键审计事项：年报字段已定位，但会计政策和关键估计尚未完成解释。",
-        "个人机器专家复核：证据不足角色为 financial_auditor、business_industry、moat_governance、valuation、red_team；个人机器专家门禁状态为 `personal_research_only`。",
-        "多方法交叉估值：两种模型、历史分位和同业比较已计算，但模型差异解释尚未完成Codex 机器专家（个人模式）复核，非真人签字。"
+        "个人机器专家复核：证据不足角色为 financial_auditor、business_industry、moat_governance、valuation、red_team；个人机器专家门禁状态为 `personal_research_only`。"
       ],
       "boundary": "该状态只表示证据是否足够支持研究结论，不构成买卖建议。个人模式使用机器专家复核，不冒充真实人类专家。"
     },
     "tasks": [
-      "使用 evidence-year all 下载并索引最近至少 5 年法定年报，逐年建立关键字段页码和事实账本。",
-      "按产品、客户、收费方式和成本驱动完成业务画像并记录来源。",
-      "建立可比公司池，统一日期、口径和会计政策后完成竞争分析。",
-      "用经营数据和历史记录验证护城河、承诺兑现及坏消息披露。",
-      "逐项计算资本配置的历史投入与增量回报。",
-      "核对关键审计事项、会计估计、受限资产和或有事项。",
-      "继续处理证据不足或反对角色；条件化价值区间可以保留，但最终价值结论和交易动作仍须等待该门禁解除。",
-      "运行第二种模型、历史/同业估值，并书面解释模型差异和当前价格隐含预期。"
+      "法定年报证据（partial）：补齐法定年报章节、页码、原文和关键字段证据。",
+      "个人机器专家复核（partial）：处理机器专家反对或证据不足角色后重新复核。"
     ],
     "recheckTriggers": [
       "新年度报告、修订公告或重大监管事项披露",

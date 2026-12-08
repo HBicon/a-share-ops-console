@@ -1167,11 +1167,19 @@ h3 {
   background: var(--green-bright);
 }
 
+.flow-fill.negative {
+  background: var(--red);
+}
+
 .flow-row strong {
   color: var(--green);
   font-family: var(--font-mono);
   font-size: 0.68rem;
   text-align: right;
+}
+
+.flow-row strong.negative {
+  color: var(--red);
 }
 
 .panel-footnote {

@@ -3,7 +3,7 @@
     "title": "法拉电子 · 个人研判",
     "code": "600563",
     "market": "沪市主板",
-    "generatedAt": "2026-12-07T10:52:11.751Z",
+    "generatedAt": "2026-12-08T07:03:15.511Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -149,10 +149,114 @@
     "capex": "自由现金流 7.28 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": -0.12,
+      "ratio": null,
+      "close": 109.5,
+      "changePercent": -1.4668
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -0.43,
+        "positiveDays": 0,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -0.53,
+        "positiveDays": 1,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -0.14,
+        "positiveDays": 4,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": -4478010,
+        "mainNetInflowRatio": null,
+        "close": 109.6,
+        "changePercent": 0.828
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": 10496543,
+        "mainNetInflowRatio": null,
+        "close": 104.6,
+        "changePercent": -4.562
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": -19101369,
+        "mainNetInflowRatio": null,
+        "close": 106.67,
+        "changePercent": 1.979
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 44791828,
+        "mainNetInflowRatio": null,
+        "close": 114.69,
+        "changePercent": 7.5185
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": 7558063,
+        "mainNetInflowRatio": null,
+        "close": 116.05,
+        "changePercent": 1.1858
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": -11179219,
+        "mainNetInflowRatio": null,
+        "close": 115,
+        "changePercent": -0.9048
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": 534157,
+        "mainNetInflowRatio": null,
+        "close": 114.32,
+        "changePercent": -0.5913
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": -8847823,
+        "mainNetInflowRatio": null,
+        "close": 113.18,
+        "changePercent": -0.9972
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -21928900,
+        "mainNetInflowRatio": null,
+        "close": 111.13,
+        "changePercent": -1.8113
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": -11932440,
+        "mainNetInflowRatio": null,
+        "close": 109.5,
+        "changePercent": -1.4668
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",

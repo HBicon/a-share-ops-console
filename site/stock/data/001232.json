@@ -3,7 +3,7 @@
     "title": "嘉立创 · 个人研判",
     "code": "001232",
     "market": "深市主板",
-    "generatedAt": "2026-12-07T10:52:11.678Z",
+    "generatedAt": "2026-12-08T07:03:15.409Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -37,8 +37,8 @@
     "marketCap": 100111912000,
     "floatMarketCap": 7966020129.799999,
     "sharesOutstanding": 555560000,
-    "peTtm": 43.25380818,
-    "pbMrq": 7.28874094,
+    "peTtm": 41.44285969,
+    "pbMrq": 6.98357626,
     "quotePe": 40.23,
     "quotePb": 7.55,
     "earningsYield": 0.024857,
@@ -149,10 +149,114 @@
     "capex": "自由现金流 5.09 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": -0.27,
+      "ratio": null,
+      "close": 166.6,
+      "changePercent": -1.7689
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -1.04,
+        "positiveDays": 0,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -1.92,
+        "positiveDays": 1,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -2.12,
+        "positiveDays": 4,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": 10017844,
+        "mainNetInflowRatio": null,
+        "close": 165.77,
+        "changePercent": -0.1024
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -39244393,
+        "mainNetInflowRatio": null,
+        "close": 156.4,
+        "changePercent": -5.6524
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": 5956618,
+        "mainNetInflowRatio": null,
+        "close": 160.62,
+        "changePercent": 2.6982
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 17975426,
+        "mainNetInflowRatio": null,
+        "close": 175.01,
+        "changePercent": 8.959
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -15488322,
+        "mainNetInflowRatio": null,
+        "close": 180.2,
+        "changePercent": 2.9655
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": -105493832,
+        "mainNetInflowRatio": null,
+        "close": 173.88,
+        "changePercent": -3.5072
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": 18048648,
+        "mainNetInflowRatio": null,
+        "close": 182.62,
+        "changePercent": 5.0265
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": -41643294,
+        "mainNetInflowRatio": null,
+        "close": 176.5,
+        "changePercent": -3.3512
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -35315382,
+        "mainNetInflowRatio": null,
+        "close": 169.6,
+        "changePercent": -3.9093
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": -27138810,
+        "mainNetInflowRatio": null,
+        "close": 166.6,
+        "changePercent": -1.7689
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",
@@ -183,47 +287,47 @@
       {
         "id": "pe_ttm",
         "label": "PE-TTM",
-        "current": 43.2538,
-        "p10": 39.7735,
-        "median": 53.5018,
-        "p90": 65.4927,
-        "percentile": 0.25
+        "current": 41.4429,
+        "p10": 39.8473,
+        "median": 53.2181,
+        "p90": 65.4119,
+        "percentile": 0.2024
       },
       {
         "id": "pe_lar",
         "label": "PE-LAR",
-        "current": 73.9491,
-        "p10": 65.2146,
-        "median": 71.408,
-        "p90": 83.2676,
-        "percentile": 0.675
+        "current": 70.853,
+        "p10": 65.3239,
+        "median": 71.4293,
+        "p90": 83.0375,
+        "percentile": 0.4286
       },
       {
         "id": "pb_mrq",
         "label": "PB-MRQ",
-        "current": 7.2887,
-        "p10": 6.6499,
-        "median": 8.6979,
-        "p90": 13.2081,
-        "percentile": 0.4
+        "current": 6.9836,
+        "p10": 6.6743,
+        "median": 7.6044,
+        "p90": 13.1716,
+        "percentile": 0.2738
       },
       {
         "id": "pcf_ocf_ttm",
         "label": "PCF-OCF",
-        "current": 32.1646,
-        "p10": 29.5765,
-        "median": 38.7059,
-        "p90": 46.0559,
-        "percentile": 0.25
+        "current": 30.8179,
+        "p10": 29.6314,
+        "median": 38.5282,
+        "p90": 45.9363,
+        "percentile": 0.2024
       },
       {
         "id": "ps_ttm",
         "label": "PS-TTM",
-        "current": 6.4473,
-        "p10": 5.9286,
-        "median": 7.3054,
-        "p90": 8.6033,
-        "percentile": 0.25
+        "current": 6.1774,
+        "p10": 5.9396,
+        "median": 7.2389,
+        "p90": 8.5874,
+        "percentile": 0.2024
       },
       {
         "id": "peg_car",
@@ -262,22 +366,22 @@
     "classification": "insufficient_history",
     "label": "历史数据不足",
     "score": null,
-    "pricePercentile250d": 0.675,
+    "pricePercentile250d": 0.4286,
     "atr14ToPrice": null,
     "return120d": null,
     "maxDrawdown250d": -0.3129,
     "volumeRatio": null,
     "movingAverages": {
-      "ma20": 166.81400000000002,
-      "ma60": 171.2455,
+      "ma20": 169.84949999999998,
+      "ma60": 171.80566666666667,
       "ma120": null,
-      "slope20": 0.001790297076632375,
-      "slope60": -0.0016573360262451056
+      "slope20": 0.00007565299903826719,
+      "slope60": -0.0018051534576100847
     },
     "levels": {
-      "support_20d": 149.01,
+      "support_20d": 152.03,
       "support_60d": 143.5,
-      "resistance_20d": 184.5,
+      "resistance_20d": 185,
       "resistance_60d": 209.08,
       "method": "上市历史不足120个交易日，仅保留可得历史高低点，不生成均线趋势、相对强弱或交易门禁。"
     },
@@ -1560,9 +1664,9 @@
         {
           "id": "statement_checks",
           "label": "三表勾稽",
-          "status": "partial",
+          "status": "pass",
           "required_for_decision": true,
-          "evidence": "4 项勾稽差异需要解释，1 项已有可追溯复核。",
+          "evidence": "15 项三表勾稽无未解释差异，其中 5 项差异已复核解释。",
           "next_step": "逐项解释异常差额、会计政策和数据口径。"
         },
         {
@@ -1666,7 +1770,7 @@
           "label": "当期价格",
           "status": "pass",
           "required_for_decision": true,
-          "evidence": "当期价格参照为 173.88 元。",
+          "evidence": "当期价格参照为 166.60 元。",
           "next_step": "补充同一时点的股价、市值和估值倍数。"
         }
       ],
@@ -1733,7 +1837,6 @@
         }
       ],
       "blockers": [
-        "三表勾稽：4 项勾稽差异需要解释，1 项已有可追溯复核。",
         "法定年报证据：未取得法定年报证据。",
         "年报主表核对：尚未执行结构化数据与法定年报的主表核对。",
         "商业模式：没有收入驱动、客户、产品和收费方式的结构化证据。",
@@ -1748,17 +1851,14 @@
       "boundary": "该状态只表示证据是否足够支持研究结论，不构成买卖建议。个人模式使用机器专家复核，不冒充真实人类专家。"
     },
     "tasks": [
-      "逐项解释异常差额、会计政策和数据口径。",
-      "使用 evidence-year all 下载并索引最近至少 5 年法定年报，逐年建立关键字段页码和事实账本。",
-      "冲突项先修正，再用修正后的年报口径执行估值。",
-      "按产品、客户、收费方式和成本驱动完成业务画像并记录来源。",
-      "建立可比公司池，统一日期、口径和会计政策后完成竞争分析。",
-      "用经营数据和历史记录验证护城河、承诺兑现及坏消息披露。",
-      "逐项计算资本配置的历史投入与增量回报。",
-      "核对关键审计事项、会计估计、受限资产和或有事项。",
-      "补齐：产品、客户、订单和收入拆分、产能利用率与资本开支回报、行业供需、竞争格局和可比公司、经营周期与主要成本驱动。",
-      "继续处理证据不足或反对角色；条件化价值区间可以保留，但最终价值结论和交易动作仍须等待该门禁解除。",
-      "运行第二种模型、历史/同业估值，并书面解释模型差异和当前价格隐含预期。"
+      "法定年报证据（missing）：补齐法定年报章节、页码、原文和关键字段证据。",
+      "年报主表核对（missing）：关闭结构化财务数据与法定年报之间的数值差异。",
+      "商业模式（missing）：补充收入来源、成本结构、客户、产品和盈利驱动证据。",
+      "行业与竞争（missing）：补充行业规模、竞争格局、市占率和上下游议价证据。",
+      "护城河、治理与管理层（missing）：补充护城河、治理、关联交易和管理层资本配置证据。",
+      "资本配置（missing）：复核分红、回购、并购、再融资和资本开支回报。",
+      "附注与关键审计事项（missing）：复核关键会计政策、附注、或有事项和关键审计事项。",
+      "一般工商企业专项证据（missing）：补齐该公司类型的经营、风险和估值专项指标。"
     ],
     "recheckTriggers": [
       "新年度报告、修订公告或重大监管事项披露",

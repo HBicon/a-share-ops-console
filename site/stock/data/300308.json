@@ -3,7 +3,7 @@
     "title": "中际旭创 · 个人研判",
     "code": "300308",
     "market": "深市创业板",
-    "generatedAt": "2026-12-07T10:52:11.758Z",
+    "generatedAt": "2026-12-08T07:03:15.519Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -30,7 +30,7 @@
     "low": 404.26,
     "previousClose": 440,
     "amplitude": 7.850000000000004,
-    "turnover": 0.0394,
+    "turnover": 0.039599999999999996,
     "volume": 437036,
     "volumeUnit": "手",
     "amount": 18290568500,
@@ -149,10 +149,114 @@
     "capex": "自由现金流 81.36 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": -21.24,
+      "ratio": null,
+      "close": 409.6,
+      "changePercent": -6.9091
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -61.15,
+        "positiveDays": 0,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -101.57,
+        "positiveDays": 0,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -47.5,
+        "positiveDays": 3,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": 1186641130,
+        "mainNetInflowRatio": null,
+        "close": 417,
+        "changePercent": -0.0479
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -472754513,
+        "mainNetInflowRatio": null,
+        "close": 409,
+        "changePercent": -1.9185
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": 1679633324,
+        "mainNetInflowRatio": null,
+        "close": 430.18,
+        "changePercent": 5.1785
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 3748030849,
+        "mainNetInflowRatio": null,
+        "close": 516.15,
+        "changePercent": 19.9847
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": -734316929,
+        "mainNetInflowRatio": null,
+        "close": 532.19,
+        "changePercent": 3.1076
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": -2716635493,
+        "mainNetInflowRatio": null,
+        "close": 494.81,
+        "changePercent": -7.0238
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -1325896685,
+        "mainNetInflowRatio": null,
+        "close": 494.61,
+        "changePercent": -0.0404
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": -1577706934,
+        "mainNetInflowRatio": null,
+        "close": 484.13,
+        "changePercent": -2.1188
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -2412896910,
+        "mainNetInflowRatio": null,
+        "close": 440,
+        "changePercent": -9.1153
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": -2124362144,
+        "mainNetInflowRatio": null,
+        "close": 409.6,
+        "changePercent": -6.9091
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "reference_only",
@@ -4695,7 +4799,7 @@
       "amplitude": 7.850000000000004,
       "changePercent": -6.909090909090904,
       "changeAmount": -30.399999999999977,
-      "turnover": 3.94
+      "turnover": 3.96
     }
   ],
   "priceSource": {

@@ -3,7 +3,7 @@
     "title": "宁德时代 · 个人研判",
     "code": "300750",
     "market": "深市创业板",
-    "generatedAt": "2026-12-07T10:52:11.685Z",
+    "generatedAt": "2026-12-08T07:03:15.420Z",
     "dataAsOf": "2026-12-07",
     "mode": "personal_research",
     "snapshotLabel": "个人研究快照",
@@ -149,10 +149,114 @@
     "capex": "自由现金流 908.75 亿元，需要结合资本开支、在建工程和产能利用率复核可持续性。"
   },
   "capitalFlow": {
-    "status": "unavailable",
-    "label": "资金流数据未落盘",
-    "items": [],
-    "note": "当前大A本地快照没有该股票 3/5/10 日主力资金流字段，页面不以推测值补齐。"
+    "status": "fresh",
+    "label": "主力净流入",
+    "asOf": "2026-12-07",
+    "latest": {
+      "date": "2026-12-07",
+      "value": 2.9,
+      "ratio": null,
+      "close": 205.8,
+      "changePercent": 0.3805
+    },
+    "items": [
+      {
+        "window": "3日",
+        "value": -2.21,
+        "positiveDays": 1,
+        "days": 3
+      },
+      {
+        "window": "5日",
+        "value": -9.21,
+        "positiveDays": 2,
+        "days": 5
+      },
+      {
+        "window": "10日",
+        "value": -8.95,
+        "positiveDays": 5,
+        "days": 10
+      }
+    ],
+    "rows": [
+      {
+        "date": "2026-11-24",
+        "mainNetInflow": 469832390,
+        "mainNetInflowRatio": null,
+        "close": 227.37,
+        "changePercent": -0.0088
+      },
+      {
+        "date": "2026-11-25",
+        "mainNetInflow": -423155099,
+        "mainNetInflowRatio": null,
+        "close": 208.42,
+        "changePercent": -8.3344
+      },
+      {
+        "date": "2026-11-26",
+        "mainNetInflow": -695311362,
+        "mainNetInflowRatio": null,
+        "close": 204.22,
+        "changePercent": -2.0152
+      },
+      {
+        "date": "2026-11-27",
+        "mainNetInflow": 608642314,
+        "mainNetInflowRatio": null,
+        "close": 215.89,
+        "changePercent": 5.7144
+      },
+      {
+        "date": "2026-11-30",
+        "mainNetInflow": 65899947,
+        "mainNetInflowRatio": null,
+        "close": 218.8,
+        "changePercent": 1.3479
+      },
+      {
+        "date": "2026-12-01",
+        "mainNetInflow": 512464981,
+        "mainNetInflowRatio": null,
+        "close": 220,
+        "changePercent": 0.5484
+      },
+      {
+        "date": "2026-12-02",
+        "mainNetInflow": -1212282781,
+        "mainNetInflowRatio": null,
+        "close": 212.8,
+        "changePercent": -3.2727
+      },
+      {
+        "date": "2026-12-03",
+        "mainNetInflow": -174020428,
+        "mainNetInflowRatio": null,
+        "close": 211.65,
+        "changePercent": -0.5404
+      },
+      {
+        "date": "2026-12-04",
+        "mainNetInflow": -336892903,
+        "mainNetInflowRatio": null,
+        "close": 205.02,
+        "changePercent": -3.1325
+      },
+      {
+        "date": "2026-12-07",
+        "mainNetInflow": 289826490,
+        "mainNetInflowRatio": null,
+        "close": 205.8,
+        "changePercent": 0.3805
+      }
+    ],
+    "source": {
+      "provider": "tencent",
+      "url": "https://proxy.finance.qq.com/cgi/cgi-bin/fundflow/hsfundtab",
+      "status": "fresh"
+    },
+    "note": "腾讯证券日度主力资金口径（主力=超大单+大单）；正值净流入、负值净流出，只描述历史交易行为，不单独构成买卖条件。"
   },
   "valuation": {
     "status": "conditional_range",

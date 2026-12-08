@@ -1,7 +1,7 @@
 {
   "meta": {
     "productName": "大A数据哨兵",
-    "generatedAt": "2026-12-07T10:52:12.034Z",
+    "generatedAt": "2026-12-08T07:03:15.834Z",
     "stockHomeLabel": "stock",
     "readOnly": true,
     "source": {
@@ -16,7 +16,7 @@
     "currentProgressStatus": "success",
     "freshness": {
       "level": "fresh",
-      "ageHours": 0.09000944444444445,
+      "ageHours": 19.204953888888888,
       "label": "新鲜"
     }
   },
@@ -60,8 +60,8 @@
     ]
   },
   "latestBackup": {
-    "fileName": "stock_data_2026-12-07_20261207_184648.json",
-    "backupTime": "2026-12-07T18:46:48+08:00",
+    "fileName": "stock_data_2026-12-07_20261207_195058.json",
+    "backupTime": "2026-12-07T19:50:58+08:00",
     "recordCount": 70
   },
   "progress": {
@@ -159,8 +159,8 @@
   "sources": {
     "snapshot": {
       "label": "行情与监控快照",
-      "file": "stock_data_2026-12-07_20261207_184648.json",
-      "updatedAt": "2026-12-07T10:46:48.195Z",
+      "file": "stock_data_2026-12-07_20261207_195058.json",
+      "updatedAt": "2026-12-07T11:50:58.236Z",
       "count": 70
     },
     "quality": {
